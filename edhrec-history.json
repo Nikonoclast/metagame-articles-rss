@@ -1,27 +1,51 @@
 [
  {
+  "title": "Meet the Couple Behind Convoke, a New Way to Play Commander",
+  "link": "https://edhrec.com/articles/convoke-the-best-way-to-play-with-your-friends-online",
+  "published": "2026-11-30T12:00:00Z",
+  "author": "Cas Hinds",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Top 10 Most-Played Jumpstart Cards",
+  "link": "https://edhrec.com/articles/the-top-10-most-played-jumpstart-cards",
+  "published": "2026-11-30T12:00:00Z",
+  "author": "Nick Price",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Choose Your Doctor: McCoy, the EMH, or Phlox",
+  "link": "https://edhrec.com/articles/choose-your-doctor-mccoy-the-emh-or-phlox",
+  "published": "2026-11-30T12:00:00Z",
+  "author": "John Sherwood",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Revisiting Officer Typal with Captain Jean-Luc Picard",
   "link": "https://edhrec.com/articles/revisiting-officer-typal-with-captain-jean-luc-picard",
   "published": "2026-11-27T12:00:00Z",
   "author": "Jeremy Rowe",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs November 27, 2026",
+  "description": "Jeremy builds Captain Jean-Luc Picard as a mono-white Spacecraft deck, swarming Officers to station ships and tutor up a formidable fleet."
  },
  {
   "title": "Top 10 Bad Lotuses",
   "link": "https://edhrec.com/articles/top-10-bad-lotuses",
   "published": "2026-11-27T12:00:00Z",
   "author": "DougY",
-  "category": "",
-  "description": ""
+  "category": "Lists November 27, 2026",
+  "description": "All Lotuses are bad Lotuses when compared to Black Lotus — so naturally, inspired by Nauctis's Abyssal Lotus, Doug had to rank them."
  },
  {
   "title": "Which Cards Are Hot and Cold for Jace, Multiverse Architect? | Fire and Ice",
   "link": "https://edhrec.com/articles/which-cards-are-hot-and-cold-for-jace-multiverse-architect-fire-and-ice",
   "published": "2026-11-27T12:00:00Z",
   "author": "Julia Maddalena",
-  "category": "",
-  "description": ""
+  "category": "Data November 27, 2026",
+  "description": "Julia digs into the Fire and Ice Scores for Jace, Multiverse Architect to see which cards are heating up and cooling off in Jace decks."
  },
  {
   "title": "Valgavoth, Harrower of Souls | Commander Makeover",
@@ -774,28 +798,5 @@
   "author": "Jeremy Rowe",
   "description": "Deck Techs 10/30/26 A Halloween Shades deck tech built around Ihsan’s Shade focused on mono-black mana doublers pumping an army of spectral monsters.",
   "category": "Deck Techs October 30, 2026"
- },
- {
-  "title": "EDHREC Halloween Anthology, Part 1: Six Tales of Horror",
-  "link": "https://edhrec.com/articles/edhrec-halloween-anthology-part-1-six-tales-of-horror",
-  "published": "2026-10-29T00:00:00Z",
-  "author": "Josh Nelson",
-  "category": "Articles October 29, 2026",
-  "description": "Welcome to our second-annual Halloween Anthology, EDHREC's celebration of the delightfully macabre and downright spooky!"
- },
- {
-  "title": "What is the Best Horror Plane: Innistrad or Duskmourn?",
-  "link": "https://edhrec.com/articles/what-is-the-best-horror-plane-innistrad-or-duskmourn",
-  "published": "2026-10-29T00:00:00Z",
-  "author": "Levi Perry",
-  "category": "Opinion October 29, 2026",
-  "description": "Innistrad vs. Duskmourn: which plane is the true king of horror? Levi pits their hallmark cards across five horror themes to crown a winner."
- },
- {
-  "title": "Ranking the Best Nightmare Combos in Commander | Wombo Combo",
-  "link": "https://edhrec.com/articles/ranking-the-best-nightmare-combos-in-commander-wombo-combo",
-  "published": "2026-10-28T00:00:00Z",
-  "author": "Ethan Coover",
-  "description": "Data 10/28/26 A Halloween Wombo Combo countdown of Commander’s best Nightmare combo cards, from Fear of Lost Teeth to the infinite-turn Wormfang crew."
  }
 ]

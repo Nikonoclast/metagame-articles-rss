@@ -6,13 +6,36 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Meet the Couple Behind Convoke, a New Way to Play Commander</title>
+      <link>https://edhrec.com/articles/convoke-the-best-way-to-play-with-your-friends-online</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/convoke-the-best-way-to-play-with-your-friends-online</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Cas Hinds</dc:creator>
+    </item>
+    <item>
+      <title>The Top 10 Most-Played Jumpstart Cards</title>
+      <link>https://edhrec.com/articles/the-top-10-most-played-jumpstart-cards</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-most-played-jumpstart-cards</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Nick Price</dc:creator>
+    </item>
+    <item>
+      <title>Choose Your Doctor: McCoy, the EMH, or Phlox</title>
+      <link>https://edhrec.com/articles/choose-your-doctor-mccoy-the-emh-or-phlox</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/choose-your-doctor-mccoy-the-emh-or-phlox</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:creator>John Sherwood</dc:creator>
+    </item>
     <item>
       <title>Revisiting Officer Typal with Captain Jean-Luc Picard</title>
       <link>https://edhrec.com/articles/revisiting-officer-typal-with-captain-jean-luc-picard</link>
       <guid isPermaLink="true">https://edhrec.com/articles/revisiting-officer-typal-with-captain-jean-luc-picard</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <dc:creator>Jeremy Rowe</dc:creator>
+      <category>Deck Techs November 27, 2026</category>
+      <description>Jeremy builds Captain Jean-Luc Picard as a mono-white Spacecraft deck, swarming Officers to station ships and tutor up a formidable fleet.</description>
     </item>
     <item>
       <title>Top 10 Bad Lotuses</title>
@@ -20,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/top-10-bad-lotuses</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <dc:creator>DougY</dc:creator>
+      <category>Lists November 27, 2026</category>
+      <description>All Lotuses are bad Lotuses when compared to Black Lotus — so naturally, inspired by Nauctis&#x27;s Abyssal Lotus, Doug had to rank them.</description>
     </item>
     <item>
       <title>Which Cards Are Hot and Cold for Jace, Multiverse Architect? | Fire and Ice</title>
@@ -27,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/which-cards-are-hot-and-cold-for-jace-multiverse-architect-fire-and-ice</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <dc:creator>Julia Maddalena</dc:creator>
+      <category>Data November 27, 2026</category>
+      <description>Julia digs into the Fire and Ice Scores for Jace, Multiverse Architect to see which cards are heating up and cooling off in Jace decks.</description>
     </item>
     <item>
       <title>Valgavoth, Harrower of Souls | Commander Makeover</title>
@@ -871,32 +898,6 @@
       <dc:creator>Jeremy Rowe</dc:creator>
       <category>Deck Techs October 30, 2026</category>
       <description>Deck Techs 10/30/26 A Halloween Shades deck tech built around Ihsan’s Shade focused on mono-black mana doublers pumping an army of spectral monsters.</description>
-    </item>
-    <item>
-      <title>EDHREC Halloween Anthology, Part 1: Six Tales of Horror</title>
-      <link>https://edhrec.com/articles/edhrec-halloween-anthology-part-1-six-tales-of-horror</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/edhrec-halloween-anthology-part-1-six-tales-of-horror</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>Articles October 29, 2026</category>
-      <description>Welcome to our second-annual Halloween Anthology, EDHREC&#x27;s celebration of the delightfully macabre and downright spooky!</description>
-    </item>
-    <item>
-      <title>What is the Best Horror Plane: Innistrad or Duskmourn?</title>
-      <link>https://edhrec.com/articles/what-is-the-best-horror-plane-innistrad-or-duskmourn</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/what-is-the-best-horror-plane-innistrad-or-duskmourn</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Levi Perry</dc:creator>
-      <category>Opinion October 29, 2026</category>
-      <description>Innistrad vs. Duskmourn: which plane is the true king of horror? Levi pits their hallmark cards across five horror themes to crown a winner.</description>
-    </item>
-    <item>
-      <title>Ranking the Best Nightmare Combos in Commander | Wombo Combo</title>
-      <link>https://edhrec.com/articles/ranking-the-best-nightmare-combos-in-commander-wombo-combo</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/ranking-the-best-nightmare-combos-in-commander-wombo-combo</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Ethan Coover</dc:creator>
-      <description>Data 10/28/26 A Halloween Wombo Combo countdown of Commander’s best Nightmare combo cards, from Fear of Lost Teeth to the infinite-turn Wormfang crew.</description>
     </item>
   </channel>
 </rss>
