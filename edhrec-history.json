@@ -1,27 +1,51 @@
 [
  {
+  "title": "Doran, Besieged by Time | Budget Toughness Matters Deck Tech | The Lost Decks by Tyler Bucks",
+  "link": "https://edhrec.com/articles/doran-besieged-by-time-budget-toughness-matters-deck-tech-the-lost-decks",
+  "published": "2026-12-01T12:00:00Z",
+  "author": "Time",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Excellent Cards for Commander You May Have Missed in 2026",
+  "link": "https://edhrec.com/articles/excellent-cards-for-commander-you-may-have-missed-in-2026",
+  "published": "2026-12-01T12:00:00Z",
+  "author": "Bennie Smith",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Ranking Every Reference to Black Lotus",
+  "link": "https://edhrec.com/articles/ranking-every-reference-to-black-lotus",
+  "published": "2026-12-01T12:00:00Z",
+  "author": "Alejandro Fuentes",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Meet the Couple Behind Convoke, a New Way to Play Commander",
   "link": "https://edhrec.com/articles/convoke-the-best-way-to-play-with-your-friends-online",
   "published": "2026-11-30T12:00:00Z",
   "author": "Cas Hinds",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews November 30, 2026",
+  "description": "Cas talks with Viv and Phil, the couple behind webcam platform Convoke, about how the platform's popularity has exploded in just one year."
  },
  {
   "title": "The Top 10 Most-Played Jumpstart Cards",
   "link": "https://edhrec.com/articles/the-top-10-most-played-jumpstart-cards",
   "published": "2026-11-30T12:00:00Z",
   "author": "Nick Price",
-  "category": "",
-  "description": ""
+  "category": "Data November 30, 2026",
+  "description": "Nick counts down the ten most-played Jumpstart cards in Commander, including a slate of unique and interesting legendary creatures."
  },
  {
   "title": "Choose Your Doctor: McCoy, the EMH, or Phlox",
   "link": "https://edhrec.com/articles/choose-your-doctor-mccoy-the-emh-or-phlox",
   "published": "2026-11-30T12:00:00Z",
   "author": "John Sherwood",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs November 30, 2026",
+  "description": "John builds a Selesnya +1/+1 counters blink deck around the Doctors of Star Trek, then lets you vote on who runs sickbay."
  },
  {
   "title": "Revisiting Officer Typal with Captain Jean-Luc Picard",
@@ -774,29 +798,5 @@
   "author": "Owain Roberts",
   "category": "Deck Techs October 30, 2026",
   "description": "A Commander Makeover for Isshin, Two Heavens as One, which brings in the best new attack triggers and doublers for a powerful deck list."
- },
- {
-  "title": "Fire and Ice: Which Cards Are Hot and Cold for Marvo, Deep Operative?",
-  "link": "https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-marvo-deep-operative",
-  "published": "2026-10-30T00:00:00Z",
-  "author": "Julia Maddalena",
-  "category": "Data October 30, 2026",
-  "description": "Julia breaks down clash-loving Marvo, Deep Operative's hottest rising cards, its cooling includes, and a full sample deck list."
- },
- {
-  "title": "Top 10 Colorless Ramp Cards for Starship Enterprise",
-  "link": "https://edhrec.com/articles/top-10-colorless-ramp-cards-for-starship-enterprise",
-  "published": "2026-10-30T00:00:00Z",
-  "author": "DougY",
-  "category": "Lists October 30, 2026",
-  "description": "Make it so! We've got the starship Enterprise coming to Magic, and it wants to see lands hit the field. Which cards do that the best?"
- },
- {
-  "title": "Building Shade Typal with Ihsan's Shade",
-  "link": "https://edhrec.com/articles/building-shade-typal-with-ihsans-shade",
-  "published": "2026-10-30T00:00:00Z",
-  "author": "Jeremy Rowe",
-  "description": "Deck Techs 10/30/26 A Halloween Shades deck tech built around Ihsan’s Shade focused on mono-black mana doublers pumping an army of spectral monsters.",
-  "category": "Deck Techs October 30, 2026"
  }
 ]
