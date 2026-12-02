@@ -6,7 +6,16 @@
     <description>Latest Magic: The Gathering articles from Metagame.info</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Legacy Dimir Hogaak Wins In Tokyo And Legacy Looks To Lucca</title>
+      <link>https://metagame.info/en-us/mtg/articles/legacy-dimir-hogaak-wins-in-tokyo-and-legacy-looks-to-lucca</link>
+      <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/legacy-dimir-hogaak-wins-in-tokyo-and-legacy-looks-to-lucca</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Alex</dc:creator>
+      <category>Legacy</category>
+      <description>Legacy - by Alex</description>
+    </item>
     <item>
       <title>Modern Modern At Eul Nationals Field Winrate And Top 8 From Mole</title>
       <link>https://metagame.info/en-us/mtg/articles/modern-modern-at-eul-nationals-field-winrate-and-top-8-from-mole</link>
