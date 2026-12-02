@@ -6,7 +6,30 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Top Ten Red One-Drops Only Printed Once</title>
+      <link>https://edhrec.com/articles/top-ten-red-one-drops-only-printed-once</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/top-ten-red-one-drops-only-printed-once</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Nicholas Lucchesi</dc:creator>
+    </item>
+    <item>
+      <title>The Wheel of Time Part 1 — Heroes | Beyond Universes Within</title>
+      <link>https://edhrec.com/articles/the-wheel-of-time-part-1-heroes-beyond-universes-within</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-wheel-of-time-part-1-heroes-beyond-universes-within</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Arnaud Gompertz</dc:creator>
+    </item>
+    <item>
+      <title>Am I the Bolas? - Mystery Booster Commander Draft</title>
+      <link>https://edhrec.com/articles/am-i-the-bolas-mystery-booster-commander-draft</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-mystery-booster-commander-draft</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Mike Carrozza</dc:creator>
+      <category>Opinion December 2, 2026</category>
+      <description>When it comes to politics, how underhanded are you allowed to be? Where you do you draw the line at being a Bolas?</description>
+    </item>
     <item>
       <title>Doran, Besieged by Time | Budget Toughness Matters Deck Tech | The Lost Decks by Tyler Bucks</title>
       <link>https://edhrec.com/articles/doran-besieged-by-time-budget-toughness-matters-deck-tech-the-lost-decks</link>
@@ -20,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/excellent-cards-for-commander-you-may-have-missed-in-2026</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Bennie Smith</dc:creator>
+      <category>Lists December 1, 2026</category>
+      <description>Wizards of the Coast unleashed a ton of brand new Magic cards, so Bennie is here to sift through them all and point out the gems you missed!</description>
     </item>
     <item>
       <title>Ranking Every Reference to Black Lotus</title>
@@ -27,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/ranking-every-reference-to-black-lotus</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Alejandro Fuentes</dc:creator>
+      <category>Lists December 1, 2026</category>
+      <description>Alejandro provides a second opinion on Black Lotus homages, from Abyssal to Petal, to see which ones Wizards — and Doug&#x27;s ranking — actually got right.</description>
     </item>
     <item>
       <title>Meet the Couple Behind Convoke, a New Way to Play Commander</title>
@@ -871,33 +898,6 @@
       <dc:creator>Cas Hinds</dc:creator>
       <category>Opinion November 2, 2026</category>
       <description>Board wipes aren’t just panic buttons: Cas makes the case for the tempo board wipe, a cheap, early sweeper to slow opponents and put you in front.</description>
-    </item>
-    <item>
-      <title>Dack Fayden, Helping Hand | Blink Deck Tech</title>
-      <link>https://edhrec.com/articles/dack-helping-hand</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/dack-helping-hand</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Ciel Collins</dc:creator>
-      <category>Deck Techs November 2, 2026</category>
-      <description>Deck Techs 11/2/26 A pair of deck tech for Dack Fayden, Helping Hand, one a mono-white blink deck that steals your stuff back, and another ready to take the initiative.</description>
-    </item>
-    <item>
-      <title>EDHREC Halloween Anthology, Part 2: Six More Tales of Horror</title>
-      <link>https://edhrec.com/articles/edhrec-halloween-anthology-part-2-six-more-tales-of-horror</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/edhrec-halloween-anthology-part-2-six-more-tales-of-horror</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>Articles October 30, 2026</category>
-      <description>For the second part of EDHREC&#x27;s Halloween Anthology, we&#x27;ve returned with even more spooky tales of horror, dread, and woe!</description>
-    </item>
-    <item>
-      <title>Isshin, Two Heavens As One | Commander Makeover</title>
-      <link>https://edhrec.com/articles/isshin-two-heavens-as-one-commander-makeover</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/isshin-two-heavens-as-one-commander-makeover</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Owain Roberts</dc:creator>
-      <category>Deck Techs October 30, 2026</category>
-      <description>A Commander Makeover for Isshin, Two Heavens as One, which brings in the best new attack triggers and doublers for a powerful deck list.</description>
     </item>
   </channel>
 </rss>

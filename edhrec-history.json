@@ -1,5 +1,29 @@
 [
  {
+  "title": "Top Ten Red One-Drops Only Printed Once",
+  "link": "https://edhrec.com/articles/top-ten-red-one-drops-only-printed-once",
+  "published": "2026-12-02T12:00:00Z",
+  "author": "Nicholas Lucchesi",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Wheel of Time Part 1 — Heroes | Beyond Universes Within",
+  "link": "https://edhrec.com/articles/the-wheel-of-time-part-1-heroes-beyond-universes-within",
+  "published": "2026-12-02T12:00:00Z",
+  "author": "Arnaud Gompertz",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Am I the Bolas? - Mystery Booster Commander Draft",
+  "link": "https://edhrec.com/articles/am-i-the-bolas-mystery-booster-commander-draft",
+  "published": "2026-12-02T00:00:00Z",
+  "author": "Mike Carrozza",
+  "category": "Opinion December 2, 2026",
+  "description": "When it comes to politics, how underhanded are you allowed to be? Where you do you draw the line at being a Bolas?"
+ },
+ {
   "title": "Doran, Besieged by Time | Budget Toughness Matters Deck Tech | The Lost Decks by Tyler Bucks",
   "link": "https://edhrec.com/articles/doran-besieged-by-time-budget-toughness-matters-deck-tech-the-lost-decks",
   "published": "2026-12-01T12:00:00Z",
@@ -12,16 +36,16 @@
   "link": "https://edhrec.com/articles/excellent-cards-for-commander-you-may-have-missed-in-2026",
   "published": "2026-12-01T12:00:00Z",
   "author": "Bennie Smith",
-  "category": "",
-  "description": ""
+  "category": "Lists December 1, 2026",
+  "description": "Wizards of the Coast unleashed a ton of brand new Magic cards, so Bennie is here to sift through them all and point out the gems you missed!"
  },
  {
   "title": "Ranking Every Reference to Black Lotus",
   "link": "https://edhrec.com/articles/ranking-every-reference-to-black-lotus",
   "published": "2026-12-01T12:00:00Z",
   "author": "Alejandro Fuentes",
-  "category": "",
-  "description": ""
+  "category": "Lists December 1, 2026",
+  "description": "Alejandro provides a second opinion on Black Lotus homages, from Abyssal to Petal, to see which ones Wizards — and Doug's ranking — actually got right."
  },
  {
   "title": "Meet the Couple Behind Convoke, a New Way to Play Commander",
@@ -774,29 +798,5 @@
   "author": "Cas Hinds",
   "category": "Opinion November 2, 2026",
   "description": "Board wipes aren’t just panic buttons: Cas makes the case for the tempo board wipe, a cheap, early sweeper to slow opponents and put you in front."
- },
- {
-  "title": "Dack Fayden, Helping Hand | Blink Deck Tech",
-  "link": "https://edhrec.com/articles/dack-helping-hand",
-  "published": "2026-11-02T00:00:00Z",
-  "author": "Ciel Collins",
-  "description": "Deck Techs 11/2/26 A pair of deck tech for Dack Fayden, Helping Hand, one a mono-white blink deck that steals your stuff back, and another ready to take the initiative.",
-  "category": "Deck Techs November 2, 2026"
- },
- {
-  "title": "EDHREC Halloween Anthology, Part 2: Six More Tales of Horror",
-  "link": "https://edhrec.com/articles/edhrec-halloween-anthology-part-2-six-more-tales-of-horror",
-  "published": "2026-10-30T00:00:00Z",
-  "author": "Josh Nelson",
-  "category": "Articles October 30, 2026",
-  "description": "For the second part of EDHREC's Halloween Anthology, we've returned with even more spooky tales of horror, dread, and woe!"
- },
- {
-  "title": "Isshin, Two Heavens As One | Commander Makeover",
-  "link": "https://edhrec.com/articles/isshin-two-heavens-as-one-commander-makeover",
-  "published": "2026-10-30T00:00:00Z",
-  "author": "Owain Roberts",
-  "category": "Deck Techs October 30, 2026",
-  "description": "A Commander Makeover for Isshin, Two Heavens as One, which brings in the best new attack triggers and doublers for a powerful deck list."
  }
 ]
