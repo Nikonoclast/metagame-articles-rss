@@ -1,5 +1,13 @@
 [
  {
+  "title": "December's Archidekt Deckbuilding Contest | A Celebration of 2026",
+  "link": "https://edhrec.com/articles/decembers-archidekt-deckbuilding-contest-a-celebration-of-2026",
+  "published": "2026-12-02T17:30:00Z",
+  "author": "Dana Roach",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Top Ten Red One-Drops Only Printed Once",
   "link": "https://edhrec.com/articles/top-ten-red-one-drops-only-printed-once",
   "published": "2026-12-02T12:00:00Z",
@@ -12,8 +20,8 @@
   "link": "https://edhrec.com/articles/the-wheel-of-time-part-1-heroes-beyond-universes-within",
   "published": "2026-12-02T12:00:00Z",
   "author": "Arnaud Gompertz",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 2, 2026",
+  "description": "Arnaud pays tribute to The Wheel of Time with this three-commander Bant deck, casting its heroes, relics, and places with regular Magic cards."
  },
  {
   "title": "Am I the Bolas? - Mystery Booster Commander Draft",
@@ -790,13 +798,5 @@
   "author": "Nick Price",
   "category": "Lists November 2, 2026",
   "description": "Counting down the 10 most played Commander 2021 (C21) cards in Commander, from Laelia and Monologue Tax to Inkshield and Cursed Mirror."
- },
- {
-  "title": "The Art of a Tempo Board Wipe in Commander",
-  "link": "https://edhrec.com/articles/the-art-of-a-tempo-board-wipe-in-commander",
-  "published": "2026-11-02T00:00:00Z",
-  "author": "Cas Hinds",
-  "category": "Opinion November 2, 2026",
-  "description": "Board wipes aren’t just panic buttons: Cas makes the case for the tempo board wipe, a cheap, early sweeper to slow opponents and put you in front."
  }
 ]

@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <item>
+      <title>December&#x27;s Archidekt Deckbuilding Contest | A Celebration of 2026</title>
+      <link>https://edhrec.com/articles/decembers-archidekt-deckbuilding-contest-a-celebration-of-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/decembers-archidekt-deckbuilding-contest-a-celebration-of-2026</guid>
+      <pubDate>Wed, 02 Dec 2026 17:30:00 GMT</pubDate>
+      <dc:creator>Dana Roach</dc:creator>
+    </item>
     <item>
       <title>Top Ten Red One-Drops Only Printed Once</title>
       <link>https://edhrec.com/articles/top-ten-red-one-drops-only-printed-once</link>
@@ -20,6 +27,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-wheel-of-time-part-1-heroes-beyond-universes-within</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Arnaud Gompertz</dc:creator>
+      <category>Deck Techs December 2, 2026</category>
+      <description>Arnaud pays tribute to The Wheel of Time with this three-commander Bant deck, casting its heroes, relics, and places with regular Magic cards.</description>
     </item>
     <item>
       <title>Am I the Bolas? - Mystery Booster Commander Draft</title>
@@ -891,15 +900,6 @@
       <dc:creator>Nick Price</dc:creator>
       <category>Lists November 2, 2026</category>
       <description>Counting down the 10 most played Commander 2021 (C21) cards in Commander, from Laelia and Monologue Tax to Inkshield and Cursed Mirror.</description>
-    </item>
-    <item>
-      <title>The Art of a Tempo Board Wipe in Commander</title>
-      <link>https://edhrec.com/articles/the-art-of-a-tempo-board-wipe-in-commander</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-art-of-a-tempo-board-wipe-in-commander</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Cas Hinds</dc:creator>
-      <category>Opinion November 2, 2026</category>
-      <description>Board wipes aren’t just panic buttons: Cas makes the case for the tempo board wipe, a cheap, early sweeper to slow opponents and put you in front.</description>
     </item>
   </channel>
 </rss>
