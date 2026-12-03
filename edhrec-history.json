@@ -1,5 +1,37 @@
 [
  {
+  "title": "Odyssey, Onslaught, and Seventh Edition | The Block Era",
+  "link": "https://edhrec.com/articles/odyssey-onslaught-and-seventh-edition-the-block-era",
+  "published": "2026-12-03T12:00:00Z",
+  "author": "Ezra Sassaman",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Chief Kyle, Transporter Tech | Landfall, Blink",
+  "link": "https://edhrec.com/articles/chief-kyle-transporter-tech-landfall-blink",
+  "published": "2026-12-03T12:00:00Z",
+  "author": "Kara Blinebry",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "My First MagicCon Experience as a Guest Creator",
+  "link": "https://edhrec.com/articles/my-first-magiccon-experience-as-a-guest-creator",
+  "published": "2026-12-03T00:00:00Z",
+  "author": "Landon Crispens",
+  "category": "Opinion December 3, 2026",
+  "description": "Landon recaps his first MagicCon Atlanta as a Creator badge holder, from Creator Central to the free activities and the long lines."
+ },
+ {
+  "title": "On Interactions, Egoism and Having a Good Time at a Commander Table",
+  "link": "https://edhrec.com/articles/on-interactions-egoism-and-having-a-good-time-at-a-commander-table",
+  "published": "2026-12-03T00:00:00Z",
+  "author": "Jonathan Zucchetti",
+  "category": "Opinion December 3, 2026",
+  "description": "Jonathan takes a look at why rushing to answer every threat can cost you a victory in games, and how to think about your interaction instead."
+ },
+ {
   "title": "December's Archidekt Deckbuilding Contest | A Celebration of 2026",
   "link": "https://edhrec.com/articles/decembers-archidekt-deckbuilding-contest-a-celebration-of-2026",
   "published": "2026-12-02T17:30:00Z",
@@ -12,8 +44,8 @@
   "link": "https://edhrec.com/articles/top-ten-red-one-drops-only-printed-once",
   "published": "2026-12-02T12:00:00Z",
   "author": "Nicholas Lucchesi",
-  "category": "",
-  "description": ""
+  "category": "Data December 2, 2026",
+  "description": "Nick digs into EDHREC data for the most-played red one-drops with only a single printing, including a Goblin with a medical degree."
  },
  {
   "title": "The Wheel of Time Part 1 — Heroes | Beyond Universes Within",
@@ -766,37 +798,5 @@
   "author": "Jeremy Rowe",
   "category": "Lists November 3, 2026",
   "description": "Are Whales viable in Commander? Jeremy gets into the bathysphere to explore what a H.M.S. Bounty, Unlikely Timeship might actually entail."
- },
- {
-  "title": "Best New Commanders from Star Trek",
-  "link": "https://edhrec.com/articles/best-new-commanders-from-star-trek",
-  "published": "2026-11-03T00:00:00Z",
-  "author": "Bennie Smith",
-  "category": "Lists November 3, 2026",
-  "description": "Star Trek is almost here! Which new commanders should you build decks around? Bennie's got some great tips!"
- },
- {
-  "title": "Captain Jean-Luc Picard | Mono-White Tokens on a Budget",
-  "link": "https://edhrec.com/articles/captain-jean-luc-picard-mono-white-tokens-on-a-budget",
-  "published": "2026-11-03T00:00:00Z",
-  "author": "Tyler Bucks",
-  "description": "Deck Techs 11/3/26 Tyler builds a budget Captain Jean-Luc Picard deck for about $30, as a mono-white token swarm with a six-Spacecraft toolbox to make it so.",
-  "category": "Deck Techs November 3, 2026"
- },
- {
-  "title": "Quark, Humble Proprietor | Mono Red Artifact Deck",
-  "link": "https://edhrec.com/articles/quark-humble-proprietor-mono-red-artifact-deck",
-  "published": "2026-11-02T00:00:00Z",
-  "author": "John Sherwood",
-  "category": "Deck Techs November 2, 2026",
-  "description": "A Treasure-fueled artifacts deck for Quark, Humble Proprietor, the Ferengi barkeep who hoards Treasure tokens and turns them into victory."
- },
- {
-  "title": "The Top 10 Most-Played Commander 2021 Cards",
-  "link": "https://edhrec.com/articles/the-top-10-most-played-commander-2021-cards",
-  "published": "2026-11-02T00:00:00Z",
-  "author": "Nick Price",
-  "category": "Lists November 2, 2026",
-  "description": "Counting down the 10 most played Commander 2021 (C21) cards in Commander, from Laelia and Monologue Tax to Inkshield and Cursed Mirror."
  }
 ]

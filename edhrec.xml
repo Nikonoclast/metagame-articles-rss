@@ -6,7 +6,39 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Odyssey, Onslaught, and Seventh Edition | The Block Era</title>
+      <link>https://edhrec.com/articles/odyssey-onslaught-and-seventh-edition-the-block-era</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/odyssey-onslaught-and-seventh-edition-the-block-era</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ezra Sassaman</dc:creator>
+    </item>
+    <item>
+      <title>Chief Kyle, Transporter Tech | Landfall, Blink</title>
+      <link>https://edhrec.com/articles/chief-kyle-transporter-tech-landfall-blink</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/chief-kyle-transporter-tech-landfall-blink</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Kara Blinebry</dc:creator>
+    </item>
+    <item>
+      <title>My First MagicCon Experience as a Guest Creator</title>
+      <link>https://edhrec.com/articles/my-first-magiccon-experience-as-a-guest-creator</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/my-first-magiccon-experience-as-a-guest-creator</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Landon Crispens</dc:creator>
+      <category>Opinion December 3, 2026</category>
+      <description>Landon recaps his first MagicCon Atlanta as a Creator badge holder, from Creator Central to the free activities and the long lines.</description>
+    </item>
+    <item>
+      <title>On Interactions, Egoism and Having a Good Time at a Commander Table</title>
+      <link>https://edhrec.com/articles/on-interactions-egoism-and-having-a-good-time-at-a-commander-table</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/on-interactions-egoism-and-having-a-good-time-at-a-commander-table</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jonathan Zucchetti</dc:creator>
+      <category>Opinion December 3, 2026</category>
+      <description>Jonathan takes a look at why rushing to answer every threat can cost you a victory in games, and how to think about your interaction instead.</description>
+    </item>
     <item>
       <title>December&#x27;s Archidekt Deckbuilding Contest | A Celebration of 2026</title>
       <link>https://edhrec.com/articles/decembers-archidekt-deckbuilding-contest-a-celebration-of-2026</link>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/top-ten-red-one-drops-only-printed-once</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Nicholas Lucchesi</dc:creator>
+      <category>Data December 2, 2026</category>
+      <description>Nick digs into EDHREC data for the most-played red one-drops with only a single printing, including a Goblin with a medical degree.</description>
     </item>
     <item>
       <title>The Wheel of Time Part 1 — Heroes | Beyond Universes Within</title>
@@ -864,42 +898,6 @@
       <dc:creator>Jeremy Rowe</dc:creator>
       <category>Lists November 3, 2026</category>
       <description>Are Whales viable in Commander? Jeremy gets into the bathysphere to explore what a H.M.S. Bounty, Unlikely Timeship might actually entail.</description>
-    </item>
-    <item>
-      <title>Best New Commanders from Star Trek</title>
-      <link>https://edhrec.com/articles/best-new-commanders-from-star-trek</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/best-new-commanders-from-star-trek</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Bennie Smith</dc:creator>
-      <category>Lists November 3, 2026</category>
-      <description>Star Trek is almost here! Which new commanders should you build decks around? Bennie&#x27;s got some great tips!</description>
-    </item>
-    <item>
-      <title>Captain Jean-Luc Picard | Mono-White Tokens on a Budget</title>
-      <link>https://edhrec.com/articles/captain-jean-luc-picard-mono-white-tokens-on-a-budget</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/captain-jean-luc-picard-mono-white-tokens-on-a-budget</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Tyler Bucks</dc:creator>
-      <category>Deck Techs November 3, 2026</category>
-      <description>Deck Techs 11/3/26 Tyler builds a budget Captain Jean-Luc Picard deck for about $30, as a mono-white token swarm with a six-Spacecraft toolbox to make it so.</description>
-    </item>
-    <item>
-      <title>Quark, Humble Proprietor | Mono Red Artifact Deck</title>
-      <link>https://edhrec.com/articles/quark-humble-proprietor-mono-red-artifact-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/quark-humble-proprietor-mono-red-artifact-deck</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>John Sherwood</dc:creator>
-      <category>Deck Techs November 2, 2026</category>
-      <description>A Treasure-fueled artifacts deck for Quark, Humble Proprietor, the Ferengi barkeep who hoards Treasure tokens and turns them into victory.</description>
-    </item>
-    <item>
-      <title>The Top 10 Most-Played Commander 2021 Cards</title>
-      <link>https://edhrec.com/articles/the-top-10-most-played-commander-2021-cards</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-most-played-commander-2021-cards</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Nick Price</dc:creator>
-      <category>Lists November 2, 2026</category>
-      <description>Counting down the 10 most played Commander 2021 (C21) cards in Commander, from Laelia and Monologue Tax to Inkshield and Cursed Mirror.</description>
     </item>
   </channel>
 </rss>
