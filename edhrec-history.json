@@ -1,19 +1,27 @@
 [
  {
+  "title": "Wizards of the Coast Acquires HeroForge",
+  "link": "https://edhrec.com/articles/wizards-of-the-coast-acquires-heroforge",
+  "published": "2026-12-03T16:30:00Z",
+  "author": "Josh Nelson",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Odyssey, Onslaught, and Seventh Edition | The Block Era",
   "link": "https://edhrec.com/articles/odyssey-onslaught-and-seventh-edition-the-block-era",
   "published": "2026-12-03T12:00:00Z",
   "author": "Ezra Sassaman",
-  "category": "",
-  "description": ""
+  "category": "Lists December 3, 2026",
+  "description": "Ezra revisits the Odyssey and Onslaught Standard era, from Psychatog to Seedborn Muse, and tracks which of its cards still matter in Commander."
  },
  {
   "title": "Chief Kyle, Transporter Tech | Landfall, Blink",
   "link": "https://edhrec.com/articles/chief-kyle-transporter-tech-landfall-blink",
   "published": "2026-12-03T12:00:00Z",
   "author": "Kara Blinebry",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 3, 2026",
+  "description": "Landfall is purely a green mechanic, right? Not today, it isn't! We're featuring a Landfall deck featuring Chief Kyle."
  },
  {
   "title": "My First MagicCon Experience as a Guest Creator",
@@ -36,8 +44,8 @@
   "link": "https://edhrec.com/articles/decembers-archidekt-deckbuilding-contest-a-celebration-of-2026",
   "published": "2026-12-02T17:30:00Z",
   "author": "Dana Roach",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews December 2, 2026",
+  "description": "Archidekt's final deckbuilding contest of 2026 asks for a Commander deck whose commanders were all first printed in this very year."
  },
  {
   "title": "Top Ten Red One-Drops Only Printed Once",
@@ -790,13 +798,5 @@
   "author": "Alejandro Fuentes",
   "category": "Lists November 3, 2026",
   "description": "The City on the Edge of Forever turns phasing into a lock, a combo, and pure ragebait. Alejandro looks to break the Star Trek Saga in Commander."
- },
- {
-  "title": "H.M.S. Bounty, Unlikely Timeship | Can We Save The Whales?",
-  "link": "https://edhrec.com/articles/building-whale-typal-with-h-m-s-bounty-unlikely-timeship",
-  "published": "2026-11-03T00:00:00Z",
-  "author": "Jeremy Rowe",
-  "category": "Lists November 3, 2026",
-  "description": "Are Whales viable in Commander? Jeremy gets into the bathysphere to explore what a H.M.S. Bounty, Unlikely Timeship might actually entail."
  }
 ]

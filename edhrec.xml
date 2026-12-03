@@ -6,13 +6,22 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Wizards of the Coast Acquires HeroForge</title>
+      <link>https://edhrec.com/articles/wizards-of-the-coast-acquires-heroforge</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/wizards-of-the-coast-acquires-heroforge</guid>
+      <pubDate>Thu, 03 Dec 2026 16:30:00 GMT</pubDate>
+      <dc:creator>Josh Nelson</dc:creator>
+    </item>
     <item>
       <title>Odyssey, Onslaught, and Seventh Edition | The Block Era</title>
       <link>https://edhrec.com/articles/odyssey-onslaught-and-seventh-edition-the-block-era</link>
       <guid isPermaLink="true">https://edhrec.com/articles/odyssey-onslaught-and-seventh-edition-the-block-era</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Ezra Sassaman</dc:creator>
+      <category>Lists December 3, 2026</category>
+      <description>Ezra revisits the Odyssey and Onslaught Standard era, from Psychatog to Seedborn Muse, and tracks which of its cards still matter in Commander.</description>
     </item>
     <item>
       <title>Chief Kyle, Transporter Tech | Landfall, Blink</title>
@@ -20,6 +29,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/chief-kyle-transporter-tech-landfall-blink</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Kara Blinebry</dc:creator>
+      <category>Deck Techs December 3, 2026</category>
+      <description>Landfall is purely a green mechanic, right? Not today, it isn&#x27;t! We&#x27;re featuring a Landfall deck featuring Chief Kyle.</description>
     </item>
     <item>
       <title>My First MagicCon Experience as a Guest Creator</title>
@@ -45,6 +56,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/decembers-archidekt-deckbuilding-contest-a-celebration-of-2026</guid>
       <pubDate>Wed, 02 Dec 2026 17:30:00 GMT</pubDate>
       <dc:creator>Dana Roach</dc:creator>
+      <category>News &amp; Reviews December 2, 2026</category>
+      <description>Archidekt&#x27;s final deckbuilding contest of 2026 asks for a Commander deck whose commanders were all first printed in this very year.</description>
     </item>
     <item>
       <title>Top Ten Red One-Drops Only Printed Once</title>
@@ -889,15 +902,6 @@
       <dc:creator>Alejandro Fuentes</dc:creator>
       <category>Lists November 3, 2026</category>
       <description>The City on the Edge of Forever turns phasing into a lock, a combo, and pure ragebait. Alejandro looks to break the Star Trek Saga in Commander.</description>
-    </item>
-    <item>
-      <title>H.M.S. Bounty, Unlikely Timeship | Can We Save The Whales?</title>
-      <link>https://edhrec.com/articles/building-whale-typal-with-h-m-s-bounty-unlikely-timeship</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/building-whale-typal-with-h-m-s-bounty-unlikely-timeship</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Jeremy Rowe</dc:creator>
-      <category>Lists November 3, 2026</category>
-      <description>Are Whales viable in Commander? Jeremy gets into the bathysphere to explore what a H.M.S. Bounty, Unlikely Timeship might actually entail.</description>
     </item>
   </channel>
 </rss>
