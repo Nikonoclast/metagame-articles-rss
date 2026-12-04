@@ -1,5 +1,13 @@
 [
  {
+  "title": "EDHREC's 2026 Holiday Gift Guide for Magic Players",
+  "link": "https://edhrec.com/articles/edhrecs-2026-holiday-gift-guide-for-magic-players",
+  "published": "2026-12-04T18:00:00Z",
+  "author": "Morgan Sanchez",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Miirym, Sentinel Wyrm | Commander Makeover",
   "link": "https://edhrec.com/articles/commander-makeover-miirym-sentinel-wyrm",
   "published": "2026-12-04T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/top-10-cedh-commanders-for-secret-dack",
   "published": "2026-12-04T12:00:00Z",
   "author": "DougY",
-  "category": "",
-  "description": ""
+  "category": "Lists December 4, 2026",
+  "description": "Dack might be a boring mono-white slog in cEDH as a commander, but what if it's hidden in the 99? Doug ranks the best fronts for a \"Secret\" Dack."
  },
  {
   "title": "Building Klingon Typal with Kor, Cause of Vengeance",
@@ -790,13 +798,5 @@
   "author": "Mike Carrozza",
   "category": "Opinion November 4, 2026",
   "description": "A player has been targeting you all night, then you return the favor and they explode. Who's in the wrong here?"
- },
- {
-  "title": "A Castlevania Deck Featuring the Good Guys | Beyond Universes Within",
-  "link": "https://edhrec.com/articles/a-castlevania-deck-featuring-the-good-guys-beyond-universes-within",
-  "published": "2026-11-04T00:00:00Z",
-  "author": "Arnaud Gompertz",
-  "category": "Deck Techs November 4, 2026",
-  "description": "This time it's about the good guys, as Arnaud crafts a Bracket 1 tribute to Castlevania’s heroes, the Belmonts, Alucard, and more."
  }
 ]

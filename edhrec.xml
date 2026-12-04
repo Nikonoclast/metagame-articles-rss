@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>EDHREC&#x27;s 2026 Holiday Gift Guide for Magic Players</title>
+      <link>https://edhrec.com/articles/edhrecs-2026-holiday-gift-guide-for-magic-players</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/edhrecs-2026-holiday-gift-guide-for-magic-players</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <dc:creator>Morgan Sanchez</dc:creator>
+    </item>
     <item>
       <title>Miirym, Sentinel Wyrm | Commander Makeover</title>
       <link>https://edhrec.com/articles/commander-makeover-miirym-sentinel-wyrm</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/top-10-cedh-commanders-for-secret-dack</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>DougY</dc:creator>
+      <category>Lists December 4, 2026</category>
+      <description>Dack might be a boring mono-white slog in cEDH as a commander, but what if it&#x27;s hidden in the 99? Doug ranks the best fronts for a &quot;Secret&quot; Dack.</description>
     </item>
     <item>
       <title>Building Klingon Typal with Kor, Cause of Vengeance</title>
@@ -889,15 +898,6 @@
       <dc:creator>Mike Carrozza</dc:creator>
       <category>Opinion November 4, 2026</category>
       <description>A player has been targeting you all night, then you return the favor and they explode. Who&#x27;s in the wrong here?</description>
-    </item>
-    <item>
-      <title>A Castlevania Deck Featuring the Good Guys | Beyond Universes Within</title>
-      <link>https://edhrec.com/articles/a-castlevania-deck-featuring-the-good-guys-beyond-universes-within</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/a-castlevania-deck-featuring-the-good-guys-beyond-universes-within</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Arnaud Gompertz</dc:creator>
-      <category>Deck Techs November 4, 2026</category>
-      <description>This time it&#x27;s about the good guys, as Arnaud crafts a Bracket 1 tribute to Castlevania’s heroes, the Belmonts, Alucard, and more.</description>
     </item>
   </channel>
 </rss>
