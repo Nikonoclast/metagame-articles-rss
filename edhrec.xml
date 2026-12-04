@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 16:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Miirym, Sentinel Wyrm | Commander Makeover</title>
+      <link>https://edhrec.com/articles/commander-makeover-miirym-sentinel-wyrm</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/commander-makeover-miirym-sentinel-wyrm</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Owain Roberts</dc:creator>
+    </item>
+    <item>
+      <title>Which Cards Are Hot and Cold for Ellivere of the Wild Court? | Fire and Ice</title>
+      <link>https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ellivere-of-the-wild-court-fire-and-ice</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ellivere-of-the-wild-court-fire-and-ice</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Julia Maddalena</dc:creator>
+    </item>
+    <item>
+      <title>Top 10 cEDH Commanders for &quot;Secret Dack&quot;</title>
+      <link>https://edhrec.com/articles/top-10-cedh-commanders-for-secret-dack</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/top-10-cedh-commanders-for-secret-dack</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>DougY</dc:creator>
+    </item>
+    <item>
+      <title>Building Klingon Typal with Kor, Cause of Vengeance</title>
+      <link>https://edhrec.com/articles/building-klingon-typal-with-kor-cause-of-vengeance</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/building-klingon-typal-with-kor-cause-of-vengeance</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jeremy Rowe</dc:creator>
+      <category>Deck Techs December 4, 2026</category>
+      <description>Jeremy builds Klingon typal aggro around Kor, Cause of Vengeance, a Mardu commander that turns each attack into card draw and a stat bump.</description>
+    </item>
     <item>
       <title>Wizards of the Coast Acquires HeroForge</title>
       <link>https://edhrec.com/articles/wizards-of-the-coast-acquires-heroforge</link>
       <guid isPermaLink="true">https://edhrec.com/articles/wizards-of-the-coast-acquires-heroforge</guid>
       <pubDate>Thu, 03 Dec 2026 16:30:00 GMT</pubDate>
       <dc:creator>Josh Nelson</dc:creator>
+      <category>News &amp; Reviews December 3, 2026</category>
+      <description>On Thursday, December 3rd, Wizards of the Coast has officially announced their acquisition of HeroForge, a browser-based miniature creator.</description>
     </item>
     <item>
       <title>Odyssey, Onslaught, and Seventh Edition | The Block Era</title>
@@ -866,42 +898,6 @@
       <dc:creator>Arnaud Gompertz</dc:creator>
       <category>Deck Techs November 4, 2026</category>
       <description>This time it&#x27;s about the good guys, as Arnaud crafts a Bracket 1 tribute to Castlevania’s heroes, the Belmonts, Alucard, and more.</description>
-    </item>
-    <item>
-      <title>The Best Lands and Artifacts in Star Trek</title>
-      <link>https://edhrec.com/articles/the-best-lands-and-artifacts-in-star-trek</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-best-lands-and-artifacts-in-star-trek</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Nicholas Lucchesi</dc:creator>
-      <category>News &amp; Reviews November 4, 2026</category>
-      <description>A card-by-card review of every new land and artifact in Star Trek and its Commander decks, from the best Spacecraft to the biggest misses.</description>
-    </item>
-    <item>
-      <title>Secret Lair Drop: Rise of the Polygons for Extra Life 2026</title>
-      <link>https://edhrec.com/articles/secret-lair-drop-rise-of-the-polygons-for-extra-life-2026</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/secret-lair-drop-rise-of-the-polygons-for-extra-life-2026</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Morgan Sanchez</dc:creator>
-      <category>News &amp; Reviews November 3, 2026</category>
-      <description>Rise alongside your fellow planeswalkers to support a great cause with the 2026 Extra Life Secret Lair: Rise of the Polygons!</description>
-    </item>
-    <item>
-      <title>Heroes &amp; Villains Sets off for MagicCon Atlanta With Merch</title>
-      <link>https://edhrec.com/articles/heroes-villains-sets-off-for-magiccon-atlanta-with-merch</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/heroes-villains-sets-off-for-magiccon-atlanta-with-merch</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>News &amp; Reviews November 3, 2026</category>
-      <description>Heroes &amp; Villains is partnering with Magic: The Gathering to bring some really cool apparel to MagicCon Atlanta!</description>
-    </item>
-    <item>
-      <title>Five Ways to Use The City on the Edge of Forever</title>
-      <link>https://edhrec.com/articles/five-ways-to-use-the-city-on-the-edge-of-forever</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/five-ways-to-use-the-city-on-the-edge-of-forever</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Alejandro Fuentes</dc:creator>
-      <category>Lists November 3, 2026</category>
-      <description>The City on the Edge of Forever turns phasing into a lock, a combo, and pure ragebait. Alejandro looks to break the Star Trek Saga in Commander.</description>
     </item>
   </channel>
 </rss>

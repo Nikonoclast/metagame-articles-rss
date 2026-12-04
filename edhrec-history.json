@@ -1,11 +1,43 @@
 [
  {
+  "title": "Miirym, Sentinel Wyrm | Commander Makeover",
+  "link": "https://edhrec.com/articles/commander-makeover-miirym-sentinel-wyrm",
+  "published": "2026-12-04T12:00:00Z",
+  "author": "Owain Roberts",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Which Cards Are Hot and Cold for Ellivere of the Wild Court? | Fire and Ice",
+  "link": "https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ellivere-of-the-wild-court-fire-and-ice",
+  "published": "2026-12-04T12:00:00Z",
+  "author": "Julia Maddalena",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Top 10 cEDH Commanders for \"Secret Dack\"",
+  "link": "https://edhrec.com/articles/top-10-cedh-commanders-for-secret-dack",
+  "published": "2026-12-04T12:00:00Z",
+  "author": "DougY",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Building Klingon Typal with Kor, Cause of Vengeance",
+  "link": "https://edhrec.com/articles/building-klingon-typal-with-kor-cause-of-vengeance",
+  "published": "2026-12-04T00:00:00Z",
+  "author": "Jeremy Rowe",
+  "category": "Deck Techs December 4, 2026",
+  "description": "Jeremy builds Klingon typal aggro around Kor, Cause of Vengeance, a Mardu commander that turns each attack into card draw and a stat bump."
+ },
+ {
   "title": "Wizards of the Coast Acquires HeroForge",
   "link": "https://edhrec.com/articles/wizards-of-the-coast-acquires-heroforge",
   "published": "2026-12-03T16:30:00Z",
   "author": "Josh Nelson",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews December 3, 2026",
+  "description": "On Thursday, December 3rd, Wizards of the Coast has officially announced their acquisition of HeroForge, a browser-based miniature creator."
  },
  {
   "title": "Odyssey, Onslaught, and Seventh Edition | The Block Era",
@@ -766,37 +798,5 @@
   "author": "Arnaud Gompertz",
   "category": "Deck Techs November 4, 2026",
   "description": "This time it's about the good guys, as Arnaud crafts a Bracket 1 tribute to Castlevania’s heroes, the Belmonts, Alucard, and more."
- },
- {
-  "title": "The Best Lands and Artifacts in Star Trek",
-  "link": "https://edhrec.com/articles/the-best-lands-and-artifacts-in-star-trek",
-  "published": "2026-11-04T00:00:00Z",
-  "author": "Nicholas Lucchesi",
-  "category": "News & Reviews November 4, 2026",
-  "description": "A card-by-card review of every new land and artifact in Star Trek and its Commander decks, from the best Spacecraft to the biggest misses."
- },
- {
-  "title": "Secret Lair Drop: Rise of the Polygons for Extra Life 2026",
-  "link": "https://edhrec.com/articles/secret-lair-drop-rise-of-the-polygons-for-extra-life-2026",
-  "published": "2026-11-03T00:00:00Z",
-  "author": "Morgan Sanchez",
-  "category": "News & Reviews November 3, 2026",
-  "description": "Rise alongside your fellow planeswalkers to support a great cause with the 2026 Extra Life Secret Lair: Rise of the Polygons!"
- },
- {
-  "title": "Heroes & Villains Sets off for MagicCon Atlanta With Merch",
-  "link": "https://edhrec.com/articles/heroes-villains-sets-off-for-magiccon-atlanta-with-merch",
-  "published": "2026-11-03T00:00:00Z",
-  "author": "Josh Nelson",
-  "category": "News & Reviews November 3, 2026",
-  "description": "Heroes & Villains is partnering with Magic: The Gathering to bring some really cool apparel to MagicCon Atlanta!"
- },
- {
-  "title": "Five Ways to Use The City on the Edge of Forever",
-  "link": "https://edhrec.com/articles/five-ways-to-use-the-city-on-the-edge-of-forever",
-  "published": "2026-11-03T00:00:00Z",
-  "author": "Alejandro Fuentes",
-  "category": "Lists November 3, 2026",
-  "description": "The City on the Edge of Forever turns phasing into a lock, a combo, and pure ragebait. Alejandro looks to break the Star Trek Saga in Commander."
  }
 ]
