@@ -6,7 +6,16 @@
     <description>Latest Magic: The Gathering articles from Metagame.info</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Modern Modern Mtg December 2026 Metagame After The Broodscale Ban</title>
+      <link>https://metagame.info/en-us/mtg/articles/modern-modern-mtg-december-2026-metagame-after-the-broodscale-ban</link>
+      <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/modern-modern-mtg-december-2026-metagame-after-the-broodscale-ban</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Karol Malota</dc:creator>
+      <category>Modern</category>
+      <description>Modern - by Karol Malota</description>
+    </item>
     <item>
       <title>Legacy Dimir Hogaak Wins In Tokyo And Legacy Looks To Lucca</title>
       <link>https://metagame.info/en-us/mtg/articles/legacy-dimir-hogaak-wins-in-tokyo-and-legacy-looks-to-lucca</link>
@@ -897,15 +906,6 @@
       <dc:creator>Federico Egidi</dc:creator>
       <category>Guides</category>
       <description>Guides - by Federico Egidi</description>
-    </item>
-    <item>
-      <title>Strategy The Most Hated Decks In History</title>
-      <link>https://metagame.info/en-us/mtg/articles/strategy-the-most-hated-decks-in-history</link>
-      <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/strategy-the-most-hated-decks-in-history</guid>
-      <pubDate>Tue, 04 Dec 2012 00:00:00 GMT</pubDate>
-      <dc:creator>Giacomo Bonati</dc:creator>
-      <category>Guides</category>
-      <description>Guides - by Giacomo Bonati</description>
     </item>
   </channel>
 </rss>
