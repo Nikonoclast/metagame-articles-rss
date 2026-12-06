@@ -1,5 +1,13 @@
 [
  {
+  "title": "Pauper Pauper In 2026 From A To Zeta Set",
+  "link": "https://metagame.info/en-us/mtg/articles/pauper-pauper-in-2026-from-a-to-zeta-set",
+  "published": "2026-12-06T00:00:00Z",
+  "author": "Flavio Ausilio",
+  "category": "Pauper",
+  "description": "Pauper - by Flavio Ausilio"
+ },
+ {
   "title": "Modern Modern Mtg December 2026 Metagame After The Broodscale Ban",
   "link": "https://metagame.info/en-us/mtg/articles/modern-modern-mtg-december-2026-metagame-after-the-broodscale-ban",
   "published": "2026-12-04T00:00:00Z",
@@ -790,13 +798,5 @@
   "author": "Jimmy Caroli",
   "category": "Modern",
   "description": "Modern - by Jimmy Caroli"
- },
- {
-  "title": "Guide Cockatrice Installation And Configuration",
-  "link": "https://metagame.info/en-us/mtg/articles/guide-cockatrice-installation-and-configuration",
-  "published": "2020-04-07T00:00:00Z",
-  "author": "Federico Egidi",
-  "category": "Guides",
-  "description": "Guides - by Federico Egidi"
  }
 ]
