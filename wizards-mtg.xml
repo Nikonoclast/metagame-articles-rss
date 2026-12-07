@@ -6,7 +6,13 @@
     <description>Latest Magic: The Gathering articles and news from Wizards of the Coast.</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/wizards-mtg.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <item>
+      <title>State of Design 2026, Part 1</title>
+      <link>https://www.magic.wizards.com/en/news/making-magic/state-of-design-2026-part-1</link>
+      <guid isPermaLink="true">https://www.magic.wizards.com/en/news/making-magic/state-of-design-2026-part-1</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Love Your Local Game Store Returns with a New Sol Ring Promo</title>
       <link>https://www.magic.wizards.com/en/news/announcements/love-your-local-game-store-returns-with-a-new-sol-ring-promo</link>

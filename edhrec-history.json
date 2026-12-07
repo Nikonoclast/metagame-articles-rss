@@ -1,5 +1,13 @@
 [
  {
+  "title": "MagicCon: The Gathering Grounds",
+  "link": "https://edhrec.com/articles/magiccon-the-gathering-grounds",
+  "published": "2026-12-07T16:00:00Z",
+  "author": "Cas Hinds",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "The Top 10 Most-Played Foundations Jumpstart Cards",
   "link": "https://edhrec.com/articles/the-top-10-most-played-foundations-jumpstart-cards",
   "published": "2026-12-07T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/love-of-the-game-sefris-of-the-hidden-ways",
   "published": "2026-12-07T12:00:00Z",
   "author": "Christian Alexander",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 7, 2026",
+  "description": "Christian opens The Love of the Game with former EDHREC writer Mason on why he plays Magic and his Esper Sefris of the Hidden Ways deck."
  },
  {
   "title": "EDHREC's 2026 Holiday Gift Guide for Magic Players",
@@ -790,13 +798,5 @@
   "author": "Jonathan Zucchetti",
   "category": "News & Reviews November 5, 2026",
   "description": "From Deanna Troi to a trio of Borg, these Star Trek commanders can teach new players combat, card draw, politics, and artifact synergies."
- },
- {
-  "title": "Smooth Sailing: The Best Commander Smoothers of 2026",
-  "link": "https://edhrec.com/articles/smooth-sailing-the-best-commander-smoothers-of-2026",
-  "published": "2026-11-05T00:00:00Z",
-  "author": "Ezra Sassaman",
-  "category": "Lists November 5, 2026",
-  "description": "The best smoothers of 2026: cheap Commander cards that find early land drops and stay useful late, sorted by color with commander pairings."
  }
 ]
