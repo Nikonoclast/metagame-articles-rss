@@ -1,5 +1,29 @@
 [
  {
+  "title": "The Top 10 Most-Played Foundations Jumpstart Cards",
+  "link": "https://edhrec.com/articles/the-top-10-most-played-foundations-jumpstart-cards",
+  "published": "2026-12-07T12:00:00Z",
+  "author": "Nick Price",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Five Ways To Use Heartless Summoning",
+  "link": "https://edhrec.com/articles/five-ways-to-use-heartless-summoning",
+  "published": "2026-12-07T12:00:00Z",
+  "author": "Alejandro Fuentes",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Love of the Game - Sefris of the Hidden Ways",
+  "link": "https://edhrec.com/articles/love-of-the-game-sefris-of-the-hidden-ways",
+  "published": "2026-12-07T12:00:00Z",
+  "author": "Christian Alexander",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "EDHREC's 2026 Holiday Gift Guide for Magic Players",
   "link": "https://edhrec.com/articles/edhrecs-2026-holiday-gift-guide-for-magic-players",
   "published": "2026-12-04T18:00:00Z",
@@ -12,16 +36,16 @@
   "link": "https://edhrec.com/articles/commander-makeover-miirym-sentinel-wyrm",
   "published": "2026-12-04T12:00:00Z",
   "author": "Owain Roberts",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 4, 2026",
+  "description": "Owain gives Miirym, Sentinel Wyrm a Commander Makeover, digging through Tarkir Dragonstorm for cards the preeminent Temur Dragon deck wants."
  },
  {
   "title": "Which Cards Are Hot and Cold for Ellivere of the Wild Court? | Fire and Ice",
   "link": "https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ellivere-of-the-wild-court-fire-and-ice",
   "published": "2026-12-04T12:00:00Z",
   "author": "Julia Maddalena",
-  "category": "",
-  "description": ""
+  "category": "cEDH December 4, 2026",
+  "description": "Julia analyzes cEDH data on Ellivere of the Wild Court to see which Stax pieces are heating up and which ones are headed to the freezer."
  },
  {
   "title": "Top 10 cEDH Commanders for \"Secret Dack\"",
@@ -774,29 +798,5 @@
   "author": "Ezra Sassaman",
   "category": "Lists November 5, 2026",
   "description": "The best smoothers of 2026: cheap Commander cards that find early land drops and stay useful late, sorted by color with commander pairings."
- },
- {
-  "title": "Mystery Booster Commander's Best Combo Cards, Ranked | Wombo Combo",
-  "link": "https://edhrec.com/articles/mystery-booster-commanders-best-combo-cards-ranked-wombo-combo",
-  "published": "2026-11-05T00:00:00Z",
-  "author": "Ethan Coover",
-  "description": "Lists 11/5/26 With Mystery Booster Commander Edition coming, Ethan ranks the top 10 combo cards by Commander Spellbook data, from Ekthi to Massimo.",
-  "category": "Lists November 5, 2026"
- },
- {
-  "title": "November's Archidekt Deckbuilding Contest | Deep Cuts Only",
-  "link": "https://edhrec.com/articles/novembers-archidekt-deckbuilding-contest-deep-cuts-only",
-  "published": "2026-11-04T00:00:00Z",
-  "author": "Dana Roach",
-  "category": "News & Reviews November 4, 2026",
-  "description": "November’s Archidekt Deckbuilding Contest wants an underplayed commander with fewer than 500 EDHREC decks. Here’s how to enter and win."
- },
- {
-  "title": "Am I the Bolas? - *Points Finger*",
-  "link": "https://edhrec.com/articles/am-i-the-bolas-points-finger",
-  "published": "2026-11-04T00:00:00Z",
-  "author": "Mike Carrozza",
-  "category": "Opinion November 4, 2026",
-  "description": "A player has been targeting you all night, then you return the favor and they explode. Who's in the wrong here?"
  }
 ]

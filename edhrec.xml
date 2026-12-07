@@ -6,7 +6,28 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Top 10 Most-Played Foundations Jumpstart Cards</title>
+      <link>https://edhrec.com/articles/the-top-10-most-played-foundations-jumpstart-cards</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-most-played-foundations-jumpstart-cards</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Nick Price</dc:creator>
+    </item>
+    <item>
+      <title>Five Ways To Use Heartless Summoning</title>
+      <link>https://edhrec.com/articles/five-ways-to-use-heartless-summoning</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/five-ways-to-use-heartless-summoning</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Alejandro Fuentes</dc:creator>
+    </item>
+    <item>
+      <title>Love of the Game - Sefris of the Hidden Ways</title>
+      <link>https://edhrec.com/articles/love-of-the-game-sefris-of-the-hidden-ways</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/love-of-the-game-sefris-of-the-hidden-ways</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Christian Alexander</dc:creator>
+    </item>
     <item>
       <title>EDHREC&#x27;s 2026 Holiday Gift Guide for Magic Players</title>
       <link>https://edhrec.com/articles/edhrecs-2026-holiday-gift-guide-for-magic-players</link>
@@ -20,6 +41,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/commander-makeover-miirym-sentinel-wyrm</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Owain Roberts</dc:creator>
+      <category>Deck Techs December 4, 2026</category>
+      <description>Owain gives Miirym, Sentinel Wyrm a Commander Makeover, digging through Tarkir Dragonstorm for cards the preeminent Temur Dragon deck wants.</description>
     </item>
     <item>
       <title>Which Cards Are Hot and Cold for Ellivere of the Wild Court? | Fire and Ice</title>
@@ -27,6 +50,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ellivere-of-the-wild-court-fire-and-ice</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Julia Maddalena</dc:creator>
+      <category>cEDH December 4, 2026</category>
+      <description>Julia analyzes cEDH data on Ellivere of the Wild Court to see which Stax pieces are heating up and which ones are headed to the freezer.</description>
     </item>
     <item>
       <title>Top 10 cEDH Commanders for &quot;Secret Dack&quot;</title>
@@ -871,33 +896,6 @@
       <dc:creator>Ezra Sassaman</dc:creator>
       <category>Lists November 5, 2026</category>
       <description>The best smoothers of 2026: cheap Commander cards that find early land drops and stay useful late, sorted by color with commander pairings.</description>
-    </item>
-    <item>
-      <title>Mystery Booster Commander&#x27;s Best Combo Cards, Ranked | Wombo Combo</title>
-      <link>https://edhrec.com/articles/mystery-booster-commanders-best-combo-cards-ranked-wombo-combo</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/mystery-booster-commanders-best-combo-cards-ranked-wombo-combo</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Ethan Coover</dc:creator>
-      <category>Lists November 5, 2026</category>
-      <description>Lists 11/5/26 With Mystery Booster Commander Edition coming, Ethan ranks the top 10 combo cards by Commander Spellbook data, from Ekthi to Massimo.</description>
-    </item>
-    <item>
-      <title>November&#x27;s Archidekt Deckbuilding Contest | Deep Cuts Only</title>
-      <link>https://edhrec.com/articles/novembers-archidekt-deckbuilding-contest-deep-cuts-only</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/novembers-archidekt-deckbuilding-contest-deep-cuts-only</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Dana Roach</dc:creator>
-      <category>News &amp; Reviews November 4, 2026</category>
-      <description>November’s Archidekt Deckbuilding Contest wants an underplayed commander with fewer than 500 EDHREC decks. Here’s how to enter and win.</description>
-    </item>
-    <item>
-      <title>Am I the Bolas? - *Points Finger*</title>
-      <link>https://edhrec.com/articles/am-i-the-bolas-points-finger</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-points-finger</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Mike Carrozza</dc:creator>
-      <category>Opinion November 4, 2026</category>
-      <description>A player has been targeting you all night, then you return the favor and they explode. Who&#x27;s in the wrong here?</description>
     </item>
   </channel>
 </rss>
