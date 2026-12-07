@@ -6,7 +6,13 @@
     <description>Latest Magic: The Gathering articles and news from Wizards of the Coast.</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/wizards-mtg.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>MTG Arena Announcements – December 7, 2026</title>
+      <link>https://www.magic.wizards.com/en/news/mtg-arena/announcements-december-7-2026</link>
+      <guid isPermaLink="true">https://www.magic.wizards.com/en/news/mtg-arena/announcements-december-7-2026</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>State of Design 2026, Part 1</title>
       <link>https://www.magic.wizards.com/en/news/making-magic/state-of-design-2026-part-1</link>
