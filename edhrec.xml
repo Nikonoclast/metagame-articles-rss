@@ -6,13 +6,36 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The 5 Best Commander Precons of 2026</title>
+      <link>https://edhrec.com/articles/the-5-best-commander-precons-of-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-5-best-commander-precons-of-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ciel Collins</dc:creator>
+    </item>
+    <item>
+      <title>Prismari, the Inspiration | Spellslinger Storm Budget Deck Tech | The Lost Decks</title>
+      <link>https://edhrec.com/articles/prismari-the-inspiration-spellslinger-storm-budget-deck-tech-the-lost-decks</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/prismari-the-inspiration-spellslinger-storm-budget-deck-tech-the-lost-decks</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Tyler Bucks</dc:creator>
+    </item>
+    <item>
+      <title>Building Oops All Spells in cEDH</title>
+      <link>https://edhrec.com/articles/building-oops-all-spells-in-cedh</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/building-oops-all-spells-in-cedh</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Harvey McGuinness</dc:creator>
+    </item>
     <item>
       <title>MagicCon: The Gathering Grounds</title>
       <link>https://edhrec.com/articles/magiccon-the-gathering-grounds</link>
       <guid isPermaLink="true">https://edhrec.com/articles/magiccon-the-gathering-grounds</guid>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
       <dc:creator>Cas Hinds</dc:creator>
+      <category>Opinion December 7, 2026</category>
+      <description>Cas looks back on finding community at MagicCon, from The Gathering Grounds and the groups that shaped them to MelaninMagic&#x27;s Atlanta debut.</description>
     </item>
     <item>
       <title>The Top 10 Most-Played Foundations Jumpstart Cards</title>
@@ -20,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-most-played-foundations-jumpstart-cards</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Nick Price</dc:creator>
+      <category>Data December 7, 2026</category>
+      <description>Nick ranks the 10 most played Foundations Jumpstart cards in Commander by EDHREC data, from a Warrior who makes Cowards to a Goblin general.</description>
     </item>
     <item>
       <title>Five Ways To Use Heartless Summoning</title>
@@ -27,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/five-ways-to-use-heartless-summoning</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Alejandro Fuentes</dc:creator>
+      <category>Lists December 7, 2026</category>
+      <description>Alejandro finds five ways to use Heartless Summoning, from janky Shirei loops to an Acererak combo and the commander it completely ruins.</description>
     </item>
     <item>
       <title>Love of the Game - Sefris of the Hidden Ways</title>
@@ -869,33 +896,6 @@
       <dc:creator>Josh Nelson</dc:creator>
       <category>News &amp; Reviews November 5, 2026</category>
       <description>Wizards of the Coast is looking to help marginalized Magic fans get to MagicCon Tokyo with a $2000 grant through the New Perspectives grant!</description>
-    </item>
-    <item>
-      <title>D&#x27;Vana Tendi, Optimistic Ensign | Big Mana Artifacts Deck</title>
-      <link>https://edhrec.com/articles/dvana-tendi-optimistic-ensign-big-mana-artifacts-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/dvana-tendi-optimistic-ensign-big-mana-artifacts-deck</guid>
-      <pubDate>Thu, 05 Nov 2026 22:18:00 GMT</pubDate>
-      <dc:creator>Kara Blinebry</dc:creator>
-      <category>Deck Techs November 5, 2026</category>
-      <description>We&#x27;re getting cards from all over the Star Trek universe, and that includes Lower Decks! Come check out this D&#x27;vana Tendi deck tech.</description>
-    </item>
-    <item>
-      <title>The Best Nonlegendary Creatures in Star Trek</title>
-      <link>https://edhrec.com/articles/the-best-nonlegendary-creatures-in-star-trek</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-best-nonlegendary-creatures-in-star-trek</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Chris Guest</dc:creator>
-      <category>Lists November 5, 2026</category>
-      <description>From landfall staples to a brand-new two-drop discard threat, these are the 10 best nonlegendary creatures in Star Trek and its precons.</description>
-    </item>
-    <item>
-      <title>The Best Star Trek Commanders for Beginners</title>
-      <link>https://edhrec.com/articles/the-best-star-trek-commanders-for-beginners</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-best-star-trek-commanders-for-beginners</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Jonathan Zucchetti</dc:creator>
-      <category>News &amp; Reviews November 5, 2026</category>
-      <description>From Deanna Troi to a trio of Borg, these Star Trek commanders can teach new players combat, card draw, politics, and artifact synergies.</description>
     </item>
   </channel>
 </rss>
