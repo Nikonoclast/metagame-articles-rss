@@ -1,5 +1,13 @@
 [
  {
+  "title": "Star Wars Universes Beyond Coming Out in 2027",
+  "link": "https://edhrec.com/articles/star-wars-universes-beyond-coming-out-in-2027",
+  "published": "2026-12-08T18:00:00Z",
+  "author": "Josh Nelson",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "The 5 Best Commander Precons of 2026",
   "link": "https://edhrec.com/articles/the-5-best-commander-precons-of-2026",
   "published": "2026-12-08T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/building-oops-all-spells-in-cedh",
   "published": "2026-12-08T12:00:00Z",
   "author": "Harvey McGuinness",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 8, 2026",
+  "description": "Harvey breaks down the mindbending Jund Rograkh/Reyhan Oops, All Spells, the landless cEDH deck built to empty its library and win on turn one."
  },
  {
   "title": "Glimpse the Core: Playing Expensive Creatures in Commander",
@@ -790,13 +798,5 @@
   "author": "Jeremy Rowe",
   "category": "News & Reviews November 6, 2026",
   "description": "The best Star Trek cards for Typal Commander decks, from the federation mechanic to Picard, Sisko, Worf, and Klingon-pumping General Chang."
- },
- {
-  "title": "Magic Movie Adds Maya Hawke to Cast List",
-  "link": "https://edhrec.com/articles/magic-movie-adds-maya-hawke-to-cast-list",
-  "published": "2026-11-05T22:18:00Z",
-  "author": "Josh Nelson",
-  "category": "News & Reviews November 5, 2026",
-  "description": "The Magic movie has cast Maya Hawke (of Stranger Things fame, among others) in a yet-undisclosed role. Could she be Chandra?"
  }
 ]

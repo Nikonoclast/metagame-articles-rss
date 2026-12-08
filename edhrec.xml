@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Star Wars Universes Beyond Coming Out in 2027</title>
+      <link>https://edhrec.com/articles/star-wars-universes-beyond-coming-out-in-2027</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/star-wars-universes-beyond-coming-out-in-2027</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+      <dc:creator>Josh Nelson</dc:creator>
+    </item>
     <item>
       <title>The 5 Best Commander Precons of 2026</title>
       <link>https://edhrec.com/articles/the-5-best-commander-precons-of-2026</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/building-oops-all-spells-in-cedh</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Harvey McGuinness</dc:creator>
+      <category>Deck Techs December 8, 2026</category>
+      <description>Harvey breaks down the mindbending Jund Rograkh/Reyhan Oops, All Spells, the landless cEDH deck built to empty its library and win on turn one.</description>
     </item>
     <item>
       <title>Glimpse the Core: Playing Expensive Creatures in Commander</title>
@@ -887,15 +896,6 @@
       <dc:creator>Jeremy Rowe</dc:creator>
       <category>News &amp; Reviews November 6, 2026</category>
       <description>The best Star Trek cards for Typal Commander decks, from the federation mechanic to Picard, Sisko, Worf, and Klingon-pumping General Chang.</description>
-    </item>
-    <item>
-      <title>Magic Movie Adds Maya Hawke to Cast List</title>
-      <link>https://edhrec.com/articles/magic-movie-adds-maya-hawke-to-cast-list</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/magic-movie-adds-maya-hawke-to-cast-list</guid>
-      <pubDate>Thu, 05 Nov 2026 22:18:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>News &amp; Reviews November 5, 2026</category>
-      <description>The Magic movie has cast Maya Hawke (of Stranger Things fame, among others) in a yet-undisclosed role. Could she be Chandra?</description>
     </item>
   </channel>
 </rss>
