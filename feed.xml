@@ -6,7 +6,16 @@
     <description>Latest Magic: The Gathering articles from Metagame.info</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Legacy Eternal Weekend Europe Orzhov Midrange Beats Hogaak Again</title>
+      <link>https://metagame.info/en-us/mtg/articles/legacy-eternal-weekend-europe-orzhov-midrange-beats-hogaak-again</link>
+      <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/legacy-eternal-weekend-europe-orzhov-midrange-beats-hogaak-again</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Niccolò Fioletti</dc:creator>
+      <category>Legacy</category>
+      <description>Legacy - by Niccolò Fioletti</description>
+    </item>
     <item>
       <title>Pauper Pauper In 2026 From A To Zeta Set</title>
       <link>https://metagame.info/en-us/mtg/articles/pauper-pauper-in-2026-from-a-to-zeta-set</link>
@@ -897,15 +906,6 @@
       <dc:creator>Mr.B</dc:creator>
       <category>Pauper</category>
       <description>Pauper - by Mr.B</description>
-    </item>
-    <item>
-      <title>Modern Report Amulet Titan Nordic Masters</title>
-      <link>https://metagame.info/en-us/mtg/articles/modern-report-amulet-titan-nordic-masters</link>
-      <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/modern-report-amulet-titan-nordic-masters</guid>
-      <pubDate>Mon, 11 Sep 2023 00:00:00 GMT</pubDate>
-      <dc:creator>Jimmy Caroli</dc:creator>
-      <category>Modern</category>
-      <description>Modern - by Jimmy Caroli</description>
     </item>
   </channel>
 </rss>
