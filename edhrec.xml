@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Magic: The Gathering Nail Art With The Counterspell Countess</title>
+      <link>https://edhrec.com/articles/magic-the-gathering-nail-art-with-the-counterspell-countess</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/magic-the-gathering-nail-art-with-the-counterspell-countess</guid>
+      <pubDate>Wed, 09 Dec 2026 17:30:00 GMT</pubDate>
+      <dc:creator>Nick Wolf</dc:creator>
+    </item>
     <item>
       <title>Ranking the Best Cat Combo Cards in Commander | Wombo Combo</title>
       <link>https://edhrec.com/articles/ranking-the-best-cat-combo-cards-in-commander-wombo-combo</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/unbearable-pain-with-this-duskana-the-rage-mother-trimmed-deck</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Arnaud Gompertz</dc:creator>
+      <category>Deck Techs December 9, 2026</category>
+      <description>Arnaud trims Duskana, the Rage Mother from 320 candidates for the deck&#x27;s 99 down to a 100-card budget list of 2/2s, capped at $1.10 a card.</description>
     </item>
     <item>
       <title>Star Wars Universes Beyond Coming Out in 2027</title>
@@ -887,15 +896,6 @@
       <dc:creator>GGards</dc:creator>
       <category>Changelog November 6, 2026</category>
       <description>GGards returns to provide insight into recent performance upgrades made to the site, as well as a number of bug fixes and features added.</description>
-    </item>
-    <item>
-      <title>Mizzix&#x27;s Seize Control | Precon Remastered</title>
-      <link>https://edhrec.com/articles/mizzixs-seize-control-precon-remastered</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/mizzixs-seize-control-precon-remastered</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Owain Roberts</dc:creator>
-      <category>Deck Techs November 6, 2026</category>
-      <description>Precon Remastered rebuilds Commander 2015’s Seize Control around Mizzix of the Izmagnus, with modern Izzet-y X-spells and cost reducers.</description>
     </item>
   </channel>
 </rss>

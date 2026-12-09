@@ -1,5 +1,13 @@
 [
  {
+  "title": "Magic: The Gathering Nail Art With The Counterspell Countess",
+  "link": "https://edhrec.com/articles/magic-the-gathering-nail-art-with-the-counterspell-countess",
+  "published": "2026-12-09T17:30:00Z",
+  "author": "Nick Wolf",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Ranking the Best Cat Combo Cards in Commander | Wombo Combo",
   "link": "https://edhrec.com/articles/ranking-the-best-cat-combo-cards-in-commander-wombo-combo",
   "published": "2026-12-09T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/unbearable-pain-with-this-duskana-the-rage-mother-trimmed-deck",
   "published": "2026-12-09T12:00:00Z",
   "author": "Arnaud Gompertz",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 9, 2026",
+  "description": "Arnaud trims Duskana, the Rage Mother from 320 candidates for the deck's 99 down to a 100-card budget list of 2/2s, capped at $1.10 a card."
  },
  {
   "title": "Star Wars Universes Beyond Coming Out in 2027",
@@ -790,13 +798,5 @@
   "author": "GGards",
   "category": "Changelog November 6, 2026",
   "description": "GGards returns to provide insight into recent performance upgrades made to the site, as well as a number of bug fixes and features added."
- },
- {
-  "title": "Mizzix's Seize Control | Precon Remastered",
-  "link": "https://edhrec.com/articles/mizzixs-seize-control-precon-remastered",
-  "published": "2026-11-06T12:00:00Z",
-  "author": "Owain Roberts",
-  "category": "Deck Techs November 6, 2026",
-  "description": "Precon Remastered rebuilds Commander 2015’s Seize Control around Mizzix of the Izmagnus, with modern Izzet-y X-spells and cost reducers."
  }
 ]
