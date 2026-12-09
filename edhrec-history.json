@@ -1,27 +1,51 @@
 [
  {
+  "title": "Ranking the Best Cat Combo Cards in Commander | Wombo Combo",
+  "link": "https://edhrec.com/articles/ranking-the-best-cat-combo-cards-in-commander-wombo-combo",
+  "published": "2026-12-09T12:00:00Z",
+  "author": "Ethan Coover",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Am I the Bolas? - Mill in Commander",
+  "link": "https://edhrec.com/articles/am-i-the-bolas-mill-in-commander",
+  "published": "2026-12-09T12:00:00Z",
+  "author": "Mike Carrozza",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Unbearable Pain with this Duskana, the Rage Mother Trimmed Deck",
+  "link": "https://edhrec.com/articles/unbearable-pain-with-this-duskana-the-rage-mother-trimmed-deck",
+  "published": "2026-12-09T12:00:00Z",
+  "author": "Arnaud Gompertz",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Star Wars Universes Beyond Coming Out in 2027",
   "link": "https://edhrec.com/articles/star-wars-universes-beyond-coming-out-in-2027",
   "published": "2026-12-08T18:00:00Z",
   "author": "Josh Nelson",
-  "category": "",
-  "description": ""
+  "category": "December 8, 2026",
+  "description": "Wizards of the Coast announced Tuesday a collaboration with Star Wars coming in 2027, in honor of the historic property's 50th anniversary."
  },
  {
   "title": "The 5 Best Commander Precons of 2026",
   "link": "https://edhrec.com/articles/the-5-best-commander-precons-of-2026",
   "published": "2026-12-08T12:00:00Z",
   "author": "Ciel Collins",
-  "category": "",
-  "description": ""
+  "category": "Lists December 8, 2026",
+  "description": "2026 had more than 20 precons, so Ciel sifts through them to pick the five best Commander precons of 2026, from Turtles to a villainous Jace."
  },
  {
   "title": "Prismari, the Inspiration | Spellslinger Storm Budget Deck Tech | The Lost Decks",
   "link": "https://edhrec.com/articles/prismari-the-inspiration-spellslinger-storm-budget-deck-tech-the-lost-decks",
   "published": "2026-12-08T12:00:00Z",
   "author": "Tyler Bucks",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 8, 2026",
+  "description": "Tyler unearths a $40 Prismari, the Inspiration storm deck that copies every instant and sorcery, from cantrips to Electrodominance."
  },
  {
   "title": "Building Oops All Spells in cEDH",
@@ -774,29 +798,5 @@
   "author": "Owain Roberts",
   "category": "Deck Techs November 6, 2026",
   "description": "Precon Remastered rebuilds Commander 2015’s Seize Control around Mizzix of the Izmagnus, with modern Izzet-y X-spells and cost reducers."
- },
- {
-  "title": "Top 10 Dilemmas for Seven of Nine",
-  "link": "https://edhrec.com/articles/top-10-dilemmas-for-seven-of-nine",
-  "published": "2026-11-06T12:00:00Z",
-  "author": "DougY",
-  "category": "Lists November 6, 2026",
-  "description": "Seven of Nine wants you to make choices, so which are the best cheap modal spells within Dimir? Let's find out."
- },
- {
-  "title": "Which Cards Are Hot and Cold for Sisay, Weatherlight Captain? | Fire and Ice",
-  "link": "https://edhrec.com/articles/which-cards-are-hot-and-cold-for-sisay-weatherlight-captain-fire-and-ice",
-  "published": "2026-11-06T12:00:00Z",
-  "author": "Julia Maddalena",
-  "category": "cEDH November 6, 2026",
-  "description": "Sisay, Weatherlight Captain's cEDH data shows Samut and Shang-Chi heating up for the five-color legend,, while Kutzil and planeswalkers shiver."
- },
- {
-  "title": "Star Trek Typal Set Review",
-  "link": "https://edhrec.com/articles/star-trek-typal-set-review",
-  "published": "2026-11-06T00:00:00Z",
-  "author": "Jeremy Rowe",
-  "category": "News & Reviews November 6, 2026",
-  "description": "The best Star Trek cards for Typal Commander decks, from the federation mechanic to Picard, Sisko, Worf, and Klingon-pumping General Chang."
  }
 ]
