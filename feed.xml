@@ -8,6 +8,15 @@
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>Legacy Eternal Weekend Europe Orzhov Midrange Against Hogaak</title>
+      <link>https://metagame.info/en-us/mtg/articles/legacy-eternal-weekend-europe-orzhov-midrange-against-hogaak</link>
+      <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/legacy-eternal-weekend-europe-orzhov-midrange-against-hogaak</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Niccolò Fioletti</dc:creator>
+      <category>Legacy</category>
+      <description>Legacy - by Niccolò Fioletti</description>
+    </item>
+    <item>
       <title>Legacy Eternal Weekend Europe Orzhov Midrange Beats Hogaak Again</title>
       <link>https://metagame.info/en-us/mtg/articles/legacy-eternal-weekend-europe-orzhov-midrange-beats-hogaak-again</link>
       <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/legacy-eternal-weekend-europe-orzhov-midrange-beats-hogaak-again</guid>
@@ -897,15 +906,6 @@
       <dc:creator>ExLo05</dc:creator>
       <category>Pauper</category>
       <description>Pauper - by ExLo05</description>
-    </item>
-    <item>
-      <title>Pauper Deck Analysis Affinity Glitters</title>
-      <link>https://metagame.info/en-us/mtg/articles/pauper-deck-analysis-affinity-glitters</link>
-      <guid isPermaLink="true">https://metagame.info/en-us/mtg/articles/pauper-deck-analysis-affinity-glitters</guid>
-      <pubDate>Mon, 04 Mar 2024 00:00:00 GMT</pubDate>
-      <dc:creator>Mr.B</dc:creator>
-      <category>Pauper</category>
-      <description>Pauper - by Mr.B</description>
     </item>
   </channel>
 </rss>
