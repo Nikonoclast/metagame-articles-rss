@@ -1,27 +1,51 @@
 [
  {
+  "title": "A Bird's Eye View: Top 10 Owl Artworks in Magic",
+  "link": "https://edhrec.com/articles/a-birds-eye-view-top-10-owl-artworks-in-magic",
+  "published": "2026-12-10T12:00:00Z",
+  "author": "Levi Perry",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Building Modern Broodscale Combo in Commander",
+  "link": "https://edhrec.com/articles/building-modern-broodscale-combo-in-commander",
+  "published": "2026-12-10T12:00:00Z",
+  "author": "Kara Blinebry",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Best MTG Flavor Text of 2026",
+  "link": "https://edhrec.com/articles/the-best-mtg-flavor-text-of-2026",
+  "published": "2026-12-10T12:00:00Z",
+  "author": "Brandon Amico",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Magic: The Gathering Nail Art With The Counterspell Countess",
   "link": "https://edhrec.com/articles/magic-the-gathering-nail-art-with-the-counterspell-countess",
   "published": "2026-12-09T17:30:00Z",
   "author": "Nick Wolf",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews December 9, 2026",
+  "description": "We spoke with Tori, a.k.a. The Counterspell Countess, about painting Magic onto nails, finding EDHREC, and art in the MTG community."
  },
  {
   "title": "Ranking the Best Cat Combo Cards in Commander | Wombo Combo",
   "link": "https://edhrec.com/articles/ranking-the-best-cat-combo-cards-in-commander-wombo-combo",
   "published": "2026-12-09T12:00:00Z",
   "author": "Ethan Coover",
-  "category": "",
-  "description": ""
+  "category": "Data December 9, 2026",
+  "description": "Combos are catnip to these the 10 best Cat combo cards in Commander by Spellbook combo count. Ethan ranks each one, starting with an MBC legend."
  },
  {
   "title": "Am I the Bolas? - Mill in Commander",
   "link": "https://edhrec.com/articles/am-i-the-bolas-mill-in-commander",
   "published": "2026-12-09T12:00:00Z",
   "author": "Mike Carrozza",
-  "category": "",
-  "description": ""
+  "category": "Opinion December 9, 2026",
+  "description": "Should mill be allowed in Commander, or is it abys-mill to play against? We see if this week's writer is the Bolas."
  },
  {
   "title": "Unbearable Pain with this Duskana, the Rage Mother Trimmed Deck",
@@ -774,29 +798,5 @@
   "author": "Alejandro Fuentes",
   "category": "Lists November 9, 2026",
   "description": "Which Star Trek Spacecraft are worth stationing in Commander? Alejandro ranks 15, from S-tier Queen’s Diamond to sub-standard ships."
- },
- {
-  "title": "The Top 10 Most-Played Kaldheim Cards",
-  "link": "https://edhrec.com/articles/the-top-10-most-played-kaldheim-cards",
-  "published": "2026-11-09T12:00:00Z",
-  "author": "Nick Price",
-  "category": "Data November 9, 2026",
-  "description": "Which Kaldheim cards see the most Commander play? Nick Price counts down the top 10, from The World Tree combo to Goldspan Dragon."
- },
- {
-  "title": "Burden of Guilt: The \"Mean Commander\" Experience",
-  "link": "https://edhrec.com/articles/burden-of-guilt-the-mean-commander-experience",
-  "published": "2026-11-09T00:00:00Z",
-  "author": "Cas Hinds",
-  "category": "Opinion November 9, 2026",
-  "description": "Some Commander archetypes come with social baggage. Cas Hinds breaks down which decks draw the table’s salt, and who shouldn’t build them."
- },
- {
-  "title": "Changelog: Big Performance Upgrades",
-  "link": "https://edhrec.com/articles/changelog-big-performance-upgrades",
-  "published": "2026-11-06T18:30:00Z",
-  "author": "GGards",
-  "category": "Changelog November 6, 2026",
-  "description": "GGards returns to provide insight into recent performance upgrades made to the site, as well as a number of bug fixes and features added."
  }
 ]

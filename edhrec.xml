@@ -6,13 +6,36 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A Bird&#x27;s Eye View: Top 10 Owl Artworks in Magic</title>
+      <link>https://edhrec.com/articles/a-birds-eye-view-top-10-owl-artworks-in-magic</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/a-birds-eye-view-top-10-owl-artworks-in-magic</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Levi Perry</dc:creator>
+    </item>
+    <item>
+      <title>Building Modern Broodscale Combo in Commander</title>
+      <link>https://edhrec.com/articles/building-modern-broodscale-combo-in-commander</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/building-modern-broodscale-combo-in-commander</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Kara Blinebry</dc:creator>
+    </item>
+    <item>
+      <title>The Best MTG Flavor Text of 2026</title>
+      <link>https://edhrec.com/articles/the-best-mtg-flavor-text-of-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-best-mtg-flavor-text-of-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Brandon Amico</dc:creator>
+    </item>
     <item>
       <title>Magic: The Gathering Nail Art With The Counterspell Countess</title>
       <link>https://edhrec.com/articles/magic-the-gathering-nail-art-with-the-counterspell-countess</link>
       <guid isPermaLink="true">https://edhrec.com/articles/magic-the-gathering-nail-art-with-the-counterspell-countess</guid>
       <pubDate>Wed, 09 Dec 2026 17:30:00 GMT</pubDate>
       <dc:creator>Nick Wolf</dc:creator>
+      <category>News &amp; Reviews December 9, 2026</category>
+      <description>We spoke with Tori, a.k.a. The Counterspell Countess, about painting Magic onto nails, finding EDHREC, and art in the MTG community.</description>
     </item>
     <item>
       <title>Ranking the Best Cat Combo Cards in Commander | Wombo Combo</title>
@@ -20,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/ranking-the-best-cat-combo-cards-in-commander-wombo-combo</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Ethan Coover</dc:creator>
+      <category>Data December 9, 2026</category>
+      <description>Combos are catnip to these the 10 best Cat combo cards in Commander by Spellbook combo count. Ethan ranks each one, starting with an MBC legend.</description>
     </item>
     <item>
       <title>Am I the Bolas? - Mill in Commander</title>
@@ -27,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-mill-in-commander</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Mike Carrozza</dc:creator>
+      <category>Opinion December 9, 2026</category>
+      <description>Should mill be allowed in Commander, or is it abys-mill to play against? We see if this week&#x27;s writer is the Bolas.</description>
     </item>
     <item>
       <title>Unbearable Pain with this Duskana, the Rage Mother Trimmed Deck</title>
@@ -869,33 +896,6 @@
       <dc:creator>Alejandro Fuentes</dc:creator>
       <category>Lists November 9, 2026</category>
       <description>Which Star Trek Spacecraft are worth stationing in Commander? Alejandro ranks 15, from S-tier Queen’s Diamond to sub-standard ships.</description>
-    </item>
-    <item>
-      <title>The Top 10 Most-Played Kaldheim Cards</title>
-      <link>https://edhrec.com/articles/the-top-10-most-played-kaldheim-cards</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-most-played-kaldheim-cards</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Nick Price</dc:creator>
-      <category>Data November 9, 2026</category>
-      <description>Which Kaldheim cards see the most Commander play? Nick Price counts down the top 10, from The World Tree combo to Goldspan Dragon.</description>
-    </item>
-    <item>
-      <title>Burden of Guilt: The &quot;Mean Commander&quot; Experience</title>
-      <link>https://edhrec.com/articles/burden-of-guilt-the-mean-commander-experience</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/burden-of-guilt-the-mean-commander-experience</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Cas Hinds</dc:creator>
-      <category>Opinion November 9, 2026</category>
-      <description>Some Commander archetypes come with social baggage. Cas Hinds breaks down which decks draw the table’s salt, and who shouldn’t build them.</description>
-    </item>
-    <item>
-      <title>Changelog: Big Performance Upgrades</title>
-      <link>https://edhrec.com/articles/changelog-big-performance-upgrades</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/changelog-big-performance-upgrades</guid>
-      <pubDate>Fri, 06 Nov 2026 18:30:00 GMT</pubDate>
-      <dc:creator>GGards</dc:creator>
-      <category>Changelog November 6, 2026</category>
-      <description>GGards returns to provide insight into recent performance upgrades made to the site, as well as a number of bug fixes and features added.</description>
     </item>
   </channel>
 </rss>
