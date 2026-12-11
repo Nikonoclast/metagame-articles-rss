@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Magic Artists and Alterists Team Up For Art Show</title>
+      <link>https://edhrec.com/articles/magic-artists-and-alterists-team-up-for-art-show</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/magic-artists-and-alterists-team-up-for-art-show</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Nick Wolf</dc:creator>
+    </item>
+    <item>
+      <title>Which Cards Are Hot and Cold for Rocco, Street Chef? | Fire and Ice</title>
+      <link>https://edhrec.com/articles/which-cards-are-hot-and-cold-for-rocco-street-chef-fire-and-ice</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/which-cards-are-hot-and-cold-for-rocco-street-chef-fire-and-ice</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Julia Maddalena</dc:creator>
+    </item>
+    <item>
+      <title>Entropic Uprising | Precon Remastered</title>
+      <link>https://edhrec.com/articles/entropic-uprising-precon-remastered</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/entropic-uprising-precon-remastered</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Owain Roberts</dc:creator>
+    </item>
+    <item>
+      <title>Meet Mike Lawton, Teacher and Light the Way Grant Recipient</title>
+      <link>https://edhrec.com/articles/meet-mike-lawton-teacher-and-light-the-way-grant-recipient</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/meet-mike-lawton-teacher-and-light-the-way-grant-recipient</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Josh Nelson</dc:creator>
+      <category>News &amp; Reviews December 11, 2026</category>
+      <description>A Light the Way grant put Jumpstart packs in the hands of a Milwaukee high school game club. Josh talks with teacher Mike Lawton.</description>
+    </item>
     <item>
       <title>A Bird&#x27;s Eye View: Top 10 Owl Artworks in Magic</title>
       <link>https://edhrec.com/articles/a-birds-eye-view-top-10-owl-artworks-in-magic</link>
       <guid isPermaLink="true">https://edhrec.com/articles/a-birds-eye-view-top-10-owl-artworks-in-magic</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Levi Perry</dc:creator>
+      <category>Lists December 10, 2026</category>
+      <description>Levi&#x27;s a connoisseur of all things owl when it comes to Magic, and this week provides a ranking of his top artworks depicting owls of all time.</description>
     </item>
     <item>
       <title>Building Modern Broodscale Combo in Commander</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/building-modern-broodscale-combo-in-commander</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Kara Blinebry</dc:creator>
+      <category>Deck Techs December 10, 2026</category>
+      <description>Basking Broodscale got hit with the ban hammer, but we&#x27;re not ready to be done with it just yet, so let&#x27;s port the deck to Commander!</description>
     </item>
     <item>
       <title>The Best MTG Flavor Text of 2026</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-best-mtg-flavor-text-of-2026</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Brandon Amico</dc:creator>
+      <category>Lists December 10, 2026</category>
+      <description>Seven mainline sets was a record for Magic in 2026; amid all those cards, what flavor text stands out? Brandon Amico takes a look.</description>
     </item>
     <item>
       <title>Magic: The Gathering Nail Art With The Counterspell Countess</title>
@@ -860,42 +896,6 @@
       <dc:creator>Tyler Bucks</dc:creator>
       <category>Lists November 10, 2026</category>
       <description>Tyler Bucks boldly goes digging through Star Trek’s commons and uncommons to find the budget gems hiding in the bulk for your Commander decks.</description>
-    </item>
-    <item>
-      <title>Star Trek: A cEDH Set Review</title>
-      <link>https://edhrec.com/articles/star-trek-a-cedh-set-review</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/star-trek-a-cedh-set-review</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Harvey McGuinness</dc:creator>
-      <category>cEDH November 10, 2026</category>
-      <description>Khan isn’t the only Star Trek card with cEDH ambitions. Harvey sorts the real possibilities from the also-rans, color by color, for cEDH.</description>
-    </item>
-    <item>
-      <title>Which Star Trek Commanders Are the Most Fun?</title>
-      <link>https://edhrec.com/articles/which-star-trek-commanders-are-the-most-fun</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/which-star-trek-commanders-are-the-most-fun</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Benjamin Levin</dc:creator>
-      <category>Lists November 10, 2026</category>
-      <description>Star Trek beamed a bridge crew of new legends into Magic. Ben Levin ranks his top 10 Star Trek commanders by fun, not power. Who made the cut?</description>
-    </item>
-    <item>
-      <title>Best Instants and Sorceries from Star Trek</title>
-      <link>https://edhrec.com/articles/best-instants-and-sorceries-from-star-trek</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/best-instants-and-sorceries-from-star-trek</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Ciel Collins</dc:creator>
-      <category>News &amp; Reviews November 9, 2026</category>
-      <description>The best Star Trek instants and sorceries for Commander, color by color, from Brazen Bluff and Own the Day to Live Long and Prosper.</description>
-    </item>
-    <item>
-      <title>Star Trek Spacecraft for Commander: Which Ships Are the Best?</title>
-      <link>https://edhrec.com/articles/star-trek-spacecraft-for-commander-which-ships-are-the-best</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/star-trek-spacecraft-for-commander-which-ships-are-the-best</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Alejandro Fuentes</dc:creator>
-      <category>Lists November 9, 2026</category>
-      <description>Which Star Trek Spacecraft are worth stationing in Commander? Alejandro ranks 15, from S-tier Queen’s Diamond to sub-standard ships.</description>
     </item>
   </channel>
 </rss>

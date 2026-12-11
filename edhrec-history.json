@@ -1,27 +1,59 @@
 [
  {
+  "title": "Magic Artists and Alterists Team Up For Art Show",
+  "link": "https://edhrec.com/articles/magic-artists-and-alterists-team-up-for-art-show",
+  "published": "2026-12-11T12:00:00Z",
+  "author": "Nick Wolf",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Which Cards Are Hot and Cold for Rocco, Street Chef? | Fire and Ice",
+  "link": "https://edhrec.com/articles/which-cards-are-hot-and-cold-for-rocco-street-chef-fire-and-ice",
+  "published": "2026-12-11T12:00:00Z",
+  "author": "Julia Maddalena",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Entropic Uprising | Precon Remastered",
+  "link": "https://edhrec.com/articles/entropic-uprising-precon-remastered",
+  "published": "2026-12-11T12:00:00Z",
+  "author": "Owain Roberts",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Meet Mike Lawton, Teacher and Light the Way Grant Recipient",
+  "link": "https://edhrec.com/articles/meet-mike-lawton-teacher-and-light-the-way-grant-recipient",
+  "published": "2026-12-11T00:00:00Z",
+  "author": "Josh Nelson",
+  "category": "News & Reviews December 11, 2026",
+  "description": "A Light the Way grant put Jumpstart packs in the hands of a Milwaukee high school game club. Josh talks with teacher Mike Lawton."
+ },
+ {
   "title": "A Bird's Eye View: Top 10 Owl Artworks in Magic",
   "link": "https://edhrec.com/articles/a-birds-eye-view-top-10-owl-artworks-in-magic",
   "published": "2026-12-10T12:00:00Z",
   "author": "Levi Perry",
-  "category": "",
-  "description": ""
+  "category": "Lists December 10, 2026",
+  "description": "Levi's a connoisseur of all things owl when it comes to Magic, and this week provides a ranking of his top artworks depicting owls of all time."
  },
  {
   "title": "Building Modern Broodscale Combo in Commander",
   "link": "https://edhrec.com/articles/building-modern-broodscale-combo-in-commander",
   "published": "2026-12-10T12:00:00Z",
   "author": "Kara Blinebry",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 10, 2026",
+  "description": "Basking Broodscale got hit with the ban hammer, but we're not ready to be done with it just yet, so let's port the deck to Commander!"
  },
  {
   "title": "The Best MTG Flavor Text of 2026",
   "link": "https://edhrec.com/articles/the-best-mtg-flavor-text-of-2026",
   "published": "2026-12-10T12:00:00Z",
   "author": "Brandon Amico",
-  "category": "",
-  "description": ""
+  "category": "Lists December 10, 2026",
+  "description": "Seven mainline sets was a record for Magic in 2026; amid all those cards, what flavor text stands out? Brandon Amico takes a look."
  },
  {
   "title": "Magic: The Gathering Nail Art With The Counterspell Countess",
@@ -766,37 +798,5 @@
   "author": "Tyler Bucks",
   "category": "Lists November 10, 2026",
   "description": "Tyler Bucks boldly goes digging through Star Trek’s commons and uncommons to find the budget gems hiding in the bulk for your Commander decks."
- },
- {
-  "title": "Star Trek: A cEDH Set Review",
-  "link": "https://edhrec.com/articles/star-trek-a-cedh-set-review",
-  "published": "2026-11-10T12:00:00Z",
-  "author": "Harvey McGuinness",
-  "category": "cEDH November 10, 2026",
-  "description": "Khan isn’t the only Star Trek card with cEDH ambitions. Harvey sorts the real possibilities from the also-rans, color by color, for cEDH."
- },
- {
-  "title": "Which Star Trek Commanders Are the Most Fun?",
-  "link": "https://edhrec.com/articles/which-star-trek-commanders-are-the-most-fun",
-  "published": "2026-11-10T00:00:00Z",
-  "author": "Benjamin Levin",
-  "category": "Lists November 10, 2026",
-  "description": "Star Trek beamed a bridge crew of new legends into Magic. Ben Levin ranks his top 10 Star Trek commanders by fun, not power. Who made the cut?"
- },
- {
-  "title": "Best Instants and Sorceries from Star Trek",
-  "link": "https://edhrec.com/articles/best-instants-and-sorceries-from-star-trek",
-  "published": "2026-11-09T12:00:00Z",
-  "author": "Ciel Collins",
-  "category": "News & Reviews November 9, 2026",
-  "description": "The best Star Trek instants and sorceries for Commander, color by color, from Brazen Bluff and Own the Day to Live Long and Prosper."
- },
- {
-  "title": "Star Trek Spacecraft for Commander: Which Ships Are the Best?",
-  "link": "https://edhrec.com/articles/star-trek-spacecraft-for-commander-which-ships-are-the-best",
-  "published": "2026-11-09T12:00:00Z",
-  "author": "Alejandro Fuentes",
-  "category": "Lists November 9, 2026",
-  "description": "Which Star Trek Spacecraft are worth stationing in Commander? Alejandro ranks 15, from S-tier Queen’s Diamond to sub-standard ships."
  }
 ]
