@@ -6,7 +6,21 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>EDHREC Reacts to December Bracket Changes</title>
+      <link>https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <dc:creator>Nick Wolf</dc:creator>
+    </item>
+    <item>
+      <title>Commander Bracket System Sees Overhaul</title>
+      <link>https://edhrec.com/articles/commander-bracket-system-sees-overhaul</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/commander-bracket-system-sees-overhaul</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <dc:creator>Nick Wolf</dc:creator>
+    </item>
     <item>
       <title>Commander Ban List and Game Changer Updates Now Live</title>
       <link>https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live</link>
@@ -27,6 +41,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/building-borg-typal-with-the-borg-queen</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Jeremy Rowe</dc:creator>
+      <category>Deck Techs December 14, 2026</category>
+      <description>Jeremy builds The Borg Queen around Borg typal, stealing opponents&#x27; creatures and sharing keywords across an army of artifact creatures.</description>
     </item>
     <item>
       <title>The Top 10 Most-Played Core Set 2021 Cards</title>
@@ -878,24 +894,6 @@
       <dc:creator>Arnaud Gompertz</dc:creator>
       <category>Deck Techs November 11, 2026</category>
       <description>This week, Arnaud takes to the skies on a low-cost company, with a budget Lyra, Tolarian Archangel deck including no cards above $1.10.</description>
-    </item>
-    <item>
-      <title>Which Cards Are Hot and Cold for Ashling, the Limitless? | Fire and Ice</title>
-      <link>https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ashling-the-limitless-fire-and-ice</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ashling-the-limitless-fire-and-ice</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Cooper Gottfried</dc:creator>
-      <category>Data November 11, 2026</category>
-      <description>Julia digs into the data to see which cards are heating up and cooling off in Elemental decks led by five-color Ashling, the Limitless.</description>
-    </item>
-    <item>
-      <title>The Over/Under - Predicting the Popularity of Reality Fracture Commanders, Part 2: Rares &amp; Mythics</title>
-      <link>https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-reality-fracture-commanders-part-2-rares-mythics</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-reality-fracture-commanders-part-2-rares-mythics</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Kyle Massa</dc:creator>
-      <category>Lists November 11, 2026</category>
-      <description>Kyle returns to finish grading the Reality Fracture commanders. Which new legends will clear 1,200 decks in a year, and which will fall short?</description>
     </item>
   </channel>
 </rss>

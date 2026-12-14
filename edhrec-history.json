@@ -1,5 +1,21 @@
 [
  {
+  "title": "EDHREC Reacts to December Bracket Changes",
+  "link": "https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes",
+  "published": "2026-12-14T18:00:00Z",
+  "author": "Nick Wolf",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Commander Bracket System Sees Overhaul",
+  "link": "https://edhrec.com/articles/commander-bracket-system-sees-overhaul",
+  "published": "2026-12-14T18:00:00Z",
+  "author": "Nick Wolf",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Commander Ban List and Game Changer Updates Now Live",
   "link": "https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live",
   "published": "2026-12-14T17:00:00Z",
@@ -20,8 +36,8 @@
   "link": "https://edhrec.com/articles/building-borg-typal-with-the-borg-queen",
   "published": "2026-12-14T12:00:00Z",
   "author": "Jeremy Rowe",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 14, 2026",
+  "description": "Jeremy builds The Borg Queen around Borg typal, stealing opponents' creatures and sharing keywords across an army of artifact creatures."
  },
  {
   "title": "The Top 10 Most-Played Core Set 2021 Cards",
@@ -782,21 +798,5 @@
   "author": "Arnaud Gompertz",
   "category": "Deck Techs November 11, 2026",
   "description": "This week, Arnaud takes to the skies on a low-cost company, with a budget Lyra, Tolarian Archangel deck including no cards above $1.10."
- },
- {
-  "title": "Which Cards Are Hot and Cold for Ashling, the Limitless? | Fire and Ice",
-  "link": "https://edhrec.com/articles/which-cards-are-hot-and-cold-for-ashling-the-limitless-fire-and-ice",
-  "published": "2026-11-11T12:00:00Z",
-  "author": "Cooper Gottfried",
-  "category": "Data November 11, 2026",
-  "description": "Julia digs into the data to see which cards are heating up and cooling off in Elemental decks led by five-color Ashling, the Limitless."
- },
- {
-  "title": "The Over/Under - Predicting the Popularity of Reality Fracture Commanders, Part 2: Rares & Mythics",
-  "link": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-reality-fracture-commanders-part-2-rares-mythics",
-  "published": "2026-11-11T12:00:00Z",
-  "author": "Kyle Massa",
-  "category": "Lists November 11, 2026",
-  "description": "Kyle returns to finish grading the Reality Fracture commanders. Which new legends will clear 1,200 decks in a year, and which will fall short?"
  }
 ]
