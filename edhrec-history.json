@@ -1,5 +1,13 @@
 [
  {
+  "title": "Bracket System Sees Overhaul",
+  "link": "https://edhrec.com/articles/bracket-system-sees-overhaul",
+  "published": "2026-12-14T16:30:00Z",
+  "author": "Nick Wolf",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Building Borg Typal with The Borg Queen",
   "link": "https://edhrec.com/articles/building-borg-typal-with-the-borg-queen",
   "published": "2026-12-14T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/mohiam-imperial-truthsayer-dimir-by-way-of-dune-deck-tech",
   "published": "2026-12-14T12:00:00Z",
   "author": "Cas Hinds",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 14, 2026",
+  "description": "Cas builds Mohiam, Imperial Truthsayer around top deck manipulation, life gain, and free big spells in a janky but strong Dimir Commander deck."
  },
  {
   "title": "Magic Artists and Alterists Team Up For Art Show",
@@ -790,13 +798,5 @@
   "author": "Mike Carrozza",
   "category": "Opinion November 11, 2026",
   "description": "What happens when you've extended someone an olive branch, and at first they've accepted it only for them to later toss it in the fire?"
- },
- {
-  "title": "Ranking the Best Combo Cards from Star Trek | Wombo Combo",
-  "link": "https://edhrec.com/articles/ranking-the-best-combo-cards-from-star-trek-wombo-combo",
-  "published": "2026-11-11T00:00:00Z",
-  "author": "Ethan Coover",
-  "category": "Lists November 11, 2026",
-  "description": "Wombo Combo sets a course for Star Trek as Ethan counts down the new cards with the most Commander combos, using Commander Spellbook data."
  }
 ]

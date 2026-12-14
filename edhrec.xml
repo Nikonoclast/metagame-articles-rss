@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Bracket System Sees Overhaul</title>
+      <link>https://edhrec.com/articles/bracket-system-sees-overhaul</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/bracket-system-sees-overhaul</guid>
+      <pubDate>Mon, 14 Dec 2026 16:30:00 GMT</pubDate>
+      <dc:creator>Nick Wolf</dc:creator>
+    </item>
     <item>
       <title>Building Borg Typal with The Borg Queen</title>
       <link>https://edhrec.com/articles/building-borg-typal-with-the-borg-queen</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/mohiam-imperial-truthsayer-dimir-by-way-of-dune-deck-tech</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Cas Hinds</dc:creator>
+      <category>Deck Techs December 14, 2026</category>
+      <description>Cas builds Mohiam, Imperial Truthsayer around top deck manipulation, life gain, and free big spells in a janky but strong Dimir Commander deck.</description>
     </item>
     <item>
       <title>Magic Artists and Alterists Team Up For Art Show</title>
@@ -887,15 +896,6 @@
       <dc:creator>Mike Carrozza</dc:creator>
       <category>Opinion November 11, 2026</category>
       <description>What happens when you&#x27;ve extended someone an olive branch, and at first they&#x27;ve accepted it only for them to later toss it in the fire?</description>
-    </item>
-    <item>
-      <title>Ranking the Best Combo Cards from Star Trek | Wombo Combo</title>
-      <link>https://edhrec.com/articles/ranking-the-best-combo-cards-from-star-trek-wombo-combo</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/ranking-the-best-combo-cards-from-star-trek-wombo-combo</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Ethan Coover</dc:creator>
-      <category>Lists November 11, 2026</category>
-      <description>Wombo Combo sets a course for Star Trek as Ethan counts down the new cards with the most Commander combos, using Commander Spellbook data.</description>
     </item>
   </channel>
 </rss>
