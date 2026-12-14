@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 16:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Commander Ban List and Game Changer Updates Now Live</title>
+      <link>https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <dc:creator>Josh Nelson</dc:creator>
+    </item>
     <item>
       <title>Bracket System Sees Overhaul</title>
       <link>https://edhrec.com/articles/bracket-system-sees-overhaul</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-most-played-core-set-2021-cards</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Nick Price</dc:creator>
+      <category>Data December 14, 2026</category>
+      <description>Nick counts down the ten most played Core Set 2021 cards in Commander, from combo pieces to a card-draw staple in more than 850K decks.</description>
     </item>
     <item>
       <title>Mohiam, Imperial Truthsayer | Dimir By Way of Dune Deck Tech</title>
@@ -887,15 +896,6 @@
       <dc:creator>Kyle Massa</dc:creator>
       <category>Lists November 11, 2026</category>
       <description>Kyle returns to finish grading the Reality Fracture commanders. Which new legends will clear 1,200 decks in a year, and which will fall short?</description>
-    </item>
-    <item>
-      <title>Am I the Bolas? - &quot;In Front of My Baby?!&quot;</title>
-      <link>https://edhrec.com/articles/am-i-the-bolas-in-front-of-my-baby</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-in-front-of-my-baby</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Mike Carrozza</dc:creator>
-      <category>Opinion November 11, 2026</category>
-      <description>What happens when you&#x27;ve extended someone an olive branch, and at first they&#x27;ve accepted it only for them to later toss it in the fire?</description>
     </item>
   </channel>
 </rss>

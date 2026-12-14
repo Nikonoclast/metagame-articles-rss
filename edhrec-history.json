@@ -1,5 +1,13 @@
 [
  {
+  "title": "Commander Ban List and Game Changer Updates Now Live",
+  "link": "https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live",
+  "published": "2026-12-14T17:00:00Z",
+  "author": "Josh Nelson",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Bracket System Sees Overhaul",
   "link": "https://edhrec.com/articles/bracket-system-sees-overhaul",
   "published": "2026-12-14T16:30:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/the-top-10-most-played-core-set-2021-cards",
   "published": "2026-12-14T12:00:00Z",
   "author": "Nick Price",
-  "category": "",
-  "description": ""
+  "category": "Data December 14, 2026",
+  "description": "Nick counts down the ten most played Core Set 2021 cards in Commander, from combo pieces to a card-draw staple in more than 850K decks."
  },
  {
   "title": "Mohiam, Imperial Truthsayer | Dimir By Way of Dune Deck Tech",
@@ -790,13 +798,5 @@
   "author": "Kyle Massa",
   "category": "Lists November 11, 2026",
   "description": "Kyle returns to finish grading the Reality Fracture commanders. Which new legends will clear 1,200 decks in a year, and which will fall short?"
- },
- {
-  "title": "Am I the Bolas? - \"In Front of My Baby?!\"",
-  "link": "https://edhrec.com/articles/am-i-the-bolas-in-front-of-my-baby",
-  "published": "2026-11-11T00:00:00Z",
-  "author": "Mike Carrozza",
-  "category": "Opinion November 11, 2026",
-  "description": "What happens when you've extended someone an olive branch, and at first they've accepted it only for them to later toss it in the fire?"
  }
 ]
