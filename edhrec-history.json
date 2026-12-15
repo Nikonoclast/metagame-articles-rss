@@ -1,27 +1,59 @@
 [
  {
+  "title": "The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks",
+  "link": "https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks",
+  "published": "2026-12-15T12:00:00Z",
+  "author": "Tyler Bucks",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Commander Deck Tech: Blor the Impervious",
+  "link": "https://edhrec.com/articles/commander-deck-tech-blor-the-impervious",
+  "published": "2026-12-15T12:00:00Z",
+  "author": "Bennie Smith",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Ranking All 13 Artifact Anthems",
+  "link": "https://edhrec.com/articles/ranking-all-13-artifact-anthems",
+  "published": "2026-12-15T12:00:00Z",
+  "author": "Alejandro Fuentes",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Griselbrand and Sylvan Primordial Return to cEDH",
+  "link": "https://edhrec.com/articles/griselbrand-and-sylvan-primordial-return-to-cedh",
+  "published": "2026-12-15T00:00:00Z",
+  "author": "Harvey McGuinness",
+  "category": "cEDH December 15, 2026",
+  "description": "| Art by Stephan Martiniere On , the Commander Bracket system got an overhaul, we got a peek into some ban list philosophy, and — most importantly for cEDH — two cards have been moved off the ban list and added to the roster of Game Changers. For those of you that didn't […]"
+ },
+ {
   "title": "EDHREC Reacts to December Bracket Changes",
   "link": "https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes",
   "published": "2026-12-14T18:00:00Z",
   "author": "Nick Wolf",
-  "category": "",
-  "description": ""
+  "category": "Opinion December 14, 2026",
+  "description": "Morgan, Dana, and Nick weigh in on the new Commander Brackets, from Bracket 3 finally having identity to which banned cards could now come back."
  },
  {
   "title": "Commander Bracket System Sees Overhaul",
   "link": "https://edhrec.com/articles/commander-bracket-system-sees-overhaul",
   "published": "2026-12-14T18:00:00Z",
   "author": "Nick Wolf",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews December 14, 2026",
+  "description": "The Commander Format Panel released a complete overhaul on the Bracket system on Monday — here's everything you need to know."
  },
  {
   "title": "Commander Ban List and Game Changer Updates Now Live",
   "link": "https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live",
   "published": "2026-12-14T17:00:00Z",
   "author": "Josh Nelson",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews December 14, 2026",
+  "description": "The Commander Format Panel have released many updates to Commander. This article deals with the ban list and Game Changer updates."
  },
  {
   "title": "Bracket System Sees Overhaul",
@@ -766,37 +798,5 @@
   "author": "Owain Roberts",
   "category": "Deck Techs November 13, 2026",
   "description": "There's always a bigger Rabbit when it comes to Baylen, the Haymaker, who gets a Commander Makeover to turn tokens into mana, cards, and buffs."
- },
- {
-  "title": "Ten Cards I Still Visit in the Retirement Home",
-  "link": "https://edhrec.com/articles/ten-card-i-still-visit-in-the-retirement-home",
-  "published": "2026-11-12T12:00:00Z",
-  "author": "Levi Perry",
-  "category": "Lists November 12, 2026",
-  "description": "Commander has moved on from many older cards, but Levi has a few he can't let go of. These aging favorites are cards he still sleeves up."
- },
- {
-  "title": "A Brazen Bluff | Star Trek: The Original Series, Card by Card by Kara Blinebry",
-  "link": "https://edhrec.com/articles/a-brazen-bluff-star-trek-the-original-series-card-by-card",
-  "published": "2026-11-12T12:00:00Z",
-  "author": "Card",
-  "category": "Articles November 12, 2026",
-  "description": "There's a lot of lore to cover for Star Trek, and that includes from The Original Series. Has Wizards been faithful to the IP? Let's look!"
- },
- {
-  "title": "The Best Enchantments in Star Trek",
-  "link": "https://edhrec.com/articles/the-best-enchantments-in-star-trek",
-  "published": "2026-11-12T12:00:00Z",
-  "author": "Josh Nelson",
-  "category": "News & Reviews November 12, 2026",
-  "description": "In no ranked order, Josh Nelson presents some of the best enchantments in the new Star Trek set for Magic: The Gathering!"
- },
- {
-  "title": "Get Your Smarts Together with this Trimmed Lyra, Tolarian Archangel Deck",
-  "link": "https://edhrec.com/articles/get-your-smarts-together-with-this-trimmed-lyra-tolarian-archangel-deck",
-  "published": "2026-11-11T12:00:00Z",
-  "author": "Arnaud Gompertz",
-  "category": "Deck Techs November 11, 2026",
-  "description": "This week, Arnaud takes to the skies on a low-cost company, with a budget Lyra, Tolarian Archangel deck including no cards above $1.10."
  }
 ]

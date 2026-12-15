@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks</title>
+      <link>https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Tyler Bucks</dc:creator>
+    </item>
+    <item>
+      <title>Commander Deck Tech: Blor the Impervious</title>
+      <link>https://edhrec.com/articles/commander-deck-tech-blor-the-impervious</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/commander-deck-tech-blor-the-impervious</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Bennie Smith</dc:creator>
+    </item>
+    <item>
+      <title>Ranking All 13 Artifact Anthems</title>
+      <link>https://edhrec.com/articles/ranking-all-13-artifact-anthems</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/ranking-all-13-artifact-anthems</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Alejandro Fuentes</dc:creator>
+    </item>
+    <item>
+      <title>Griselbrand and Sylvan Primordial Return to cEDH</title>
+      <link>https://edhrec.com/articles/griselbrand-and-sylvan-primordial-return-to-cedh</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/griselbrand-and-sylvan-primordial-return-to-cedh</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Harvey McGuinness</dc:creator>
+      <category>cEDH December 15, 2026</category>
+      <description>| Art by Stephan Martiniere On , the Commander Bracket system got an overhaul, we got a peek into some ban list philosophy, and — most importantly for cEDH — two cards have been moved off the ban list and added to the roster of Game Changers. For those of you that didn&#x27;t […]</description>
+    </item>
     <item>
       <title>EDHREC Reacts to December Bracket Changes</title>
       <link>https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes</link>
       <guid isPermaLink="true">https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes</guid>
       <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
       <dc:creator>Nick Wolf</dc:creator>
+      <category>Opinion December 14, 2026</category>
+      <description>Morgan, Dana, and Nick weigh in on the new Commander Brackets, from Bracket 3 finally having identity to which banned cards could now come back.</description>
     </item>
     <item>
       <title>Commander Bracket System Sees Overhaul</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/commander-bracket-system-sees-overhaul</guid>
       <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
       <dc:creator>Nick Wolf</dc:creator>
+      <category>News &amp; Reviews December 14, 2026</category>
+      <description>The Commander Format Panel released a complete overhaul on the Bracket system on Monday — here&#x27;s everything you need to know.</description>
     </item>
     <item>
       <title>Commander Ban List and Game Changer Updates Now Live</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live</guid>
       <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
       <dc:creator>Josh Nelson</dc:creator>
+      <category>News &amp; Reviews December 14, 2026</category>
+      <description>The Commander Format Panel have released many updates to Commander. This article deals with the ban list and Game Changer updates.</description>
     </item>
     <item>
       <title>Bracket System Sees Overhaul</title>
@@ -858,42 +894,6 @@
       <dc:creator>Owain Roberts</dc:creator>
       <category>Deck Techs November 13, 2026</category>
       <description>There&#x27;s always a bigger Rabbit when it comes to Baylen, the Haymaker, who gets a Commander Makeover to turn tokens into mana, cards, and buffs.</description>
-    </item>
-    <item>
-      <title>Ten Cards I Still Visit in the Retirement Home</title>
-      <link>https://edhrec.com/articles/ten-card-i-still-visit-in-the-retirement-home</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/ten-card-i-still-visit-in-the-retirement-home</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Levi Perry</dc:creator>
-      <category>Lists November 12, 2026</category>
-      <description>Commander has moved on from many older cards, but Levi has a few he can&#x27;t let go of. These aging favorites are cards he still sleeves up.</description>
-    </item>
-    <item>
-      <title>A Brazen Bluff | Star Trek: The Original Series, Card by Card by Kara Blinebry</title>
-      <link>https://edhrec.com/articles/a-brazen-bluff-star-trek-the-original-series-card-by-card</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/a-brazen-bluff-star-trek-the-original-series-card-by-card</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Card</dc:creator>
-      <category>Articles November 12, 2026</category>
-      <description>There&#x27;s a lot of lore to cover for Star Trek, and that includes from The Original Series. Has Wizards been faithful to the IP? Let&#x27;s look!</description>
-    </item>
-    <item>
-      <title>The Best Enchantments in Star Trek</title>
-      <link>https://edhrec.com/articles/the-best-enchantments-in-star-trek</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-best-enchantments-in-star-trek</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>News &amp; Reviews November 12, 2026</category>
-      <description>In no ranked order, Josh Nelson presents some of the best enchantments in the new Star Trek set for Magic: The Gathering!</description>
-    </item>
-    <item>
-      <title>Get Your Smarts Together with this Trimmed Lyra, Tolarian Archangel Deck</title>
-      <link>https://edhrec.com/articles/get-your-smarts-together-with-this-trimmed-lyra-tolarian-archangel-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/get-your-smarts-together-with-this-trimmed-lyra-tolarian-archangel-deck</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Arnaud Gompertz</dc:creator>
-      <category>Deck Techs November 11, 2026</category>
-      <description>This week, Arnaud takes to the skies on a low-cost company, with a budget Lyra, Tolarian Archangel deck including no cards above $1.10.</description>
     </item>
   </channel>
 </rss>
