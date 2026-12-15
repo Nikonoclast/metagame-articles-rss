@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Gavin Verhey Answers Commander Unbans and Bracket Questions</title>
+      <link>https://edhrec.com/articles/gavin-verhey-answers-commander-unbans-and-bracket-questions</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/gavin-verhey-answers-commander-unbans-and-bracket-questions</guid>
+      <pubDate>Tue, 15 Dec 2026 21:30:00 GMT</pubDate>
+      <dc:creator>Morgan Sanchez</dc:creator>
+    </item>
     <item>
       <title>The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks</title>
       <link>https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks</link>
@@ -20,6 +27,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/commander-deck-tech-blor-the-impervious</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Bennie Smith</dc:creator>
+      <category>Articles December 15, 2026</category>
+      <description>Want to threaten your Commander pods with an impervious Frog Warrior? Blor is here to Voltron up and smash life totals!</description>
     </item>
     <item>
       <title>Ranking All 13 Artifact Anthems</title>
@@ -887,15 +896,6 @@
       <dc:creator>DougY</dc:creator>
       <category>Opinion November 13, 2026</category>
       <description>How well did Wizards of the Coast translate the beloved Next Generation series into Magic: The Gathering? Let&#x27;s take a look!</description>
-    </item>
-    <item>
-      <title>Star Trek Educational Precon Review</title>
-      <link>https://edhrec.com/articles/star-trek-educational-precon-review</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/star-trek-educational-precon-review</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Jeremy Rowe</dc:creator>
-      <category>News &amp; Reviews November 13, 2026</category>
-      <description>Jeremy brings a teacher’s eye to Star Trek precons, testing their reading level and math demands to see whether they can be good study material.</description>
     </item>
   </channel>
 </rss>
