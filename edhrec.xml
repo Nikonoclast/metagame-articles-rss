@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 21:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Am I the Bolas? - Can You Only &quot;Half&quot; Rewind?</title>
+      <link>https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Mike Carrozza</dc:creator>
+    </item>
+    <item>
+      <title>Give All the Presents With This Twisted Blim, Comedic Genius Trimmed Deck</title>
+      <link>https://edhrec.com/articles/give-all-the-presents-with-this-twisted-blim-comedic-genius-trimmed-deck</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/give-all-the-presents-with-this-twisted-blim-comedic-genius-trimmed-deck</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Arnaud Gompertz</dc:creator>
+    </item>
+    <item>
+      <title>The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 1: Mono-Color</title>
+      <link>https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Kyle Massa</dc:creator>
+    </item>
+    <item>
+      <title>The 2026 Naughty or Nice List</title>
+      <link>https://edhrec.com/articles/the-2026-naughty-or-nice-list</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-2026-naughty-or-nice-list</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Nicholas Lucchesi</dc:creator>
+      <category>Lists December 16, 2026</category>
+      <description>Nick sorts many of 2026&#x27;s legendary creatures onto the Naughty or Nice List. Who earned a gift this year, and who&#x27;s getting a lump of coal?</description>
+    </item>
     <item>
       <title>Gavin Verhey Answers Commander Unbans and Bracket Questions</title>
       <link>https://edhrec.com/articles/gavin-verhey-answers-commander-unbans-and-bracket-questions</link>
       <guid isPermaLink="true">https://edhrec.com/articles/gavin-verhey-answers-commander-unbans-and-bracket-questions</guid>
       <pubDate>Tue, 15 Dec 2026 21:30:00 GMT</pubDate>
       <dc:creator>Morgan Sanchez</dc:creator>
+      <category>News &amp; Reviews December 15, 2026</category>
+      <description>On Weekly MTG this week, Gavin Verhey answered questions on Griselbrand, brackets, two-card combos, whether Primeval Titan or Emrakul could ever be unbanned, and more!</description>
     </item>
     <item>
       <title>The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Tyler Bucks</dc:creator>
+      <category>Deck Techs December 15, 2026</category>
+      <description>Tyler builds a $55 mono-green Squirrels deck for The Unbeatable Squirrel Girl, doubling her army with ramp, card draw, and changelings.</description>
     </item>
     <item>
       <title>Commander Deck Tech: Blor the Impervious</title>
@@ -860,42 +894,6 @@
       <dc:creator>Harvey McGuinness</dc:creator>
       <category>cEDH November 17, 2026</category>
       <description>Harvey McGuinness looks at five creature removal spells worth playing in cEDH as creature-based decks gain ground in the format.</description>
-    </item>
-    <item>
-      <title>Have Tacksies Backies Gone Too Far?</title>
-      <link>https://edhrec.com/articles/have-tacksies-backies-gone-too-far</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/have-tacksies-backies-gone-too-far</guid>
-      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Cas Hinds</dc:creator>
-      <category>Opinion November 16, 2026</category>
-      <description>Everyone wants a do-over now and then, but when does rewinding a Commander misplay cross the line, and how should your pod decide?</description>
-    </item>
-    <item>
-      <title>A Common Goal | Star Trek: Deep Space Nine, Card by Card by John Sherwood</title>
-      <link>https://edhrec.com/articles/a-common-goal-star-trek-deep-space-nine-card-by-card</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/a-common-goal-star-trek-deep-space-nine-card-by-card</guid>
-      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Card</dc:creator>
-      <category>News &amp; Reviews November 16, 2026</category>
-      <description>John analyzes the new Star Trek set card by card, highlighting hits and misses, including the set&#x27;s representation of DS9&#x27;s spiritual elements.</description>
-    </item>
-    <item>
-      <title>MagicCon Atlanta 2026 Preview Panel Recap</title>
-      <link>https://edhrec.com/articles/magiccon-atlanta-2026-preview-panel-recap</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/magiccon-atlanta-2026-preview-panel-recap</guid>
-      <pubDate>Fri, 13 Nov 2026 19:30:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>News &amp; Reviews November 13, 2026</category>
-      <description>Here are some of the highlights of the MagicCon Atlanta preview panel, including cards and some of the art from Nauctis: The Sunken Realm!</description>
-    </item>
-    <item>
-      <title>Resistance is Futile | Star Trek: The Next Generation, Card by Card</title>
-      <link>https://edhrec.com/articles/resistance-is-futile-star-trek-the-next-generation-card-by-card</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/resistance-is-futile-star-trek-the-next-generation-card-by-card</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>DougY</dc:creator>
-      <category>Opinion November 13, 2026</category>
-      <description>How well did Wizards of the Coast translate the beloved Next Generation series into Magic: The Gathering? Let&#x27;s take a look!</description>
     </item>
   </channel>
 </rss>

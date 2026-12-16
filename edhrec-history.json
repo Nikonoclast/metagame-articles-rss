@@ -1,19 +1,51 @@
 [
  {
+  "title": "Am I the Bolas? - Can You Only \"Half\" Rewind?",
+  "link": "https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind",
+  "published": "2026-12-16T12:00:00Z",
+  "author": "Mike Carrozza",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Give All the Presents With This Twisted Blim, Comedic Genius Trimmed Deck",
+  "link": "https://edhrec.com/articles/give-all-the-presents-with-this-twisted-blim-comedic-genius-trimmed-deck",
+  "published": "2026-12-16T12:00:00Z",
+  "author": "Arnaud Gompertz",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 1: Mono-Color",
+  "link": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color",
+  "published": "2026-12-16T12:00:00Z",
+  "author": "Kyle Massa",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The 2026 Naughty or Nice List",
+  "link": "https://edhrec.com/articles/the-2026-naughty-or-nice-list",
+  "published": "2026-12-16T00:00:00Z",
+  "author": "Nicholas Lucchesi",
+  "category": "Lists December 16, 2026",
+  "description": "Nick sorts many of 2026's legendary creatures onto the Naughty or Nice List. Who earned a gift this year, and who's getting a lump of coal?"
+ },
+ {
   "title": "Gavin Verhey Answers Commander Unbans and Bracket Questions",
   "link": "https://edhrec.com/articles/gavin-verhey-answers-commander-unbans-and-bracket-questions",
   "published": "2026-12-15T21:30:00Z",
   "author": "Morgan Sanchez",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews December 15, 2026",
+  "description": "On Weekly MTG this week, Gavin Verhey answered questions on Griselbrand, brackets, two-card combos, whether Primeval Titan or Emrakul could ever be unbanned, and more!"
  },
  {
   "title": "The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks",
   "link": "https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks",
   "published": "2026-12-15T12:00:00Z",
   "author": "Tyler Bucks",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 15, 2026",
+  "description": "Tyler builds a $55 mono-green Squirrels deck for The Unbeatable Squirrel Girl, doubling her army with ramp, card draw, and changelings."
  },
  {
   "title": "Commander Deck Tech: Blor the Impervious",
@@ -766,37 +798,5 @@
   "author": "Harvey McGuinness",
   "category": "cEDH November 17, 2026",
   "description": "Harvey McGuinness looks at five creature removal spells worth playing in cEDH as creature-based decks gain ground in the format."
- },
- {
-  "title": "Have Tacksies Backies Gone Too Far?",
-  "link": "https://edhrec.com/articles/have-tacksies-backies-gone-too-far",
-  "published": "2026-11-16T12:00:00Z",
-  "author": "Cas Hinds",
-  "category": "Opinion November 16, 2026",
-  "description": "Everyone wants a do-over now and then, but when does rewinding a Commander misplay cross the line, and how should your pod decide?"
- },
- {
-  "title": "A Common Goal | Star Trek: Deep Space Nine, Card by Card by John Sherwood",
-  "link": "https://edhrec.com/articles/a-common-goal-star-trek-deep-space-nine-card-by-card",
-  "published": "2026-11-16T12:00:00Z",
-  "author": "Card",
-  "category": "News & Reviews November 16, 2026",
-  "description": "John analyzes the new Star Trek set card by card, highlighting hits and misses, including the set's representation of DS9's spiritual elements."
- },
- {
-  "title": "MagicCon Atlanta 2026 Preview Panel Recap",
-  "link": "https://edhrec.com/articles/magiccon-atlanta-2026-preview-panel-recap",
-  "published": "2026-11-13T19:30:00Z",
-  "author": "Josh Nelson",
-  "category": "News & Reviews November 13, 2026",
-  "description": "Here are some of the highlights of the MagicCon Atlanta preview panel, including cards and some of the art from Nauctis: The Sunken Realm!"
- },
- {
-  "title": "Resistance is Futile | Star Trek: The Next Generation, Card by Card",
-  "link": "https://edhrec.com/articles/resistance-is-futile-star-trek-the-next-generation-card-by-card",
-  "published": "2026-11-13T00:00:00Z",
-  "author": "DougY",
-  "category": "Opinion November 13, 2026",
-  "description": "How well did Wizards of the Coast translate the beloved Next Generation series into Magic: The Gathering? Let's take a look!"
  }
 ]
