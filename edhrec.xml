@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>December&#x27;s Deckbuilding Contest Finalists: Last Vote of 2026 is Live!</title>
+      <link>https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+      <dc:creator>Dana Roach</dc:creator>
+    </item>
     <item>
       <title>Am I the Bolas? - Can You Only &quot;Half&quot; Rewind?</title>
       <link>https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Kyle Massa</dc:creator>
+      <category>Data December 16, 2026</category>
+      <description>Kyle predicts whether each mono-colored Star Trek commander will reach 1,200 EDHREC decks within a year. Who goes Over, and who goes Under?</description>
     </item>
     <item>
       <title>The 2026 Naughty or Nice List</title>
@@ -885,15 +894,6 @@
       <dc:creator>Nick Price</dc:creator>
       <category>Data November 17, 2026</category>
       <description>Nick Price counts down the 10 most played Commander Legends cards, with the combos and commanders that keep them in decks.</description>
-    </item>
-    <item>
-      <title>The Return of Removal in cEDH</title>
-      <link>https://edhrec.com/articles/the-return-of-removal-in-cedh</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-return-of-removal-in-cedh</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Harvey McGuinness</dc:creator>
-      <category>cEDH November 17, 2026</category>
-      <description>Harvey McGuinness looks at five creature removal spells worth playing in cEDH as creature-based decks gain ground in the format.</description>
     </item>
   </channel>
 </rss>

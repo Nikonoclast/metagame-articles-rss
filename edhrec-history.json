@@ -1,5 +1,13 @@
 [
  {
+  "title": "December's Deckbuilding Contest Finalists: Last Vote of 2026 is Live!",
+  "link": "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live",
+  "published": "2026-12-16T18:00:00Z",
+  "author": "Dana Roach",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Am I the Bolas? - Can You Only \"Half\" Rewind?",
   "link": "https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind",
   "published": "2026-12-16T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color",
   "published": "2026-12-16T12:00:00Z",
   "author": "Kyle Massa",
-  "category": "",
-  "description": ""
+  "category": "Data December 16, 2026",
+  "description": "Kyle predicts whether each mono-colored Star Trek commander will reach 1,200 EDHREC decks within a year. Who goes Over, and who goes Under?"
  },
  {
   "title": "The 2026 Naughty or Nice List",
@@ -790,13 +798,5 @@
   "author": "Nick Price",
   "category": "Data November 17, 2026",
   "description": "Nick Price counts down the 10 most played Commander Legends cards, with the combos and commanders that keep them in decks."
- },
- {
-  "title": "The Return of Removal in cEDH",
-  "link": "https://edhrec.com/articles/the-return-of-removal-in-cedh",
-  "published": "2026-11-17T00:00:00Z",
-  "author": "Harvey McGuinness",
-  "category": "cEDH November 17, 2026",
-  "description": "Harvey McGuinness looks at five creature removal spells worth playing in cEDH as creature-based decks gain ground in the format."
  }
 ]
