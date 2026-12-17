@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Best Card at Each Mana Value in 2026</title>
+      <link>https://edhrec.com/articles/the-best-card-at-each-mana-value-in-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-best-card-at-each-mana-value-in-2026</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Jonathan Zucchetti</dc:creator>
+    </item>
+    <item>
+      <title>T&#x27;Pring, Never Parted | Deathtouch Meets Blink in Simic</title>
+      <link>https://edhrec.com/articles/tpring-never-parted</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/tpring-never-parted</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ciel Collins</dc:creator>
+    </item>
+    <item>
+      <title>The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 2: Multicolor</title>
+      <link>https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Kyle Massa</dc:creator>
+    </item>
+    <item>
+      <title>Mercadian Masques and Invasion | The Block Era</title>
+      <link>https://edhrec.com/articles/mercadian-masques-and-invasion-the-block-era</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/mercadian-masques-and-invasion-the-block-era</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Ezra Sassaman</dc:creator>
+      <category>Lists December 17, 2026</category>
+      <description>Ezra goes back further, to the Masques and Invasion Standard era of 2001, and checks which of its cards still show up in Commander decks today.</description>
+    </item>
     <item>
       <title>December&#x27;s Deckbuilding Contest Finalists: Last Vote of 2026 is Live!</title>
       <link>https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live</link>
       <guid isPermaLink="true">https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
       <dc:creator>Dana Roach</dc:creator>
+      <category>News &amp; Reviews December 16, 2026</category>
+      <description>Dana presents the three finalists for December&#x27;s Archidekt Deckbuilding Contest, where every commander had to debut in 2026. Vote now!</description>
     </item>
     <item>
       <title>Am I the Bolas? - Can You Only &quot;Half&quot; Rewind?</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Mike Carrozza</dc:creator>
+      <category>Articles December 16, 2026</category>
+      <description>There&#x27;s been a misplay, but allowing the missed trigger to resolve would&#x27;ve changed how players played their turns. What do you do?</description>
     </item>
     <item>
       <title>Give All the Presents With This Twisted Blim, Comedic Genius Trimmed Deck</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/give-all-the-presents-with-this-twisted-blim-comedic-genius-trimmed-deck</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Arnaud Gompertz</dc:creator>
+      <category>Deck Techs December 16, 2026</category>
+      <description>Arnaud builds a Rakdos Group Hug deck around Blim, Comedic Genius that hands opponents genuinely good gifts, then takes them all back.</description>
     </item>
     <item>
       <title>The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 1: Mono-Color</title>
@@ -858,42 +894,6 @@
       <dc:creator>Optimizely Malware</dc:creator>
       <category>News &amp; Reviews November 17, 2026</category>
       <description>The Secret Lair webstore was affected by a cyberattack which has also affected many different websites across the Internet.</description>
-    </item>
-    <item>
-      <title>Dathon, His Heart Open | Oops All Enchantment Nonlands on a Budget</title>
-      <link>https://edhrec.com/articles/dathon-his-heart-open-oops-all-enchantment-nonlands-on-a-budget</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/dathon-his-heart-open-oops-all-enchantment-nonlands-on-a-budget</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Tyler Bucks</dc:creator>
-      <category>Deck Techs November 17, 2026</category>
-      <description>Tyler puts together a budget Dathon, His Heart Open Enchantress deck where every nonland card in the list is an enchantment — all for around $40.</description>
-    </item>
-    <item>
-      <title>Every Commander That Cares About Sacrificing, Ranked</title>
-      <link>https://edhrec.com/articles/every-commander-that-cares-about-sacrificing-ranked</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/every-commander-that-cares-about-sacrificing-ranked</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Alejandro Fuentes</dc:creator>
-      <category>Lists November 17, 2026</category>
-      <description>Inspired by Marvel: Darkhold Destiny&#x27;s early reveal of Magik, Illyana Rasputin, Alejandro ranks all the Commanders that encourage sacrificing.</description>
-    </item>
-    <item>
-      <title>Nauctis Deck Tech: Goramou the Coral-Taken</title>
-      <link>https://edhrec.com/articles/nauctis-deck-tech-goramou-the-coral-taken</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/nauctis-deck-tech-goramou-the-coral-taken</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Bennie Smith</dc:creator>
-      <category>Deck Techs November 17, 2026</category>
-      <description>We got a peek at Nauctis: The Sunken Realm, including a Land Shark of all things! Discard for profit and ramp, then maybe bite some people.</description>
-    </item>
-    <item>
-      <title>Top 10 Most Played Commander Legends Cards</title>
-      <link>https://edhrec.com/articles/top-10-most-played-commander-legends-cards</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/top-10-most-played-commander-legends-cards</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Nick Price</dc:creator>
-      <category>Data November 17, 2026</category>
-      <description>Nick Price counts down the 10 most played Commander Legends cards, with the combos and commanders that keep them in decks.</description>
     </item>
   </channel>
 </rss>

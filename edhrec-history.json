@@ -1,27 +1,59 @@
 [
  {
+  "title": "The Best Card at Each Mana Value in 2026",
+  "link": "https://edhrec.com/articles/the-best-card-at-each-mana-value-in-2026",
+  "published": "2026-12-17T12:00:00Z",
+  "author": "Jonathan Zucchetti",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "T'Pring, Never Parted | Deathtouch Meets Blink in Simic",
+  "link": "https://edhrec.com/articles/tpring-never-parted",
+  "published": "2026-12-17T12:00:00Z",
+  "author": "Ciel Collins",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 2: Multicolor",
+  "link": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor",
+  "published": "2026-12-17T12:00:00Z",
+  "author": "Kyle Massa",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Mercadian Masques and Invasion | The Block Era",
+  "link": "https://edhrec.com/articles/mercadian-masques-and-invasion-the-block-era",
+  "published": "2026-12-17T00:00:00Z",
+  "author": "Ezra Sassaman",
+  "category": "Lists December 17, 2026",
+  "description": "Ezra goes back further, to the Masques and Invasion Standard era of 2001, and checks which of its cards still show up in Commander decks today."
+ },
+ {
   "title": "December's Deckbuilding Contest Finalists: Last Vote of 2026 is Live!",
   "link": "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live",
   "published": "2026-12-16T18:00:00Z",
   "author": "Dana Roach",
-  "category": "",
-  "description": ""
+  "category": "News & Reviews December 16, 2026",
+  "description": "Dana presents the three finalists for December's Archidekt Deckbuilding Contest, where every commander had to debut in 2026. Vote now!"
  },
  {
   "title": "Am I the Bolas? - Can You Only \"Half\" Rewind?",
   "link": "https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind",
   "published": "2026-12-16T12:00:00Z",
   "author": "Mike Carrozza",
-  "category": "",
-  "description": ""
+  "category": "Articles December 16, 2026",
+  "description": "There's been a misplay, but allowing the missed trigger to resolve would've changed how players played their turns. What do you do?"
  },
  {
   "title": "Give All the Presents With This Twisted Blim, Comedic Genius Trimmed Deck",
   "link": "https://edhrec.com/articles/give-all-the-presents-with-this-twisted-blim-comedic-genius-trimmed-deck",
   "published": "2026-12-16T12:00:00Z",
   "author": "Arnaud Gompertz",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 16, 2026",
+  "description": "Arnaud builds a Rakdos Group Hug deck around Blim, Comedic Genius that hands opponents genuinely good gifts, then takes them all back."
  },
  {
   "title": "The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 1: Mono-Color",
@@ -766,37 +798,5 @@
   "author": "Optimizely Malware",
   "category": "News & Reviews November 17, 2026",
   "description": "The Secret Lair webstore was affected by a cyberattack which has also affected many different websites across the Internet."
- },
- {
-  "title": "Dathon, His Heart Open | Oops All Enchantment Nonlands on a Budget",
-  "link": "https://edhrec.com/articles/dathon-his-heart-open-oops-all-enchantment-nonlands-on-a-budget",
-  "published": "2026-11-17T12:00:00Z",
-  "author": "Tyler Bucks",
-  "category": "Deck Techs November 17, 2026",
-  "description": "Tyler puts together a budget Dathon, His Heart Open Enchantress deck where every nonland card in the list is an enchantment — all for around $40."
- },
- {
-  "title": "Every Commander That Cares About Sacrificing, Ranked",
-  "link": "https://edhrec.com/articles/every-commander-that-cares-about-sacrificing-ranked",
-  "published": "2026-11-17T12:00:00Z",
-  "author": "Alejandro Fuentes",
-  "category": "Lists November 17, 2026",
-  "description": "Inspired by Marvel: Darkhold Destiny's early reveal of Magik, Illyana Rasputin, Alejandro ranks all the Commanders that encourage sacrificing."
- },
- {
-  "title": "Nauctis Deck Tech: Goramou the Coral-Taken",
-  "link": "https://edhrec.com/articles/nauctis-deck-tech-goramou-the-coral-taken",
-  "published": "2026-11-17T12:00:00Z",
-  "author": "Bennie Smith",
-  "category": "Deck Techs November 17, 2026",
-  "description": "We got a peek at Nauctis: The Sunken Realm, including a Land Shark of all things! Discard for profit and ramp, then maybe bite some people."
- },
- {
-  "title": "Top 10 Most Played Commander Legends Cards",
-  "link": "https://edhrec.com/articles/top-10-most-played-commander-legends-cards",
-  "published": "2026-11-17T00:00:00Z",
-  "author": "Nick Price",
-  "category": "Data November 17, 2026",
-  "description": "Nick Price counts down the 10 most played Commander Legends cards, with the combos and commanders that keep them in decks."
  }
 ]
