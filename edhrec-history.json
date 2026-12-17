@@ -1,5 +1,13 @@
 [
  {
+  "title": "Tendi and Yoshimaru Deck Tech | Legends Matter Tempo",
+  "link": "https://edhrec.com/articles/tendi-and-yoshimaru-deck-tech-legends-matter-tempo",
+  "published": "2026-12-17T15:30:00Z",
+  "author": "Kara Blinebry",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "The Best Card at Each Mana Value in 2026",
   "link": "https://edhrec.com/articles/the-best-card-at-each-mana-value-in-2026",
   "published": "2026-12-17T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor",
   "published": "2026-12-17T12:00:00Z",
   "author": "Kyle Massa",
-  "category": "",
-  "description": ""
+  "category": "Lists December 17, 2026",
+  "description": "Kyle returns to grade all 72 multicolor and colorless Star Trek commanders, from Borg artifact bosses to a five-color captain. Over or Under?"
  },
  {
   "title": "Mercadian Masques and Invasion | The Block Era",
@@ -790,13 +798,5 @@
   "author": "Mike Carrozza",
   "category": "Opinion November 18, 2026",
   "description": "What happens when everyone's technically at the same power level but one person is consistently overpowering the table?"
- },
- {
-  "title": "Secret Lair Website Afflicted by Optimizely Malware by Josh Nelson",
-  "link": "https://edhrec.com/articles/secret-lair-website-afflicted-by-optimizely-malware",
-  "published": "2026-11-17T16:30:00Z",
-  "author": "Optimizely Malware",
-  "category": "News & Reviews November 17, 2026",
-  "description": "The Secret Lair webstore was affected by a cyberattack which has also affected many different websites across the Internet."
  }
 ]

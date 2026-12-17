@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Tendi and Yoshimaru Deck Tech | Legends Matter Tempo</title>
+      <link>https://edhrec.com/articles/tendi-and-yoshimaru-deck-tech-legends-matter-tempo</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/tendi-and-yoshimaru-deck-tech-legends-matter-tempo</guid>
+      <pubDate>Thu, 17 Dec 2026 15:30:00 GMT</pubDate>
+      <dc:creator>Kara Blinebry</dc:creator>
+    </item>
     <item>
       <title>The Best Card at Each Mana Value in 2026</title>
       <link>https://edhrec.com/articles/the-best-card-at-each-mana-value-in-2026</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Kyle Massa</dc:creator>
+      <category>Lists December 17, 2026</category>
+      <description>Kyle returns to grade all 72 multicolor and colorless Star Trek commanders, from Borg artifact bosses to a five-color captain. Over or Under?</description>
     </item>
     <item>
       <title>Mercadian Masques and Invasion | The Block Era</title>
@@ -885,15 +894,6 @@
       <dc:creator>Mike Carrozza</dc:creator>
       <category>Opinion November 18, 2026</category>
       <description>What happens when everyone&#x27;s technically at the same power level but one person is consistently overpowering the table?</description>
-    </item>
-    <item>
-      <title>Secret Lair Website Afflicted by Optimizely Malware by Josh Nelson</title>
-      <link>https://edhrec.com/articles/secret-lair-website-afflicted-by-optimizely-malware</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/secret-lair-website-afflicted-by-optimizely-malware</guid>
-      <pubDate>Tue, 17 Nov 2026 16:30:00 GMT</pubDate>
-      <dc:creator>Optimizely Malware</dc:creator>
-      <category>News &amp; Reviews November 17, 2026</category>
-      <description>The Secret Lair webstore was affected by a cyberattack which has also affected many different websites across the Internet.</description>
     </item>
   </channel>
 </rss>
