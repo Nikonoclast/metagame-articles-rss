@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Top 10 Howling Mines for Princess Irulan Corrino</title>
+      <link>https://edhrec.com/articles/top-10-howling-mines-for-princess-irulan-corrino</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/top-10-howling-mines-for-princess-irulan-corrino</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>DougY</dc:creator>
+    </item>
+    <item>
+      <title>Commander Makeover-Chatterfang, Squirrel General</title>
+      <link>https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Owain Roberts</dc:creator>
+    </item>
+    <item>
+      <title>The Best Typal Commanders of 2026, Set by Set by Jeremy Rowe</title>
+      <link>https://edhrec.com/articles/the-best-typal-commanders-of-2026-set-by-set</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-best-typal-commanders-of-2026-set-by-set</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Set</dc:creator>
+    </item>
+    <item>
+      <title>Fire and Ice: Which Cards Are Hot and Cold for otag:synergy-enchantment?</title>
+      <link>https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-otagsynergy-enchantment</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-otagsynergy-enchantment</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Julia Maddalena</dc:creator>
+      <category>Data December 18, 2026</category>
+      <description>Julia digs into the synergy-enchantment otag to find which enchantment payoffs are heating up and cooling down, then builds the ideal list.</description>
+    </item>
     <item>
       <title>Tendi and Yoshimaru Deck Tech | Legends Matter Tempo</title>
       <link>https://edhrec.com/articles/tendi-and-yoshimaru-deck-tech-legends-matter-tempo</link>
       <guid isPermaLink="true">https://edhrec.com/articles/tendi-and-yoshimaru-deck-tech-legends-matter-tempo</guid>
       <pubDate>Thu, 17 Dec 2026 15:30:00 GMT</pubDate>
       <dc:creator>Kara Blinebry</dc:creator>
+      <category>Deck Techs December 17, 2026</category>
+      <description>Kara pairs the Star Trek Secret Lair Thrasios with Yoshimaru in a Bant Voltron deck built on counters, protection, and siccing The Dog on &#x27;em.</description>
     </item>
     <item>
       <title>The Best Card at Each Mana Value in 2026</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-best-card-at-each-mana-value-in-2026</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Jonathan Zucchetti</dc:creator>
+      <category>Lists December 17, 2026</category>
+      <description>Jonathan looks back on 2026 and picks the best new card at every mana value, from zero to ten. Find out which cards made his list.</description>
     </item>
     <item>
       <title>T&#x27;Pring, Never Parted | Deathtouch Meets Blink in Simic</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/tpring-never-parted</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Ciel Collins</dc:creator>
+      <category>Deck Techs December 17, 2026</category>
+      <description>Ciel builds T&#x27;Pring, Never Parted as a Simic deck that pairs deathtouch with blink, turning every fight into removal and fresh cards.</description>
     </item>
     <item>
       <title>The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 2: Multicolor</title>
@@ -858,42 +894,6 @@
       <dc:creator>Minotaur Reviewer</dc:creator>
       <category>News &amp; Reviews November 18, 2026</category>
       <description>The Minotaur Reviewer checks which Star Trek cards earn a spot in Minotaur typal decks, from discard enablers to Group Slug tech.</description>
-    </item>
-    <item>
-      <title>Valentin Wears Black Auras | Inside Out</title>
-      <link>https://edhrec.com/articles/valentin-wears-black-auras-inside-out</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/valentin-wears-black-auras-inside-out</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Arnaud Gompertz</dc:creator>
-      <category>Deck Techs November 18, 2026</category>
-      <description>Arnaud looks at the best color combos for an Aura deck, throws the results into the trash, and builds the least likely instead: mono-black.</description>
-    </item>
-    <item>
-      <title>Top Ten Black One-Drops Only Printed Once</title>
-      <link>https://edhrec.com/articles/top-ten-black-one-drops-only-printed-once</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/top-ten-black-one-drops-only-printed-once</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Nicholas Lucchesi</dc:creator>
-      <category>Data November 18, 2026</category>
-      <description>Nick Lucchesi looks for the best black one-drops in Commander that have only ever been printed once, from creatures to instants.</description>
-    </item>
-    <item>
-      <title>How Magic&#x27;s Star Trek Handles the Modern Series, Card by Card</title>
-      <link>https://edhrec.com/articles/how-magics-star-trek-handles-the-modern-series-card-by-card</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/how-magics-star-trek-handles-the-modern-series-card-by-card</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Christian Alexander</dc:creator>
-      <category>News &amp; Reviews November 18, 2026</category>
-      <description>How well did Magic capture Star Trek: Voyager? Trekkie Christian digs into the lore behind Janeway, Seven of Nine, Tuvix, and the Prodigy crew.</description>
-    </item>
-    <item>
-      <title>Am I the Bolas? - Fun. I Said It&#x27;s Fun!</title>
-      <link>https://edhrec.com/articles/am-i-the-bolas-fun-i-said-its-fun</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-fun-i-said-its-fun</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Mike Carrozza</dc:creator>
-      <category>Opinion November 18, 2026</category>
-      <description>What happens when everyone&#x27;s technically at the same power level but one person is consistently overpowering the table?</description>
     </item>
   </channel>
 </rss>
