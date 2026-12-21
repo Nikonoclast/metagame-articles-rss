@@ -1,27 +1,59 @@
 [
  {
+  "title": "Our Favorite Commanders, Cards, and Sets of 2026",
+  "link": "https://edhrec.com/articles/our-favorite-commanders-cards-and-sets-of-2026",
+  "published": "2026-12-21T12:00:00Z",
+  "author": "Nick Wolf",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Will Magic's Star Wars Set Outsell Final Fantasy?",
+  "link": "https://edhrec.com/articles/will-magics-star-wars-set-outsell-final-fantasy",
+  "published": "2026-12-21T12:00:00Z",
+  "author": "Cas Hinds",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Five Ways To Use Some Disassembly Required",
+  "link": "https://edhrec.com/articles/five-ways-to-use-some-disassembly-required",
+  "published": "2026-12-21T12:00:00Z",
+  "author": "Alejandro Fuentes",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Top 20 Most-Played Cards from 2026: Part 1",
+  "link": "https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-1",
+  "published": "2026-12-21T00:00:00Z",
+  "author": "Nick Price",
+  "category": "Data December 21, 2026",
+  "description": "Nick counts down the ten most played Commander cards printed from January to June 2026, from Lorwyn Eclipsed to Secrets of Strixhaven."
+ },
+ {
   "title": "Top 10 Howling Mines for Princess Irulan Corrino",
   "link": "https://edhrec.com/articles/top-10-howling-mines-for-princess-irulan-corrino",
   "published": "2026-12-18T12:00:00Z",
   "author": "DougY",
-  "category": "",
-  "description": ""
+  "category": "Lists December 18, 2026",
+  "description": "| Art by Jodie Muir Welcome to Too-Specific Top 10, where if there isn’t a category to rank our pet card at the top of, we’ll just make one up! (Did you know that is the only artifact that will remove a permanent from each opponent, then have them draw a card?) The Dune Secret Lair […]"
  },
  {
   "title": "Commander Makeover-Chatterfang, Squirrel General",
   "link": "https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general",
   "published": "2026-12-18T12:00:00Z",
   "author": "Owain Roberts",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 18, 2026",
+  "description": "Owain gives Chatterfang, Squirrel General a Commander Makeover, sorting through the newest Squirrel, Food, and Aristocrats cards."
  },
  {
   "title": "The Best Typal Commanders of 2026, Set by Set by Jeremy Rowe",
   "link": "https://edhrec.com/articles/the-best-typal-commanders-of-2026-set-by-set",
   "published": "2026-12-18T12:00:00Z",
   "author": "Set",
-  "category": "",
-  "description": ""
+  "category": "Lists December 18, 2026",
+  "description": "Jeremy looks back at a year of seven sets and picks the best new Typal commanders from Lorwyn Eclipsed through Star Trek."
  },
  {
   "title": "Fire and Ice: Which Cards Are Hot and Cold for otag:synergy-enchantment?",
@@ -766,37 +798,5 @@
   "author": "Ezra Sassaman",
   "category": "Lists November 19, 2026",
   "description": "Ezra looks back at the Mirrodin and Kamigawa Standard era and the cards from those blocks that are still Commander staples today."
- },
- {
-  "title": "A Universe Beyond Universes Beyond | Star Trek: Movies Lore, Card by Card",
-  "link": "https://edhrec.com/articles/a-universe-beyond-universes-beyond-star-trek-movies-lore-card-by-card",
-  "published": "2026-11-19T00:00:00Z",
-  "author": "Christian Alexander",
-  "category": "News & Reviews November 19, 2026",
-  "description": "Christian looks at which Star Trek movies made it into the Magic set, from The Wrath of Khan and First Contact to the Kelvin timeline."
- },
- {
-  "title": "Secret Lair X Dune Collaborative Drops Incoming",
-  "link": "https://edhrec.com/articles/secret-lair-x-dune-collaborative-drops-incoming",
-  "published": "2026-11-18T17:30:00Z",
-  "author": "Josh Nelson",
-  "category": "News & Reviews November 18, 2026",
-  "description": "On November 30th, Secret Lair will open its webstore once again, where fans can potentially grab three Dune-themed drops."
- },
- {
-  "title": "November's Deckbuilding Contest Finalists: Voting is Live!",
-  "link": "https://edhrec.com/articles/novembers-deckbuilding-contest-finalists-voting-is-live",
-  "published": "2026-11-18T17:30:00Z",
-  "author": "Dana Roach",
-  "category": "News & Reviews November 18, 2026",
-  "description": "Dana presents the three finalists for November’s Archidekt Deckbuilding Contest, built around commanders with fewer than 500 decks."
- },
- {
-  "title": "Star Trek's Best Cards for Minotaur Decks",
-  "link": "https://edhrec.com/articles/star-treks-best-cards-for-minotaur-decks",
-  "published": "2026-11-18T12:00:00Z",
-  "author": "Minotaur Reviewer",
-  "category": "News & Reviews November 18, 2026",
-  "description": "The Minotaur Reviewer checks which Star Trek cards earn a spot in Minotaur typal decks, from discard enablers to Group Slug tech."
  }
 ]

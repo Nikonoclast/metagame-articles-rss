@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Our Favorite Commanders, Cards, and Sets of 2026</title>
+      <link>https://edhrec.com/articles/our-favorite-commanders-cards-and-sets-of-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/our-favorite-commanders-cards-and-sets-of-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Nick Wolf</dc:creator>
+    </item>
+    <item>
+      <title>Will Magic&#x27;s Star Wars Set Outsell Final Fantasy?</title>
+      <link>https://edhrec.com/articles/will-magics-star-wars-set-outsell-final-fantasy</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/will-magics-star-wars-set-outsell-final-fantasy</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Cas Hinds</dc:creator>
+    </item>
+    <item>
+      <title>Five Ways To Use Some Disassembly Required</title>
+      <link>https://edhrec.com/articles/five-ways-to-use-some-disassembly-required</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/five-ways-to-use-some-disassembly-required</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Alejandro Fuentes</dc:creator>
+    </item>
+    <item>
+      <title>The Top 20 Most-Played Cards from 2026: Part 1</title>
+      <link>https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-1</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-1</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Nick Price</dc:creator>
+      <category>Data December 21, 2026</category>
+      <description>Nick counts down the ten most played Commander cards printed from January to June 2026, from Lorwyn Eclipsed to Secrets of Strixhaven.</description>
+    </item>
     <item>
       <title>Top 10 Howling Mines for Princess Irulan Corrino</title>
       <link>https://edhrec.com/articles/top-10-howling-mines-for-princess-irulan-corrino</link>
       <guid isPermaLink="true">https://edhrec.com/articles/top-10-howling-mines-for-princess-irulan-corrino</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>DougY</dc:creator>
+      <category>Lists December 18, 2026</category>
+      <description>| Art by Jodie Muir Welcome to Too-Specific Top 10, where if there isn’t a category to rank our pet card at the top of, we’ll just make one up! (Did you know that is the only artifact that will remove a permanent from each opponent, then have them draw a card?) The Dune Secret Lair […]</description>
     </item>
     <item>
       <title>Commander Makeover-Chatterfang, Squirrel General</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Owain Roberts</dc:creator>
+      <category>Deck Techs December 18, 2026</category>
+      <description>Owain gives Chatterfang, Squirrel General a Commander Makeover, sorting through the newest Squirrel, Food, and Aristocrats cards.</description>
     </item>
     <item>
       <title>The Best Typal Commanders of 2026, Set by Set by Jeremy Rowe</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-best-typal-commanders-of-2026-set-by-set</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Set</dc:creator>
+      <category>Lists December 18, 2026</category>
+      <description>Jeremy looks back at a year of seven sets and picks the best new Typal commanders from Lorwyn Eclipsed through Star Trek.</description>
     </item>
     <item>
       <title>Fire and Ice: Which Cards Are Hot and Cold for otag:synergy-enchantment?</title>
@@ -858,42 +894,6 @@
       <dc:creator>Ezra Sassaman</dc:creator>
       <category>Lists November 19, 2026</category>
       <description>Ezra looks back at the Mirrodin and Kamigawa Standard era and the cards from those blocks that are still Commander staples today.</description>
-    </item>
-    <item>
-      <title>A Universe Beyond Universes Beyond | Star Trek: Movies Lore, Card by Card</title>
-      <link>https://edhrec.com/articles/a-universe-beyond-universes-beyond-star-trek-movies-lore-card-by-card</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/a-universe-beyond-universes-beyond-star-trek-movies-lore-card-by-card</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Christian Alexander</dc:creator>
-      <category>News &amp; Reviews November 19, 2026</category>
-      <description>Christian looks at which Star Trek movies made it into the Magic set, from The Wrath of Khan and First Contact to the Kelvin timeline.</description>
-    </item>
-    <item>
-      <title>Secret Lair X Dune Collaborative Drops Incoming</title>
-      <link>https://edhrec.com/articles/secret-lair-x-dune-collaborative-drops-incoming</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/secret-lair-x-dune-collaborative-drops-incoming</guid>
-      <pubDate>Wed, 18 Nov 2026 17:30:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>News &amp; Reviews November 18, 2026</category>
-      <description>On November 30th, Secret Lair will open its webstore once again, where fans can potentially grab three Dune-themed drops.</description>
-    </item>
-    <item>
-      <title>November&#x27;s Deckbuilding Contest Finalists: Voting is Live!</title>
-      <link>https://edhrec.com/articles/novembers-deckbuilding-contest-finalists-voting-is-live</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/novembers-deckbuilding-contest-finalists-voting-is-live</guid>
-      <pubDate>Wed, 18 Nov 2026 17:30:00 GMT</pubDate>
-      <dc:creator>Dana Roach</dc:creator>
-      <category>News &amp; Reviews November 18, 2026</category>
-      <description>Dana presents the three finalists for November’s Archidekt Deckbuilding Contest, built around commanders with fewer than 500 decks.</description>
-    </item>
-    <item>
-      <title>Star Trek&#x27;s Best Cards for Minotaur Decks</title>
-      <link>https://edhrec.com/articles/star-treks-best-cards-for-minotaur-decks</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/star-treks-best-cards-for-minotaur-decks</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Minotaur Reviewer</dc:creator>
-      <category>News &amp; Reviews November 18, 2026</category>
-      <description>The Minotaur Reviewer checks which Star Trek cards earn a spot in Minotaur typal decks, from discard enablers to Group Slug tech.</description>
     </item>
   </channel>
 </rss>
