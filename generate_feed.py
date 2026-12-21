@@ -232,16 +232,17 @@ def main():
         del history[link]
 
     # The website could not be read at all: use Google News for new articles.
-    used_backup = False
+    backup_ok = False   # True when Google News answered with a real list
     if not collected and fetch_error:
         print("Website blocked this run; trying the Google News backup")
         try:
             known_titles = site_titles | {normalize(i["title"]) for i in history.values()}
-            for item in fetch_google_news(session):
+            google_items = fetch_google_news(session)
+            for item in google_items:
                 if item["link"] not in history and normalize(item["title"]) not in known_titles:
                     collected[item["link"]] = item
-                    used_backup = True
-            print(f"Backup found {len(collected)} new articles")
+            backup_ok = len(google_items) > 0
+            print(f"Google News returned {len(google_items)} articles; {len(collected)} are new")
         except (requests.RequestException, ET.ParseError) as error:
             print(f"Google News backup failed too: {error}")
 
@@ -265,11 +266,11 @@ def main():
     )
     print(f"Wrote {OUTPUT_FILE}: {len(items)} articles ({new_count} new)")
 
-    if fetch_error and used_backup:
-        # Still working through the backup: warn, but don't fail the run.
-        print("::warning::metagame.info blocked direct access; new articles came from Google News.")
+    if fetch_error and backup_ok:
+        # The website is blocked but the backup works: not a failure.
+        print("::notice::metagame.info blocked direct access; Google News was used instead.")
     elif fetch_error:
-        sys.exit(1)  # nothing new could be fetched anywhere: flag it
+        sys.exit(1)  # neither the website nor the backup worked: flag it
 
 
 if __name__ == "__main__":
