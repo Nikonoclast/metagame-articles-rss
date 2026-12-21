@@ -40,6 +40,12 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # Optional helper that lets the scraper look like a normal Chrome browser
+      # when a website blocks it. If it can't install, everything else still runs.
+      - name: Install browser-style fetching (optional)
+        continue-on-error: true
+        run: pip install curl_cffi
+
       # Each feed runs on its own: one failing never blocks the others.
       - name: Generate Metagame feed
         id: metagame
