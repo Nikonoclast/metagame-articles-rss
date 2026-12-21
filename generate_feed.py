@@ -8,7 +8,9 @@ website is unreachable this run (it just reuses what it remembered).
 import re
 import sys
 import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin, urlparse
 
 import requests
@@ -27,6 +29,11 @@ MAX_ITEMS = 100
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+)
+
+GOOGLE_NEWS = (
+    "https://news.google.com/rss/search?"
+    "q=site:metagame.info/en-us/mtg/articles+when:30d&hl=en-US&gl=US&ceid=US:en"
 )
 
 DATE = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2},\s+\d{4}"
@@ -98,6 +105,7 @@ def parse_card(anchor):
         "title": find_title(anchor, text, date_match, slug),
         "link": f"{BASE}/en-us/mtg/articles/{slug}",
         "published": feedlib.to_iso(published),
+        "source": "site",
         "author": author,
         "category": category,
         "description": description,
@@ -116,9 +124,77 @@ def extract_cards(soup):
     return cards
 
 
+def normalize(title):
+    """Lower-case letters and digits only, for comparing titles."""
+    return re.sub(r"[^a-z0-9]+", "", title.lower())
+
+
+def fetch_as_browser(url):
+    """Retry a blocked page using a real-Chrome-style connection (if available)."""
+    try:
+        from curl_cffi import requests as browser_requests
+    except ImportError:
+        raise requests.RequestException("browser-style fetching is not installed")
+    try:
+        response = browser_requests.get(url, impersonate="chrome", timeout=30)
+    except Exception as error:  # the library raises its own error types
+        raise requests.RequestException(str(error))
+    if response.status_code != 200:
+        raise requests.RequestException(f"HTTP {response.status_code} for {url}")
+    return response.text
+
+
+def get_page(session, url):
+    try:
+        return feedlib.fetch_text(session, url)
+    except requests.RequestException as first_error:
+        print(f"Normal request failed ({first_error}); retrying like a browser")
+        try:
+            return fetch_as_browser(url)
+        except requests.RequestException as second_error:
+            print(f"Browser-style request failed too: {second_error}")
+            raise first_error
+
+
+def fetch_google_news(session):
+    """Backup source: Google News' feed of metagame.info articles."""
+    root = ET.fromstring(feedlib.fetch_text(session, GOOGLE_NEWS).encode("utf-8"))
+    items = []
+    for node in root.iter("item"):
+        title = (node.findtext("title") or "").strip()
+        link = (node.findtext("link") or "").strip()
+        source = (node.findtext("source") or "").strip()
+        if source and title.endswith(f" - {source}"):
+            title = title[: -len(source) - 3]
+        try:
+            moment = parsedate_to_datetime(node.findtext("pubDate") or "")
+        except (TypeError, ValueError):
+            continue
+        if not title or not link or feedlib.is_future(moment):
+            continue
+        items.append({
+            "title": feedlib.clean(title),
+            "link": link,
+            "published": feedlib.to_iso(moment),
+            "source": "google",
+            "author": "",
+            "category": "",
+            "description": "",
+        })
+    return items
+
+
 def main():
     history = feedlib.load_history(HISTORY_FILE)
     session = feedlib.make_session(USER_AGENT)
+    session.headers.update({
+        "Referer": "https://www.google.com/",
+        "Upgrade-Insecure-Requests": "1",
+        "Sec-Fetch-Dest": "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "cross-site",
+        "Sec-Fetch-User": "?1",
+    })
     collected = {}
     fetch_error = None
 
@@ -126,7 +202,7 @@ def main():
     for page in range(1, page_limit + 1):
         url = ARCHIVE if page == 1 else f"{ARCHIVE}?page={page}"
         try:
-            page_html = feedlib.fetch_text(session, url)
+            page_html = get_page(session, url)
         except requests.RequestException as error:
             fetch_error = error
             print(f"Could not load {url}: {error}")
@@ -145,6 +221,29 @@ def main():
         if history and not unknown:
             break
         time.sleep(1)
+
+    # Titles we already hold from the real website.
+    site_titles = {normalize(c["title"]) for c in collected.values()}
+    site_titles |= {normalize(i["title"]) for i in history.values() if i.get("source") != "google"}
+
+    # Drop backup (Google) entries once the real article is known.
+    for link in [l for l, i in history.items()
+                 if i.get("source") == "google" and normalize(i["title"]) in site_titles]:
+        del history[link]
+
+    # The website could not be read at all: use Google News for new articles.
+    used_backup = False
+    if not collected and fetch_error:
+        print("Website blocked this run; trying the Google News backup")
+        try:
+            known_titles = site_titles | {normalize(i["title"]) for i in history.values()}
+            for item in fetch_google_news(session):
+                if item["link"] not in history and normalize(item["title"]) not in known_titles:
+                    collected[item["link"]] = item
+                    used_backup = True
+            print(f"Backup found {len(collected)} new articles")
+        except (requests.RequestException, ET.ParseError) as error:
+            print(f"Google News backup failed too: {error}")
 
     if not collected and not history:
         print("ERROR: no articles found and nothing saved from earlier runs.")
@@ -166,9 +265,11 @@ def main():
     )
     print(f"Wrote {OUTPUT_FILE}: {len(items)} articles ({new_count} new)")
 
-    if fetch_error and not collected:
-        # Feed was still written from saved data, but flag the problem.
-        sys.exit(1)
+    if fetch_error and used_backup:
+        # Still working through the backup: warn, but don't fail the run.
+        print("::warning::metagame.info blocked direct access; new articles came from Google News.")
+    elif fetch_error:
+        sys.exit(1)  # nothing new could be fetched anywhere: flag it
 
 
 if __name__ == "__main__":
