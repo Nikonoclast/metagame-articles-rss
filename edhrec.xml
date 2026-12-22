@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Sarek, Federation Ambassador | $100 Budget Deck Tech</title>
+      <link>https://edhrec.com/articles/sarek-federation-ambassador-100-budget-deck-tech</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/sarek-federation-ambassador-100-budget-deck-tech</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Benjamin Levin</dc:creator>
+    </item>
+    <item>
+      <title>More Cards for Commander You May Have Missed in 2026</title>
+      <link>https://edhrec.com/articles/more-cards-for-commander-you-may-have-missed-in-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/more-cards-for-commander-you-may-have-missed-in-2026</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Bennie Smith</dc:creator>
+    </item>
+    <item>
+      <title>The Five Best cEDH Cards of 2026</title>
+      <link>https://edhrec.com/articles/the-five-best-cedh-cards-of-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-five-best-cedh-cards-of-2026</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Harvey McGuinness</dc:creator>
+    </item>
+    <item>
+      <title>The Best Bulk of 2026 for Commander</title>
+      <link>https://edhrec.com/articles/the-best-bulk-of-2026-for-commander</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-best-bulk-of-2026-for-commander</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Tyler Bucks</dc:creator>
+      <category>Lists December 22, 2026</category>
+      <description>Tyler rounds up 51 of the best commons and uncommons of 2026 for his year-end Bulk Up, from Test of Conviction to Lessons from Life.</description>
+    </item>
     <item>
       <title>Our Favorite Commanders, Cards, and Sets of 2026</title>
       <link>https://edhrec.com/articles/our-favorite-commanders-cards-and-sets-of-2026</link>
       <guid isPermaLink="true">https://edhrec.com/articles/our-favorite-commanders-cards-and-sets-of-2026</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Nick Wolf</dc:creator>
+      <category>Opinion December 21, 2026</category>
+      <description>EDHREC writers and Space Cow Media staff pick their favorite commander, card, precon, and set of 2026, and explain why in their own words.</description>
     </item>
     <item>
       <title>Will Magic&#x27;s Star Wars Set Outsell Final Fantasy?</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/will-magics-star-wars-set-outsell-final-fantasy</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Cas Hinds</dc:creator>
+      <category>Opinion December 21, 2026</category>
+      <description>Cas weighs whether the newly announced Star Wars Magic set can top Final Fantasy&#x27;s records, using sales data from both franchises.</description>
     </item>
     <item>
       <title>Five Ways To Use Some Disassembly Required</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/five-ways-to-use-some-disassembly-required</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Alejandro Fuentes</dc:creator>
+      <category>Lists December 21, 2026</category>
+      <description>Alejandro takes the Some Disassembly Required holiday promo five ways, from keyword-stealing jank to the Commander deck it fits best.</description>
     </item>
     <item>
       <title>The Top 20 Most-Played Cards from 2026: Part 1</title>
@@ -858,42 +894,6 @@
       <dc:creator>Jeremy Rowe</dc:creator>
       <category>Deck Techs November 20, 2026</category>
       <description>Jeremy builds a Captain Benjamin Sisko deck for Commander that swarms the board with Officers and rewards every dilemma along the way.</description>
-    </item>
-    <item>
-      <title>The Transdimensional Warp Mechanics of Star Trek!</title>
-      <link>https://edhrec.com/articles/the-transdimensional-warp-mechanics-of-star-trek</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-transdimensional-warp-mechanics-of-star-trek</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Kurohitsuki</dc:creator>
-      <category>News &amp; Reviews November 19, 2026</category>
-      <description>Kurohitsuki breaks down the mechanics of the Star Trek set, from beam me up and Federation to assimilate and the returning Spacecraft.</description>
-    </item>
-    <item>
-      <title>Jurati, Cordial Queen | Artifact Tokens Aggro</title>
-      <link>https://edhrec.com/articles/jurati-cordial-queen-artifact-tokens-aggro</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/jurati-cordial-queen-artifact-tokens-aggro</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Kara Blinebry</dc:creator>
-      <category>Deck Techs November 19, 2026</category>
-      <description>It&#x27;s the Borg... but nice? Eh, not really: we&#x27;re still looking to flood the board with artifact creatures.</description>
-    </item>
-    <item>
-      <title>Jace, Multiverse Architect | A $50 Upgrade for Multiverse Reforged</title>
-      <link>https://edhrec.com/articles/jace-multiverse-architect-a-50-upgrade-for-multiverse-reforged</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/jace-multiverse-architect-a-50-upgrade-for-multiverse-reforged</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Ciel Collins</dc:creator>
-      <category>Deck Techs November 19, 2026</category>
-      <description>Looking to gift someone the Reality Fracture precon this holiday season? Package these upgrades Ciel recommends to go along with it!</description>
-    </item>
-    <item>
-      <title>Mirrodin, Kamigawa, and Eighth Edition | The Block Era</title>
-      <link>https://edhrec.com/articles/mirrodin-kamigawa-and-eighth-edition-the-block-era</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/mirrodin-kamigawa-and-eighth-edition-the-block-era</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Ezra Sassaman</dc:creator>
-      <category>Lists November 19, 2026</category>
-      <description>Ezra looks back at the Mirrodin and Kamigawa Standard era and the cards from those blocks that are still Commander staples today.</description>
     </item>
   </channel>
 </rss>
