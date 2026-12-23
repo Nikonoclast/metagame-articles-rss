@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A Statistical Look at a Year in Commander: 2026, part 1</title>
+      <link>https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Arnaud Gompertz</dc:creator>
+    </item>
+    <item>
+      <title>Elim Garak, Simple Tailor | Mono-Black Group Slug Deck</title>
+      <link>https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Landon Crispens</dc:creator>
+    </item>
+    <item>
+      <title>Ranking the Best Combo Cards from 2026 | Wombo Combo</title>
+      <link>https://edhrec.com/articles/ranking-the-best-combo-cards-from-2026-wombo-combo</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/ranking-the-best-combo-cards-from-2026-wombo-combo</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ethan Coover</dc:creator>
+    </item>
+    <item>
+      <title>Am I the Bolas? - A Long One</title>
+      <link>https://edhrec.com/articles/am-i-the-bolas-a-long-one</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-a-long-one</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Mike Carrozza</dc:creator>
+      <category>Opinion December 23, 2026</category>
+      <description>One player has issue with two other players at the table even before the game starts. What&#x27;s the best way to handle the situation?</description>
+    </item>
     <item>
       <title>Sarek, Federation Ambassador | $100 Budget Deck Tech</title>
       <link>https://edhrec.com/articles/sarek-federation-ambassador-100-budget-deck-tech</link>
       <guid isPermaLink="true">https://edhrec.com/articles/sarek-federation-ambassador-100-budget-deck-tech</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Benjamin Levin</dc:creator>
+      <category>Deck Techs December 22, 2026</category>
+      <description>Ben builds a $100 Bant deck for Sarek, Federation Ambassador where no two creatures share a type, turning a creature zoo into card draw.</description>
     </item>
     <item>
       <title>More Cards for Commander You May Have Missed in 2026</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/more-cards-for-commander-you-may-have-missed-in-2026</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Bennie Smith</dc:creator>
+      <category>Lists December 22, 2026</category>
+      <description>Wizards of the Coast unleashed a ton of brand new Magic cards, so Bennie is here to sift through them all and point out the gems you missed!</description>
     </item>
     <item>
       <title>The Five Best cEDH Cards of 2026</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-five-best-cedh-cards-of-2026</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Harvey McGuinness</dc:creator>
+      <category>cEDH December 22, 2026</category>
+      <description>Harvey counts down the five best new cEDH cards of 2026, from an immediate format menace to a number of card and resource advantage all-stars.</description>
     </item>
     <item>
       <title>The Best Bulk of 2026 for Commander</title>
@@ -858,42 +894,6 @@
       <guid isPermaLink="true">https://edhrec.com/articles/edhrecs-2026-black-friday-gift-guide-for-magic-players</guid>
       <pubDate>Fri, 20 Nov 2026 17:30:00 GMT</pubDate>
       <dc:creator>Morgan Sanchez</dc:creator>
-    </item>
-    <item>
-      <title>Fire and Ice: Which Cards Are Hot and Cold for the &quot;Landfall&quot; Scryfall Tag?</title>
-      <link>https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-the-landfall-scryfall-tag</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-the-landfall-scryfall-tag</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Julia Maddalena</dc:creator>
-      <category>Data November 20, 2026</category>
-      <description>Julia tracks which landfall cards are heating up and cooling off in Commander, based on deckbuilding data trends among players.</description>
-    </item>
-    <item>
-      <title>Wade Into Battle | Precon Remastered</title>
-      <link>https://edhrec.com/articles/wade-into-battle-precon-remastered</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/wade-into-battle-precon-remastered</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Owain Roberts</dc:creator>
-      <category>Deck Techs November 20, 2026</category>
-      <description>Owain remasters the Wade into Battle precon from Commander 2015, trading Kalemne’s Giants for an Equipment build centered on Sunforger.</description>
-    </item>
-    <item>
-      <title>Top 10 Spacecraft for Captain Jean-Luc Picard</title>
-      <link>https://edhrec.com/articles/top-10-spacecraft-for-captain-jean-luc-picard</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/top-10-spacecraft-for-captain-jean-luc-picard</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>DougY</dc:creator>
-      <category>Lists November 20, 2026</category>
-      <description>Engage! Captain Jean-Luc Picard is here, and he wants to see Spacecraft. Which ones are the best to include in your deck?</description>
-    </item>
-    <item>
-      <title>Building Officer Typal with Captain Benjamin Sisko</title>
-      <link>https://edhrec.com/articles/building-officer-typal-with-captain-benjamin-sisko</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/building-officer-typal-with-captain-benjamin-sisko</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Jeremy Rowe</dc:creator>
-      <category>Deck Techs November 20, 2026</category>
-      <description>Jeremy builds a Captain Benjamin Sisko deck for Commander that swarms the board with Officers and rewards every dilemma along the way.</description>
     </item>
   </channel>
 </rss>

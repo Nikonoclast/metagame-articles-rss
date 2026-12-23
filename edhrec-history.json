@@ -1,27 +1,59 @@
 [
  {
+  "title": "A Statistical Look at a Year in Commander: 2026, part 1",
+  "link": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1",
+  "published": "2026-12-23T12:00:00Z",
+  "author": "Arnaud Gompertz",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Elim Garak, Simple Tailor | Mono-Black Group Slug Deck",
+  "link": "https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck",
+  "published": "2026-12-23T12:00:00Z",
+  "author": "Landon Crispens",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Ranking the Best Combo Cards from 2026 | Wombo Combo",
+  "link": "https://edhrec.com/articles/ranking-the-best-combo-cards-from-2026-wombo-combo",
+  "published": "2026-12-23T12:00:00Z",
+  "author": "Ethan Coover",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Am I the Bolas? - A Long One",
+  "link": "https://edhrec.com/articles/am-i-the-bolas-a-long-one",
+  "published": "2026-12-23T00:00:00Z",
+  "author": "Mike Carrozza",
+  "category": "Opinion December 23, 2026",
+  "description": "One player has issue with two other players at the table even before the game starts. What's the best way to handle the situation?"
+ },
+ {
   "title": "Sarek, Federation Ambassador | $100 Budget Deck Tech",
   "link": "https://edhrec.com/articles/sarek-federation-ambassador-100-budget-deck-tech",
   "published": "2026-12-22T12:00:00Z",
   "author": "Benjamin Levin",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 22, 2026",
+  "description": "Ben builds a $100 Bant deck for Sarek, Federation Ambassador where no two creatures share a type, turning a creature zoo into card draw."
  },
  {
   "title": "More Cards for Commander You May Have Missed in 2026",
   "link": "https://edhrec.com/articles/more-cards-for-commander-you-may-have-missed-in-2026",
   "published": "2026-12-22T12:00:00Z",
   "author": "Bennie Smith",
-  "category": "",
-  "description": ""
+  "category": "Lists December 22, 2026",
+  "description": "Wizards of the Coast unleashed a ton of brand new Magic cards, so Bennie is here to sift through them all and point out the gems you missed!"
  },
  {
   "title": "The Five Best cEDH Cards of 2026",
   "link": "https://edhrec.com/articles/the-five-best-cedh-cards-of-2026",
   "published": "2026-12-22T12:00:00Z",
   "author": "Harvey McGuinness",
-  "category": "",
-  "description": ""
+  "category": "cEDH December 22, 2026",
+  "description": "Harvey counts down the five best new cEDH cards of 2026, from an immediate format menace to a number of card and resource advantage all-stars."
  },
  {
   "title": "The Best Bulk of 2026 for Commander",
@@ -766,37 +798,5 @@
   "author": "Morgan Sanchez",
   "category": "",
   "description": ""
- },
- {
-  "title": "Fire and Ice: Which Cards Are Hot and Cold for the \"Landfall\" Scryfall Tag?",
-  "link": "https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-the-landfall-scryfall-tag",
-  "published": "2026-11-20T12:00:00Z",
-  "author": "Julia Maddalena",
-  "category": "Data November 20, 2026",
-  "description": "Julia tracks which landfall cards are heating up and cooling off in Commander, based on deckbuilding data trends among players."
- },
- {
-  "title": "Wade Into Battle | Precon Remastered",
-  "link": "https://edhrec.com/articles/wade-into-battle-precon-remastered",
-  "published": "2026-11-20T12:00:00Z",
-  "author": "Owain Roberts",
-  "category": "Deck Techs November 20, 2026",
-  "description": "Owain remasters the Wade into Battle precon from Commander 2015, trading Kalemne’s Giants for an Equipment build centered on Sunforger."
- },
- {
-  "title": "Top 10 Spacecraft for Captain Jean-Luc Picard",
-  "link": "https://edhrec.com/articles/top-10-spacecraft-for-captain-jean-luc-picard",
-  "published": "2026-11-20T12:00:00Z",
-  "author": "DougY",
-  "category": "Lists November 20, 2026",
-  "description": "Engage! Captain Jean-Luc Picard is here, and he wants to see Spacecraft. Which ones are the best to include in your deck?"
- },
- {
-  "title": "Building Officer Typal with Captain Benjamin Sisko",
-  "link": "https://edhrec.com/articles/building-officer-typal-with-captain-benjamin-sisko",
-  "published": "2026-11-20T00:00:00Z",
-  "author": "Jeremy Rowe",
-  "category": "Deck Techs November 20, 2026",
-  "description": "Jeremy builds a Captain Benjamin Sisko deck for Commander that swarms the board with Officers and rewards every dilemma along the way."
  }
 ]
