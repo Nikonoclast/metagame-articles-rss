@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>10 New Year&#x27;s Resolutions for Commander Players</title>
+      <link>https://edhrec.com/articles/10-new-years-resolutions-for-commander-players</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/10-new-years-resolutions-for-commander-players</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Levi Perry</dc:creator>
+    </item>
+    <item>
+      <title>A Statistical Look at a Year in Commander: 2026, part 2</title>
+      <link>https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Arnaud Gompertz</dc:creator>
+    </item>
+    <item>
+      <title>2026 Brewing Hits and Misses</title>
+      <link>https://edhrec.com/articles/2026-brewing-hits-and-misses</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/2026-brewing-hits-and-misses</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Dana Roach</dc:creator>
+    </item>
+    <item>
+      <title>Building Izzet Mission in Commander</title>
+      <link>https://edhrec.com/articles/building-izzet-mission-in-commander</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/building-izzet-mission-in-commander</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Kara Blinebry</dc:creator>
+      <category>Deck Techs December 24, 2026</category>
+      <description>Izzet control is the name of the game today as Kara ports Izzet Mission into Commander. How does it end up? Read to find out!</description>
+    </item>
     <item>
       <title>A Statistical Look at a Year in Commander: 2026, part 1</title>
       <link>https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1</link>
       <guid isPermaLink="true">https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Arnaud Gompertz</dc:creator>
+      <category>Data December 23, 2026</category>
+      <description>Fancy some data analysis? Arnaud and Julia crunch EDHREC&#x27;s 2026 data to dig into the commanders and sets that soared in 2026.</description>
     </item>
     <item>
       <title>Elim Garak, Simple Tailor | Mono-Black Group Slug Deck</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Landon Crispens</dc:creator>
+      <category>Deck Techs December 23, 2026</category>
+      <description>Landon builds a mono-black Group Slug deck around Elim Garak, Simple Tailor, turning every modal spell into a two-life drain.</description>
     </item>
     <item>
       <title>Ranking the Best Combo Cards from 2026 | Wombo Combo</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/ranking-the-best-combo-cards-from-2026-wombo-combo</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Ethan Coover</dc:creator>
+      <category>Data December 23, 2026</category>
+      <description>Ethan closes out 2026 for Wombo Combo by ranking the year&#x27;s new cards with the most Commander Spellbook combos, from Lorwyn to Star Trek.</description>
     </item>
     <item>
       <title>Am I the Bolas? - A Long One</title>
@@ -860,40 +896,6 @@
       <dc:creator>Nick Wolf</dc:creator>
       <category>News &amp; Reviews November 23, 2026</category>
       <description>Nick Wolf chats with artists Joey and Daniel of Heron Hill Designs about Magic, beadwork, and the EDHREC charity shirt he helped design.</description>
-    </item>
-    <item>
-      <title>The Top 10 Most-Played Zendikar Rising Cards</title>
-      <link>https://edhrec.com/articles/the-top-10-most-played-zendikar-rising-cards</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-most-played-zendikar-rising-cards</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Nick Price</dc:creator>
-      <category>Data November 23, 2026</category>
-      <description>Nickcounts down the ten most-played Zendikar Rising cards in Commander, from Pathways and MDFCs to the removal spell at the top.</description>
-    </item>
-    <item>
-      <title>Vash, Freelance Archaeologist</title>
-      <link>https://edhrec.com/articles/vash-freelance-archaeologist</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/vash-freelance-archaeologist</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Ciel Collins</dc:creator>
-      <category>Deck Techs November 23, 2026</category>
-      <description>This week, Ciel builds a budget Vash, Freelance Archaeologist deck for Bracket 3 that mills, recurs, and draws off its own graveyard.</description>
-    </item>
-    <item>
-      <title>Four Unspoken Rules of Commander</title>
-      <link>https://edhrec.com/articles/four-unspoken-rules-of-commander</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/four-unspoken-rules-of-commander</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Cas Hinds</dc:creator>
-      <category>Opinion November 23, 2026</category>
-      <description>Cas shares results of an informal poll on the unspoken rules of Commander and breaks down the social contracts every game expects you to know.</description>
-    </item>
-    <item>
-      <title>Accessories</title>
-      <link>https://edhrec.com/articles/edhrecs-2026-black-friday-gift-guide-for-magic-players</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/edhrecs-2026-black-friday-gift-guide-for-magic-players</guid>
-      <pubDate>Fri, 20 Nov 2026 17:30:00 GMT</pubDate>
-      <dc:creator>Morgan Sanchez</dc:creator>
     </item>
   </channel>
 </rss>

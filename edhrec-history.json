@@ -1,27 +1,59 @@
 [
  {
+  "title": "10 New Year's Resolutions for Commander Players",
+  "link": "https://edhrec.com/articles/10-new-years-resolutions-for-commander-players",
+  "published": "2026-12-24T12:00:00Z",
+  "author": "Levi Perry",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "A Statistical Look at a Year in Commander: 2026, part 2",
+  "link": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2",
+  "published": "2026-12-24T12:00:00Z",
+  "author": "Arnaud Gompertz",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "2026 Brewing Hits and Misses",
+  "link": "https://edhrec.com/articles/2026-brewing-hits-and-misses",
+  "published": "2026-12-24T12:00:00Z",
+  "author": "Dana Roach",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Building Izzet Mission in Commander",
+  "link": "https://edhrec.com/articles/building-izzet-mission-in-commander",
+  "published": "2026-12-24T00:00:00Z",
+  "author": "Kara Blinebry",
+  "category": "Deck Techs December 24, 2026",
+  "description": "Izzet control is the name of the game today as Kara ports Izzet Mission into Commander. How does it end up? Read to find out!"
+ },
+ {
   "title": "A Statistical Look at a Year in Commander: 2026, part 1",
   "link": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1",
   "published": "2026-12-23T12:00:00Z",
   "author": "Arnaud Gompertz",
-  "category": "",
-  "description": ""
+  "category": "Data December 23, 2026",
+  "description": "Fancy some data analysis? Arnaud and Julia crunch EDHREC's 2026 data to dig into the commanders and sets that soared in 2026."
  },
  {
   "title": "Elim Garak, Simple Tailor | Mono-Black Group Slug Deck",
   "link": "https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck",
   "published": "2026-12-23T12:00:00Z",
   "author": "Landon Crispens",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 23, 2026",
+  "description": "Landon builds a mono-black Group Slug deck around Elim Garak, Simple Tailor, turning every modal spell into a two-life drain."
  },
  {
   "title": "Ranking the Best Combo Cards from 2026 | Wombo Combo",
   "link": "https://edhrec.com/articles/ranking-the-best-combo-cards-from-2026-wombo-combo",
   "published": "2026-12-23T12:00:00Z",
   "author": "Ethan Coover",
-  "category": "",
-  "description": ""
+  "category": "Data December 23, 2026",
+  "description": "Ethan closes out 2026 for Wombo Combo by ranking the year's new cards with the most Commander Spellbook combos, from Lorwyn to Star Trek."
  },
  {
   "title": "Am I the Bolas? - A Long One",
@@ -766,37 +798,5 @@
   "author": "Nick Wolf",
   "category": "News & Reviews November 23, 2026",
   "description": "Nick Wolf chats with artists Joey and Daniel of Heron Hill Designs about Magic, beadwork, and the EDHREC charity shirt he helped design."
- },
- {
-  "title": "The Top 10 Most-Played Zendikar Rising Cards",
-  "link": "https://edhrec.com/articles/the-top-10-most-played-zendikar-rising-cards",
-  "published": "2026-11-23T12:00:00Z",
-  "author": "Nick Price",
-  "category": "Data November 23, 2026",
-  "description": "Nickcounts down the ten most-played Zendikar Rising cards in Commander, from Pathways and MDFCs to the removal spell at the top."
- },
- {
-  "title": "Vash, Freelance Archaeologist",
-  "link": "https://edhrec.com/articles/vash-freelance-archaeologist",
-  "published": "2026-11-23T12:00:00Z",
-  "author": "Ciel Collins",
-  "category": "Deck Techs November 23, 2026",
-  "description": "This week, Ciel builds a budget Vash, Freelance Archaeologist deck for Bracket 3 that mills, recurs, and draws off its own graveyard."
- },
- {
-  "title": "Four Unspoken Rules of Commander",
-  "link": "https://edhrec.com/articles/four-unspoken-rules-of-commander",
-  "published": "2026-11-23T12:00:00Z",
-  "author": "Cas Hinds",
-  "category": "Opinion November 23, 2026",
-  "description": "Cas shares results of an informal poll on the unspoken rules of Commander and breaks down the social contracts every game expects you to know."
- },
- {
-  "title": "Accessories",
-  "link": "https://edhrec.com/articles/edhrecs-2026-black-friday-gift-guide-for-magic-players",
-  "published": "2026-11-20T17:30:00Z",
-  "author": "Morgan Sanchez",
-  "category": "",
-  "description": ""
  }
 ]
