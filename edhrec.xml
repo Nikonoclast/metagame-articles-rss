@@ -6,13 +6,36 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>What Were the Hottest Cards in 2026? | Fire and Ice</title>
+      <link>https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Julia Maddalena</dc:creator>
+    </item>
+    <item>
+      <title>Building Alien Typal with Karolina Dean, Runaway</title>
+      <link>https://edhrec.com/articles/building-alien-typal-with-karolina-dean-runaway</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/building-alien-typal-with-karolina-dean-runaway</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Jeremy Rowe</dc:creator>
+    </item>
+    <item>
+      <title>Open Hostility | Precon Remastered</title>
+      <link>https://edhrec.com/articles/open-hostility-precon-remastered</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/open-hostility-precon-remastered</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Owain Roberts</dc:creator>
+    </item>
     <item>
       <title>10 New Year&#x27;s Resolutions for Commander Players</title>
       <link>https://edhrec.com/articles/10-new-years-resolutions-for-commander-players</link>
       <guid isPermaLink="true">https://edhrec.com/articles/10-new-years-resolutions-for-commander-players</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Levi Perry</dc:creator>
+      <category>Opinion December 24, 2026</category>
+      <description>Levi offers ten New Year&#x27;s resolutions for Commander players in 2027, from setting a Magic budget to building a deck for every Bracket.</description>
     </item>
     <item>
       <title>A Statistical Look at a Year in Commander: 2026, part 2</title>
@@ -20,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Arnaud Gompertz</dc:creator>
+      <category>Data December 24, 2026</category>
+      <description>In part 2 of a 2026 data review, Arnaud and Julia track which cards in the 99 surged this year and the new commanders that drove each spike.</description>
     </item>
     <item>
       <title>2026 Brewing Hits and Misses</title>
@@ -27,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/2026-brewing-hits-and-misses</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Dana Roach</dc:creator>
+      <category>Lists December 24, 2026</category>
+      <description>Dana looks back on a dozen Commander decks brewed in 2026: the six worth keeping, the six that missed the cut, and his reasonings why.</description>
     </item>
     <item>
       <title>Building Izzet Mission in Commander</title>
@@ -869,33 +896,6 @@
       <dc:creator>Bennie Smith</dc:creator>
       <category>Articles November 24, 2026</category>
       <description>If you&#x27;re a fan of Dune and a fan of landfall strategies, Chani, Blade of Sietch Tabr from the upcoming Secret Lair drop is spicy!</description>
-    </item>
-    <item>
-      <title>Eirdu, Carrier of Dawn | Budget Aristocrat Deck Tech | The Lost Decks</title>
-      <link>https://edhrec.com/articles/eirdu-carrier-of-dawn-budget-aristocrat-deck-tech-the-lost-decks</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/eirdu-carrier-of-dawn-budget-aristocrat-deck-tech-the-lost-decks</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Tyler Bucks</dc:creator>
-      <category>Deck Techs November 24, 2026</category>
-      <description>Budget guru Tyler opens his Lost Decks series with a $45 Eirdu, Carrier of Dawn Aristocrats deck built around persist and a cheap combo.</description>
-    </item>
-    <item>
-      <title>The New Kinnan on the Block: Breaking Down cEDH &#x27;Little Flips&#x27;</title>
-      <link>https://edhrec.com/articles/the-new-kinnan-on-the-block-breaking-down-cedh-little-flips</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/the-new-kinnan-on-the-block-breaking-down-cedh-little-flips</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Harvey McGuinness</dc:creator>
-      <category>cEDH November 24, 2026</category>
-      <description>Harvey McGuinness breaks down Little Flips, the Kinnan, Bonder Prodigy cEDH build that trades big monsters for a cavalcade of mana producers.</description>
-    </item>
-    <item>
-      <title>Meet Heron Hill Designs, the Indigenous Artists Behind EDHREC&#x27;s Charity Shirt</title>
-      <link>https://edhrec.com/articles/meet-heron-hill-designs-the-indigenous-artists-behind-edhrecs-charity-shirt</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/meet-heron-hill-designs-the-indigenous-artists-behind-edhrecs-charity-shirt</guid>
-      <pubDate>Mon, 23 Nov 2026 17:30:00 GMT</pubDate>
-      <dc:creator>Nick Wolf</dc:creator>
-      <category>News &amp; Reviews November 23, 2026</category>
-      <description>Nick Wolf chats with artists Joey and Daniel of Heron Hill Designs about Magic, beadwork, and the EDHREC charity shirt he helped design.</description>
     </item>
   </channel>
 </rss>
