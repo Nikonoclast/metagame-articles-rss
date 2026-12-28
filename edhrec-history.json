@@ -1,27 +1,51 @@
 [
  {
+  "title": "Ranking Every Card That Cheats Death",
+  "link": "https://edhrec.com/articles/ranking-every-card-that-cheats-death",
+  "published": "2026-12-28T12:00:00Z",
+  "author": "Alejandro Fuentes",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "Griselbrand Is Back: Reacting to the Commander Update",
+  "link": "https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update",
+  "published": "2026-12-28T12:00:00Z",
+  "author": "Cas Hinds",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Top 20 Most-Played Cards from 2026: Part 2",
+  "link": "https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2",
+  "published": "2026-12-28T12:00:00Z",
+  "author": "Nick Price",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "What Were the Hottest Cards in 2026? | Fire and Ice",
   "link": "https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice",
   "published": "2026-12-25T12:00:00Z",
   "author": "Julia Maddalena",
-  "category": "",
-  "description": ""
+  "category": "Data December 25, 2026",
+  "description": "Julia charts the 50 Commander cards whose inclusion rates grew the most in 2026, from shock land reprints to breakout new staples."
  },
  {
   "title": "Building Alien Typal with Karolina Dean, Runaway",
   "link": "https://edhrec.com/articles/building-alien-typal-with-karolina-dean-runaway",
   "published": "2026-12-25T12:00:00Z",
   "author": "Jeremy Rowe",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 25, 2026",
+  "description": "Jeremy builds Alien typal around Karolina Dean, Runaway, a five-color red commander who casts her spells from everywhere but the hand."
  },
  {
   "title": "Open Hostility | Precon Remastered",
   "link": "https://edhrec.com/articles/open-hostility-precon-remastered",
   "published": "2026-12-25T12:00:00Z",
   "author": "Owain Roberts",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 25, 2026",
+  "description": "Owain remasters Commander 2016's Open Hostility, rebuilding Saskia the Unyielding into a four-color deck that hits two players at once."
  },
  {
   "title": "10 New Year's Resolutions for Commander Players",
@@ -774,29 +798,5 @@
   "author": "Landon Crispens",
   "category": "Deck Techs November 25, 2026",
   "description": "Landon builds Dr. Joseph M'Benga from Star Trek into a speedy mono-green +1/+1 counters deck with doubled counters and a hexproof squad."
- },
- {
-  "title": "Am I the Bolas? - Vocabulary Lesson",
-  "link": "https://edhrec.com/articles/am-i-the-bolas-vocabulary-lesson",
-  "published": "2026-11-25T00:00:00Z",
-  "author": "Mike Carrozza",
-  "category": "Opinion November 25, 2026",
-  "description": "What happens when you know a LOT more about the rules than the folks you're playing with? Mike weighs in on the question."
- },
- {
-  "title": "Five Ways To Use Borg Cube",
-  "link": "https://edhrec.com/articles/five-ways-to-use-borg-cube",
-  "published": "2026-11-24T12:00:00Z",
-  "author": "Alejandro Fuentes",
-  "category": "Lists November 24, 2026",
-  "description": "| Art by Alexander Forssberg I don't know why, but the title of this card is cracking me up. It's so literal! Yeah, it's a cube for Borgs, but they couldn't have thought of anything more elaborate? Like, imagine if we just called that big concert venue in Las Vegas \"The Sphere.\" Oh wait. Goofy […]"
- },
- {
-  "title": "Commander Deck Tech: Chani, Blade of Sietch Tabr",
-  "link": "https://edhrec.com/articles/commander-deck-tech-chani-blade-of-sietch-tabr",
-  "published": "2026-11-24T12:00:00Z",
-  "author": "Bennie Smith",
-  "category": "Articles November 24, 2026",
-  "description": "If you're a fan of Dune and a fan of landfall strategies, Chani, Blade of Sietch Tabr from the upcoming Secret Lair drop is spicy!"
  }
 ]

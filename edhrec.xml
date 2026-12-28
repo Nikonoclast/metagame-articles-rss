@@ -6,13 +6,36 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ranking Every Card That Cheats Death</title>
+      <link>https://edhrec.com/articles/ranking-every-card-that-cheats-death</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/ranking-every-card-that-cheats-death</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Alejandro Fuentes</dc:creator>
+    </item>
+    <item>
+      <title>Griselbrand Is Back: Reacting to the Commander Update</title>
+      <link>https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Cas Hinds</dc:creator>
+    </item>
+    <item>
+      <title>The Top 20 Most-Played Cards from 2026: Part 2</title>
+      <link>https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Nick Price</dc:creator>
+    </item>
     <item>
       <title>What Were the Hottest Cards in 2026? | Fire and Ice</title>
       <link>https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice</link>
       <guid isPermaLink="true">https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Julia Maddalena</dc:creator>
+      <category>Data December 25, 2026</category>
+      <description>Julia charts the 50 Commander cards whose inclusion rates grew the most in 2026, from shock land reprints to breakout new staples.</description>
     </item>
     <item>
       <title>Building Alien Typal with Karolina Dean, Runaway</title>
@@ -20,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/building-alien-typal-with-karolina-dean-runaway</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Jeremy Rowe</dc:creator>
+      <category>Deck Techs December 25, 2026</category>
+      <description>Jeremy builds Alien typal around Karolina Dean, Runaway, a five-color red commander who casts her spells from everywhere but the hand.</description>
     </item>
     <item>
       <title>Open Hostility | Precon Remastered</title>
@@ -27,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/open-hostility-precon-remastered</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Owain Roberts</dc:creator>
+      <category>Deck Techs December 25, 2026</category>
+      <description>Owain remasters Commander 2016&#x27;s Open Hostility, rebuilding Saskia the Unyielding into a four-color deck that hits two players at once.</description>
     </item>
     <item>
       <title>10 New Year&#x27;s Resolutions for Commander Players</title>
@@ -869,33 +896,6 @@
       <dc:creator>Landon Crispens</dc:creator>
       <category>Deck Techs November 25, 2026</category>
       <description>Landon builds Dr. Joseph M&#x27;Benga from Star Trek into a speedy mono-green +1/+1 counters deck with doubled counters and a hexproof squad.</description>
-    </item>
-    <item>
-      <title>Am I the Bolas? - Vocabulary Lesson</title>
-      <link>https://edhrec.com/articles/am-i-the-bolas-vocabulary-lesson</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/am-i-the-bolas-vocabulary-lesson</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Mike Carrozza</dc:creator>
-      <category>Opinion November 25, 2026</category>
-      <description>What happens when you know a LOT more about the rules than the folks you&#x27;re playing with? Mike weighs in on the question.</description>
-    </item>
-    <item>
-      <title>Five Ways To Use Borg Cube</title>
-      <link>https://edhrec.com/articles/five-ways-to-use-borg-cube</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/five-ways-to-use-borg-cube</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Alejandro Fuentes</dc:creator>
-      <category>Lists November 24, 2026</category>
-      <description>| Art by Alexander Forssberg I don&#x27;t know why, but the title of this card is cracking me up. It&#x27;s so literal! Yeah, it&#x27;s a cube for Borgs, but they couldn&#x27;t have thought of anything more elaborate? Like, imagine if we just called that big concert venue in Las Vegas &quot;The Sphere.&quot; Oh wait. Goofy […]</description>
-    </item>
-    <item>
-      <title>Commander Deck Tech: Chani, Blade of Sietch Tabr</title>
-      <link>https://edhrec.com/articles/commander-deck-tech-chani-blade-of-sietch-tabr</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/commander-deck-tech-chani-blade-of-sietch-tabr</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Bennie Smith</dc:creator>
-      <category>Articles November 24, 2026</category>
-      <description>If you&#x27;re a fan of Dune and a fan of landfall strategies, Chani, Blade of Sietch Tabr from the upcoming Secret Lair drop is spicy!</description>
     </item>
   </channel>
 </rss>
