@@ -6,7 +6,14 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks</title>
+      <link>https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Tyler Bucks</dc:creator>
+    </item>
     <item>
       <title>Ranking Every Card That Cheats Death</title>
       <link>https://edhrec.com/articles/ranking-every-card-that-cheats-death</link>
@@ -27,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Nick Price</dc:creator>
+      <category>Lists December 28, 2026</category>
+      <description>Nick finishes this two-parter with the ten most-played Commander cards printed from July to December 2026, led by The Hobbit and Reality Fracture.</description>
     </item>
     <item>
       <title>What Were the Hottest Cards in 2026? | Fire and Ice</title>
@@ -887,15 +896,6 @@
       <dc:creator>Josh Nelson</dc:creator>
       <category>Deck Techs November 25, 2026</category>
       <description>Josh Nelson&#x27;s take on Q, Stacking the Deck leans fully into a mono-red Stax deck, inspired by a decade-old Norin the Wary list.</description>
-    </item>
-    <item>
-      <title>Dr. Joseph M&#x27;Benga | Mono-Green +1/+1 Counters Deck</title>
-      <link>https://edhrec.com/articles/dr-joseph-mbenga-mono-green-1-1-counters-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/dr-joseph-mbenga-mono-green-1-1-counters-deck</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Landon Crispens</dc:creator>
-      <category>Deck Techs November 25, 2026</category>
-      <description>Landon builds Dr. Joseph M&#x27;Benga from Star Trek into a speedy mono-green +1/+1 counters deck with doubled counters and a hexproof squad.</description>
     </item>
   </channel>
 </rss>
