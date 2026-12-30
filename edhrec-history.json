@@ -1,5 +1,21 @@
 [
  {
+  "title": "Fireworks Everywhere with this Trimmed Vaevictis Asmadi, the Dire deck",
+  "link": "https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck",
+  "published": "2026-12-30T12:00:00Z",
+  "author": "Arnaud Gompertz",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "The Over/Under: A Review of Avatar Commanders",
+  "link": "https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders",
+  "published": "2026-12-30T12:00:00Z",
+  "author": "Kyle Massa",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks",
   "link": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks",
   "published": "2026-12-29T12:00:00Z",
@@ -12,16 +28,16 @@
   "link": "https://edhrec.com/articles/ranking-every-card-that-cheats-death",
   "published": "2026-12-28T12:00:00Z",
   "author": "Alejandro Fuentes",
-  "category": "",
-  "description": ""
+  "category": "Lists December 28, 2026",
+  "description": "Alejandro ranks the cards that keep you from losing the game, like Angel's Grace and Lich's Mastery, in a tier list for Commander."
  },
  {
   "title": "Griselbrand Is Back: Reacting to the Commander Update",
   "link": "https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update",
   "published": "2026-12-28T12:00:00Z",
   "author": "Cas Hinds",
-  "category": "",
-  "description": ""
+  "category": "Opinion December 28, 2026",
+  "description": "Cas weighs the Griselbrand and Sylvan Primordial unbans, what's going on with Jeweled Lotus, and what the new Commander Brackets get right."
  },
  {
   "title": "The Top 20 Most-Played Cards from 2026: Part 2",
@@ -782,21 +798,5 @@
   "author": "Ethan Coover",
   "category": "Deck Techs November 25, 2026",
   "description": "Ethan's take on Q, Stacking the Deck from Star Trek is an Oops, All Lands commander, weighing five one-card options and the lands to run."
- },
- {
-  "title": "Multicolored Bonanza with this Trimmed Karn, Gilded Guardian Deck",
-  "link": "https://edhrec.com/articles/multicolored-bonanza-with-this-trimmed-karn-gilded-guardian-deck",
-  "published": "2026-11-25T12:00:00Z",
-  "author": "Arnaud Gompertz",
-  "category": "Deck Techs November 25, 2026",
-  "description": "Arnaud amasses all the colors of the rainbow into cute little trinkets. Can he make a functional Karn, Gilded Guardian, where no card costs more than $1.10?"
- },
- {
-  "title": "Stax-ing the Deck with Star Trek's Q, Stacking the Deck",
-  "link": "https://edhrec.com/articles/stax-ing-the-deck-with-star-treks-q-stacking-the-deck",
-  "published": "2026-11-25T12:00:00Z",
-  "author": "Josh Nelson",
-  "category": "Deck Techs November 25, 2026",
-  "description": "Josh Nelson's take on Q, Stacking the Deck leans fully into a mono-red Stax deck, inspired by a decade-old Norin the Wary list."
  }
 ]

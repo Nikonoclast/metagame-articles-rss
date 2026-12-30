@@ -6,7 +6,21 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Fireworks Everywhere with this Trimmed Vaevictis Asmadi, the Dire deck</title>
+      <link>https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Arnaud Gompertz</dc:creator>
+    </item>
+    <item>
+      <title>The Over/Under: A Review of Avatar Commanders</title>
+      <link>https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Kyle Massa</dc:creator>
+    </item>
     <item>
       <title>Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks</title>
       <link>https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks</link>
@@ -20,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/ranking-every-card-that-cheats-death</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Alejandro Fuentes</dc:creator>
+      <category>Lists December 28, 2026</category>
+      <description>Alejandro ranks the cards that keep you from losing the game, like Angel&#x27;s Grace and Lich&#x27;s Mastery, in a tier list for Commander.</description>
     </item>
     <item>
       <title>Griselbrand Is Back: Reacting to the Commander Update</title>
@@ -27,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Cas Hinds</dc:creator>
+      <category>Opinion December 28, 2026</category>
+      <description>Cas weighs the Griselbrand and Sylvan Primordial unbans, what&#x27;s going on with Jeweled Lotus, and what the new Commander Brackets get right.</description>
     </item>
     <item>
       <title>The Top 20 Most-Played Cards from 2026: Part 2</title>
@@ -878,24 +896,6 @@
       <dc:creator>Ethan Coover</dc:creator>
       <category>Deck Techs November 25, 2026</category>
       <description>Ethan&#x27;s take on Q, Stacking the Deck from Star Trek is an Oops, All Lands commander, weighing five one-card options and the lands to run.</description>
-    </item>
-    <item>
-      <title>Multicolored Bonanza with this Trimmed Karn, Gilded Guardian Deck</title>
-      <link>https://edhrec.com/articles/multicolored-bonanza-with-this-trimmed-karn-gilded-guardian-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/multicolored-bonanza-with-this-trimmed-karn-gilded-guardian-deck</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Arnaud Gompertz</dc:creator>
-      <category>Deck Techs November 25, 2026</category>
-      <description>Arnaud amasses all the colors of the rainbow into cute little trinkets. Can he make a functional Karn, Gilded Guardian, where no card costs more than $1.10?</description>
-    </item>
-    <item>
-      <title>Stax-ing the Deck with Star Trek&#x27;s Q, Stacking the Deck</title>
-      <link>https://edhrec.com/articles/stax-ing-the-deck-with-star-treks-q-stacking-the-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/stax-ing-the-deck-with-star-treks-q-stacking-the-deck</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Josh Nelson</dc:creator>
-      <category>Deck Techs November 25, 2026</category>
-      <description>Josh Nelson&#x27;s take on Q, Stacking the Deck leans fully into a mono-red Stax deck, inspired by a decade-old Norin the Wary list.</description>
     </item>
   </channel>
 </rss>
