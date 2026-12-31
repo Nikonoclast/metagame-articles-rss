@@ -6,7 +6,21 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>My Commander New Year&#x27;s Resolutions for 2027</title>
+      <link>https://edhrec.com/articles/my-commander-new-years-resolutions-for-2027</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/my-commander-new-years-resolutions-for-2027</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Jonathan Zucchetti</dc:creator>
+    </item>
+    <item>
+      <title>2026 in Review: Revisiting Bar Commanders</title>
+      <link>https://edhrec.com/articles/2026-in-review-revisiting-bar-commanders</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/2026-in-review-revisiting-bar-commanders</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Ezra Sassaman</dc:creator>
+    </item>
     <item>
       <title>Fireworks Everywhere with this Trimmed Vaevictis Asmadi, the Dire deck</title>
       <link>https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck</link>
@@ -20,6 +34,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders</guid>
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Kyle Massa</dc:creator>
+      <category>Data December 30, 2026</category>
+      <description>Kyle reviews his Avatar: The Last Airbender Over/Under picks a year later: which commanders garnered 1,200+ decks and which are forgotten.</description>
     </item>
     <item>
       <title>Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks</title>
@@ -27,6 +43,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks</guid>
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Tyler Bucks</dc:creator>
+      <category>Deck Techs December 29, 2026</category>
+      <description>Tyler closes out The Lost Decks with a $45 budget Selesnya Lifegain build for Kwia Vigorbloom, the Reality Fracture Lotus maker.</description>
     </item>
     <item>
       <title>Ranking Every Card That Cheats Death</title>
@@ -878,24 +896,6 @@
       <dc:creator>Levi Perry</dc:creator>
       <category>Opinion November 26, 2026</category>
       <description>For Thanksgiving, Levi looks at five parts of Magic he doesn&#x27;t always enjoy, from salty cards to the Bracket system, and why he&#x27;s grateful.</description>
-    </item>
-    <item>
-      <title>Kirk, Alluring Upstart | Legendary Aggro Deck</title>
-      <link>https://edhrec.com/articles/kirk-alluring-upstart-legendary-aggro-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/kirk-alluring-upstart-legendary-aggro-deck</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Kara Blinebry</dc:creator>
-      <category>Deck Techs November 26, 2026</category>
-      <description>We&#x27;re honoring Chris Pine&#x27;s Kirk and all of the Kelvin timeline Star Trek characters in today&#x27;s legendary typal deck tech.</description>
-    </item>
-    <item>
-      <title>Oops, (Almost) All Lands with Q, Stacking the Deck</title>
-      <link>https://edhrec.com/articles/oops-almost-all-lands-with-q-stacking-the-deck</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/oops-almost-all-lands-with-q-stacking-the-deck</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Ethan Coover</dc:creator>
-      <category>Deck Techs November 25, 2026</category>
-      <description>Ethan&#x27;s take on Q, Stacking the Deck from Star Trek is an Oops, All Lands commander, weighing five one-card options and the lands to run.</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,21 @@
 [
  {
+  "title": "My Commander New Year's Resolutions for 2027",
+  "link": "https://edhrec.com/articles/my-commander-new-years-resolutions-for-2027",
+  "published": "2026-12-31T12:00:00Z",
+  "author": "Jonathan Zucchetti",
+  "category": "",
+  "description": ""
+ },
+ {
+  "title": "2026 in Review: Revisiting Bar Commanders",
+  "link": "https://edhrec.com/articles/2026-in-review-revisiting-bar-commanders",
+  "published": "2026-12-31T12:00:00Z",
+  "author": "Ezra Sassaman",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "Fireworks Everywhere with this Trimmed Vaevictis Asmadi, the Dire deck",
   "link": "https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck",
   "published": "2026-12-30T12:00:00Z",
@@ -12,16 +28,16 @@
   "link": "https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders",
   "published": "2026-12-30T12:00:00Z",
   "author": "Kyle Massa",
-  "category": "",
-  "description": ""
+  "category": "Data December 30, 2026",
+  "description": "Kyle reviews his Avatar: The Last Airbender Over/Under picks a year later: which commanders garnered 1,200+ decks and which are forgotten."
  },
  {
   "title": "Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks",
   "link": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks",
   "published": "2026-12-29T12:00:00Z",
   "author": "Tyler Bucks",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 29, 2026",
+  "description": "Tyler closes out The Lost Decks with a $45 budget Selesnya Lifegain build for Kwia Vigorbloom, the Reality Fracture Lotus maker."
  },
  {
   "title": "Ranking Every Card That Cheats Death",
@@ -782,21 +798,5 @@
   "author": "Levi Perry",
   "category": "Opinion November 26, 2026",
   "description": "For Thanksgiving, Levi looks at five parts of Magic he doesn't always enjoy, from salty cards to the Bracket system, and why he's grateful."
- },
- {
-  "title": "Kirk, Alluring Upstart | Legendary Aggro Deck",
-  "link": "https://edhrec.com/articles/kirk-alluring-upstart-legendary-aggro-deck",
-  "published": "2026-11-26T12:00:00Z",
-  "author": "Kara Blinebry",
-  "category": "Deck Techs November 26, 2026",
-  "description": "We're honoring Chris Pine's Kirk and all of the Kelvin timeline Star Trek characters in today's legendary typal deck tech."
- },
- {
-  "title": "Oops, (Almost) All Lands with Q, Stacking the Deck",
-  "link": "https://edhrec.com/articles/oops-almost-all-lands-with-q-stacking-the-deck",
-  "published": "2026-11-25T12:00:00Z",
-  "author": "Ethan Coover",
-  "category": "Deck Techs November 25, 2026",
-  "description": "Ethan's take on Q, Stacking the Deck from Star Trek is an Oops, All Lands commander, weighing five one-card options and the lands to run."
  }
 ]
