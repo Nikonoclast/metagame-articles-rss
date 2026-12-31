@@ -1,5 +1,13 @@
 [
  {
+  "title": "Wrapping 2026 Standard Up Into A Commander Deck",
+  "link": "https://edhrec.com/articles/wrapping-2026-standard-up-into-a-commander-deck",
+  "published": "2026-12-31T19:30:00Z",
+  "author": "Kara Blinebry",
+  "category": "",
+  "description": ""
+ },
+ {
   "title": "My Commander New Year's Resolutions for 2027",
   "link": "https://edhrec.com/articles/my-commander-new-years-resolutions-for-2027",
   "published": "2026-12-31T12:00:00Z",
@@ -20,8 +28,8 @@
   "link": "https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck",
   "published": "2026-12-30T12:00:00Z",
   "author": "Arnaud Gompertz",
-  "category": "",
-  "description": ""
+  "category": "Deck Techs December 30, 2026",
+  "description": "For this last Trim of the year, Arnaud tries to spin the wheel with Vaevictis Asmadi. Can you play roulette in Commander? Let's find out!"
  },
  {
   "title": "The Over/Under: A Review of Avatar Commanders",
@@ -32,12 +40,28 @@
   "description": "Kyle reviews his Avatar: The Last Airbender Over/Under picks a year later: which commanders garnered 1,200+ decks and which are forgotten."
  },
  {
+  "title": "Am I the Bolas? - What Would a Dragon Do?",
+  "link": "https://edhrec.com/articles/am-i-the-bolas-what-would-a-dragon-do",
+  "published": "2026-12-30T00:00:00Z",
+  "author": "Mike Carrozza",
+  "category": "Opinion December 30, 2026",
+  "description": "If you're playing in a Bracket, and the game ends at the low end of the number of turns that that Bracket could end at, are you the Bolas?"
+ },
+ {
   "title": "Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks",
   "link": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks",
   "published": "2026-12-29T12:00:00Z",
   "author": "Tyler Bucks",
   "category": "Deck Techs December 29, 2026",
   "description": "Tyler closes out The Lost Decks with a $45 budget Selesnya Lifegain build for Kwia Vigorbloom, the Reality Fracture Lotus maker."
+ },
+ {
+  "title": "Commander Deck Tech: Reverend Mother Jessica",
+  "link": "https://edhrec.com/articles/commander-deck-tech-reverend-mother-jessica",
+  "published": "2026-12-29T00:00:00Z",
+  "author": "Bennie Smith",
+  "category": "Deck Techs December 29, 2026",
+  "description": "If you wany some Bene Gesserit at your Commander table, Bennie's got a sweet mono-blue spell deck with Jessica here to smash life totals!"
  },
  {
   "title": "Ranking Every Card That Cheats Death",
@@ -774,29 +798,5 @@
   "author": "Julia Maddalena",
   "category": "Data November 27, 2026",
   "description": "Julia digs into the Fire and Ice Scores for Jace, Multiverse Architect to see which cards are heating up and cooling off in Jace decks."
- },
- {
-  "title": "Valgavoth, Harrower of Souls | Commander Makeover",
-  "link": "https://edhrec.com/articles/commander-makeover-valgavoth-harrower-of-souls",
-  "published": "2026-11-27T00:00:00Z",
-  "author": "Owain Roberts",
-  "category": "Deck Techs November 27, 2026",
-  "description": "Owain takes on the Mothman, a.k.a. Valgavoth, Harrower of Souls in this Commander Makeover, adding 13 newer cards to spice up the paingiving."
- },
- {
-  "title": "Hall of Famer Reid Duke on Being Thankful for Magic",
-  "link": "https://edhrec.com/articles/hall-of-famer-reid-duke-on-being-thankful-for-magic",
-  "published": "2026-11-26T12:00:00Z",
-  "author": "Nick Wolf",
-  "category": "Opinion November 26, 2026",
-  "description": "Nick had the chance to chat with Hall of Famer Reid Duke during MagicCon Atlanta, where they discussed what it is that makes Magic special."
- },
- {
-  "title": "Being Thankful for the Things We Hate About Magic",
-  "link": "https://edhrec.com/articles/being-thankful-for-the-things-we-hate-about-magic",
-  "published": "2026-11-26T12:00:00Z",
-  "author": "Levi Perry",
-  "category": "Opinion November 26, 2026",
-  "description": "For Thanksgiving, Levi looks at five parts of Magic he doesn't always enjoy, from salty cards to the Bracket system, and why he's grateful."
  }
 ]
