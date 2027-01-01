@@ -6,13 +6,45 @@
     <description>Latest articles from EDHREC</description>
     <language>en-us</language>
     <atom:link href="https://nikonoclast.github.io/metagame-articles-rss/edhrec.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 19:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Which Cards Are Hot and Cold for Feather, the Redeemed? | Fire and Ice</title>
+      <link>https://edhrec.com/articles/which-cards-are-hot-and-cold-for-feather-the-redeemed-fire-and-ice</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/which-cards-are-hot-and-cold-for-feather-the-redeemed-fire-and-ice</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <dc:creator>Julia Maddalena</dc:creator>
+    </item>
+    <item>
+      <title>Welcoming the New Year with Multicolor Humans</title>
+      <link>https://edhrec.com/articles/welcoming-the-new-year-with-multicolor-humans</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/welcoming-the-new-year-with-multicolor-humans</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <dc:creator>Jeremy Rowe</dc:creator>
+    </item>
+    <item>
+      <title>Stalwart Unity | Precon Remastered</title>
+      <link>https://edhrec.com/articles/stalwart-unity-precon-remastered</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/stalwart-unity-precon-remastered</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <dc:creator>Owain Roberts</dc:creator>
+    </item>
+    <item>
+      <title>The Top 10 cEDH Decks of 2026</title>
+      <link>https://edhrec.com/articles/the-top-10-cedh-decks-of-2026</link>
+      <guid isPermaLink="true">https://edhrec.com/articles/the-top-10-cedh-decks-of-2026</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <dc:creator>DougY</dc:creator>
+      <category>cEDH January 1, 2027</category>
+      <description>As we enter the new year, let&#x27;s take one last look at 2026, specifically through the lens of which cEDH decks were the best.</description>
+    </item>
     <item>
       <title>Wrapping 2026 Standard Up Into A Commander Deck</title>
       <link>https://edhrec.com/articles/wrapping-2026-standard-up-into-a-commander-deck</link>
       <guid isPermaLink="true">https://edhrec.com/articles/wrapping-2026-standard-up-into-a-commander-deck</guid>
       <pubDate>Thu, 31 Dec 2026 19:30:00 GMT</pubDate>
       <dc:creator>Kara Blinebry</dc:creator>
+      <category>Deck Techs December 31, 2026</category>
+      <description>2026 is closing, and we&#x27;re wrapping up with a deck featuring Kara&#x27;s top commander of the year: Mole Man, Moloid Master.</description>
     </item>
     <item>
       <title>My Commander New Year&#x27;s Resolutions for 2027</title>
@@ -20,6 +52,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/my-commander-new-years-resolutions-for-2027</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Jonathan Zucchetti</dc:creator>
+      <category>Opinion December 31, 2026</category>
+      <description>Jonathan shares his take on New Year&#x27;s resolutions for Commander in 2027, from finding the one deck that fits to playing more focused games.</description>
     </item>
     <item>
       <title>2026 in Review: Revisiting Bar Commanders</title>
@@ -27,6 +61,8 @@
       <guid isPermaLink="true">https://edhrec.com/articles/2026-in-review-revisiting-bar-commanders</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
       <dc:creator>Ezra Sassaman</dc:creator>
+      <category>Lists December 31, 2026</category>
+      <description>Ezra revisits &quot;bar decks&quot; from 2026 with five simple, beginner-friendly Commander builds, one from each set released since his original piece.</description>
     </item>
     <item>
       <title>Fireworks Everywhere with this Trimmed Vaevictis Asmadi, the Dire deck</title>
@@ -860,42 +896,6 @@
       <dc:creator>Nick Price</dc:creator>
       <category>Data November 30, 2026</category>
       <description>Nick counts down the ten most-played Jumpstart cards in Commander, including a slate of unique and interesting legendary creatures.</description>
-    </item>
-    <item>
-      <title>Choose Your Doctor: McCoy, the EMH, or Phlox</title>
-      <link>https://edhrec.com/articles/choose-your-doctor-mccoy-the-emh-or-phlox</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/choose-your-doctor-mccoy-the-emh-or-phlox</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>John Sherwood</dc:creator>
-      <category>Deck Techs November 30, 2026</category>
-      <description>John builds a Selesnya +1/+1 counters blink deck around the Doctors of Star Trek, then lets you vote on who runs sickbay.</description>
-    </item>
-    <item>
-      <title>Revisiting Officer Typal with Captain Jean-Luc Picard</title>
-      <link>https://edhrec.com/articles/revisiting-officer-typal-with-captain-jean-luc-picard</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/revisiting-officer-typal-with-captain-jean-luc-picard</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Jeremy Rowe</dc:creator>
-      <category>Deck Techs November 27, 2026</category>
-      <description>Jeremy builds Captain Jean-Luc Picard as a mono-white Spacecraft deck, swarming Officers to station ships and tutor up a formidable fleet.</description>
-    </item>
-    <item>
-      <title>Top 10 Bad Lotuses</title>
-      <link>https://edhrec.com/articles/top-10-bad-lotuses</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/top-10-bad-lotuses</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>DougY</dc:creator>
-      <category>Lists November 27, 2026</category>
-      <description>All Lotuses are bad Lotuses when compared to Black Lotus — so naturally, inspired by Nauctis&#x27;s Abyssal Lotus, Doug had to rank them.</description>
-    </item>
-    <item>
-      <title>Which Cards Are Hot and Cold for Jace, Multiverse Architect? | Fire and Ice</title>
-      <link>https://edhrec.com/articles/which-cards-are-hot-and-cold-for-jace-multiverse-architect-fire-and-ice</link>
-      <guid isPermaLink="true">https://edhrec.com/articles/which-cards-are-hot-and-cold-for-jace-multiverse-architect-fire-and-ice</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <dc:creator>Julia Maddalena</dc:creator>
-      <category>Data November 27, 2026</category>
-      <description>Julia digs into the Fire and Ice Scores for Jace, Multiverse Architect to see which cards are heating up and cooling off in Jace decks.</description>
     </item>
   </channel>
 </rss>
